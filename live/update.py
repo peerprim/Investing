@@ -47,7 +47,13 @@ NEWS_TOP = 30
 MAX_TICKERS = 150
 PROPOSED_STATUS = "proposed, not verified, review before merging"
 IGNORED_FOR_CHANGE = ("updated_at", "as_of", "run_id", "generated")
-TICKER_RE = re.compile(r"^[A-Z0-9][A-Z0-9.\-]{0,9}$")
+TICKER_RE = re.compile(r"^[A-Z0-9][A-Z0-9.\-]{0,14}$")
+# Yahoo exchange suffixes (SYMBOL.XX). A dot followed by one of these is an
+# exchange, NOT a share class, so it must be kept as-is for Yahoo.
+EXCHANGE_SUFFIXES = {"CO", "ST", "OL", "HE", "IC", "L", "DE", "F", "PA", "AS", "MI", "MC", "SW", "TO", "V", "AX", "HK", "T"}
+# ucits = European-domiciled (UCITS) ETFs a Danish retail investor can normally buy;
+# US-domiciled ETFs (SPY, QQQ ...) are blocked by EU PRIIPs/KID rules. Must carry an exchange suffix.
+GROUPS = ("us", "etf", "nordic", "ucits")
 
 
 # ---------------------------------------------------------------- network
@@ -334,7 +340,15 @@ def parse_yahoo_chart(text):
     return meta, bars
 
 
+def has_exchange_suffix(t):
+    return "." in t and t.rsplit(".", 1)[1] in EXCHANGE_SUFFIXES
+
+
 def yahoo_symbol(t):
+    """US share classes use a dash on Yahoo (BRK.B -> BRK-B); exchange suffixes
+    (NOVO-B.CO, ERIC-B.ST, EQNR.OL) must keep their dot."""
+    if has_exchange_suffix(t):
+        return t
     return t.replace(".", "-")
 
 
@@ -385,6 +399,10 @@ def parse_stooq_csv(text):
 
 
 def provider_stooq(fetch, ticker, today):
+    if has_exchange_suffix(ticker):
+        # The Stooq URL here is the US feed (.us). Non-US symbols are never
+        # mapped or guessed: fail cleanly so the row is skipped/stale.
+        raise ProviderError("stooq: no mapping for non-US symbol (not guessed)")
     sym = ticker.lower().replace(".", "-")
     bars = parse_stooq_csv(fetch(STOOQ_URL.format(sym=sym)))
     r = ranges_from_bars(bars, today)
@@ -530,23 +548,27 @@ class Engine:
     def universe(self):
         uni = {}
 
-        def add(t, by=None, note=None):
+        def add(t, by=None, note=None, name=None, group=None):
             t = str(t).strip().upper()
             if not TICKER_RE.match(t):
                 self.errors.append("watchlist: ignored invalid ticker %r" % t)
                 return
-            e = uni.setdefault(t, {"mentioned_by": [], "note": None})
+            e = uni.setdefault(t, {"mentioned_by": [], "note": None, "name": None, "group": None})
             for c in by or []:
                 if c not in e["mentioned_by"]:
                     e["mentioned_by"].append(c)
             if note and not e["note"]:
                 e["note"] = note
+            if name and not e["name"]:
+                e["name"] = str(name)[:80]
+            if group in GROUPS and not e["group"]:
+                e["group"] = group
         man = load_json(self.rin("live", "tickers_manual.json"), {"tickers": []}) or {}
         for x in man.get("tickers", []):
             if isinstance(x, str):
                 add(x)
             elif isinstance(x, dict) and x.get("ticker"):
-                add(x["ticker"], note=x.get("note"))
+                add(x["ticker"], note=x.get("note"), name=x.get("name"), group=x.get("group"))
         men = load_json(self.rin("data", "mentioned_tickers.json"), None)
         if isinstance(men, dict):
             for x in men.get("tickers", []):
@@ -573,12 +595,16 @@ class Engine:
                     row = dict(old)
                     row["stale"] = True
                     row["mentioned_by"] = meta["mentioned_by"] or old.get("mentioned_by", [])
+                    if meta.get("group"):
+                        row["group"] = meta["group"]
                     rows.append(row)
                 continue  # never guess
             hi = data["week52_high"]
             row = {"ticker": t}
             if data.get("name"):
                 row["name"] = data["name"]
+            elif meta.get("name"):
+                row["name"] = meta["name"]
             elif prev_rows.get(t, {}).get("name"):
                 row["name"] = prev_rows[t]["name"]
             row.update({
@@ -592,6 +618,8 @@ class Engine:
             row["mentioned_by"] = meta["mentioned_by"]
             if meta["note"]:
                 row["note"] = meta["note"]
+            if meta.get("group"):
+                row["group"] = meta["group"]
             if data.get("limited_history"):
                 row["limited_history"] = True
             row["source"] = data["source"]

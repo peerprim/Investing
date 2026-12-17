@@ -44,8 +44,10 @@ class Sandbox(unittest.TestCase):
         self.out = os.path.join(self.tmp, "out")
         os.makedirs(os.path.join(self.root, "live"))
         os.makedirs(os.path.join(self.root, "data"))
-        for n in ("news_sources.json", "tickers_manual.json"):
-            shutil.copy(os.path.join(REPO, "live", n), os.path.join(self.root, "live", n))
+        shutil.copy(os.path.join(REPO, "live", "news_sources.json"), os.path.join(self.root, "live", "news_sources.json"))
+        # tests use a fixed 5-ETF universe, independent of the real (large) tickers_manual.json
+        with open(os.path.join(self.root, "live", "tickers_manual.json"), "w") as f:
+            json.dump({"tickers": [{"ticker": t} for t in ("SPY", "QQQ", "IWM", "GLD", "TLT")]}, f)
         shutil.copy(os.path.join(REPO, "data", "macro_yearly.json"), os.path.join(self.root, "data", "macro_yearly.json"))
         self.base = U.fixture_fetch_factory(FIX)
         self.calls = []
@@ -370,6 +372,75 @@ class TestYearly(Sandbox):
         ov["id=CPIAUCNS"] = "observation_date,CPIAUCNS\n2025-12-01,300.0\n2026-11-01,308.0\n"  # Dec CPI not out yet
         self.engine(ov, now=dt.datetime(2027, 1, 5, tzinfo=dt.timezone.utc)).run()
         self.assertFalse(os.path.exists(self.d("yearly_proposed.json")))
+
+
+class TestUniverse(Sandbox):
+    def _manual(self, tickers):
+        with open(os.path.join(self.root, "live", "tickers_manual.json"), "w") as f:
+            json.dump({"tickers": tickers}, f)
+
+    def test_yahoo_symbol_mapping(self):
+        self.assertEqual(U.yahoo_symbol("BRK.B"), "BRK-B")
+        self.assertEqual(U.yahoo_symbol("BRK-B"), "BRK-B")
+        for t in ("NOVO-B.CO", "ERIC-B.ST", "EQNR.OL", "VWS.CO", "NDA-SE.ST"):
+            self.assertEqual(U.yahoo_symbol(t), t)
+
+    def test_stooq_never_guesses_non_us(self):
+        calls = []
+
+        def fetch(url):
+            calls.append(url)
+            return "x"
+        with self.assertRaises(U.ProviderError):
+            U.provider_stooq(fetch, "NOVO-B.CO", TODAY)
+        self.assertEqual(calls, [])  # no URL was even built
+
+    def test_long_nordic_ticker_accepted_name_group_carried(self):
+        self._manual([{"ticker": "MAERSK-B.CO", "name": "Maersk", "group": "nordic"},
+                      {"ticker": "SPY", "name": "S&P ETF", "group": "bogus"}, {"ticker": "QQQ"}])
+        e = self.engine({"chart/MAERSK-B.CO": IOError("blocked")})
+        e.run()
+        self.assertFalse(any("invalid ticker" in x for x in e.errors))
+        by = {r["ticker"]: r for r in jl(self.d("watchlist.json"))["stocks"]}
+        self.assertNotIn("MAERSK-B.CO", by)  # Yahoo down + Stooq unmapped -> skipped, never invented
+        self.assertTrue(any("MAERSK-B.CO" in x for x in e.errors))
+        self.assertEqual(by["SPY"]["name"], "SPDR S&P 500 ETF Trust")  # provider name wins over manual name
+        self.assertNotIn("group", by["SPY"])  # invalid group ignored
+        self.assertNotIn("group", by["QQQ"])  # old schema still fine
+
+    def test_nordic_row_gets_group_and_dot_kept_in_url(self):
+        self._manual([{"ticker": "NOVO-B.CO", "name": "Novo", "group": "nordic"}])
+        self.engine().run()
+        self.assertTrue(any("chart/NOVO-B.CO?" in u for u in self.calls))
+        r = jl(self.d("watchlist.json"))["stocks"][0]
+        self.assertEqual(r["group"], "nordic")
+
+    def test_real_manual_file_is_valid(self):
+        man = jl(os.path.join(REPO, "live", "tickers_manual.json"))
+        ts = [x["ticker"] for x in man["tickers"]]
+        self.assertEqual(len(ts), len(set(ts)))
+        self.assertLessEqual(len(ts), U.MAX_TICKERS)
+        for t in ("SPY", "QQQ", "IWM", "GLD", "TLT"):
+            self.assertIn(t, ts)
+        for x in man["tickers"]:
+            self.assertRegex(x["ticker"], U.TICKER_RE.pattern)
+            self.assertIn(x.get("group"), U.GROUPS)
+            self.assertTrue(x.get("name"))
+            if x["group"] in ("nordic", "ucits"):
+                self.assertTrue(U.has_exchange_suffix(x["ticker"]), x["ticker"])
+            else:
+                self.assertFalse(U.has_exchange_suffix(x["ticker"]), x["ticker"])
+        groups = [x["group"] for x in man["tickers"]]
+        self.assertTrue(60 <= groups.count("us") <= 80 and 10 <= groups.count("etf") <= 20
+                        and 10 <= groups.count("nordic") <= 15
+                        and 10 <= groups.count("ucits") <= 15)
+        self.assertIn("ucits", U.GROUPS)
+
+    def test_ucits_row_gets_group_and_dot_kept_in_url(self):
+        self._manual([{"ticker": "CSPX.L", "name": "iShares S&P 500 UCITS", "group": "ucits"}])
+        self.engine().run()
+        self.assertTrue(any("chart/CSPX.L?" in u for u in self.calls))
+        self.assertEqual(jl(self.d("watchlist.json"))["stocks"][0]["group"], "ucits")
 
 
 class TestCli(unittest.TestCase):

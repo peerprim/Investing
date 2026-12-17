@@ -131,6 +131,36 @@ input[type=search]{min-height:44px;width:100%;background:var(--panel2);color:var
 .archlist button[aria-pressed="true"]{border-color:var(--accent);box-shadow:inset 3px 0 0 var(--accent)}
 .archlist button span{color:var(--muted);font-size:.82rem;text-align:right}
 .archlist button b{white-space:nowrap}
+/* trade lab + rules */
+input[type=text],textarea{min-height:44px;width:100%;background:var(--panel2);color:var(--text);border:1px solid var(--line);border-radius:10px;font:inherit;padding:8px 12px}
+textarea{min-height:76px;resize:vertical}
+input[type=number]{width:100%}
+.controls input[type=number]{width:auto}
+.fld{display:flex;flex-direction:column;gap:4px;margin:8px 0;color:var(--muted);font-size:.88rem;min-width:0}
+.fld select,.fld input,.fld textarea{font-size:1rem;width:100%}
+.row3{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:0 10px}
+.danger{border:1px solid var(--down);background:rgba(255,123,114,.1);color:#ffb3ad;border-radius:10px;padding:10px 12px;margin:8px 0;font-weight:600}
+.danger ul{margin:0;padding-left:18px}
+.okmsg{border:1px solid var(--up);color:var(--up);border-radius:10px;padding:10px 12px;margin:8px 0}
+.btnrow{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.btn.primary{background:var(--accent);color:#06121f;border-color:var(--accent);font-weight:700}
+.btn.del{color:var(--down)}
+fieldset.chk{border:1px solid var(--line);border-radius:10px;margin:12px 0;padding:6px 12px}
+fieldset.chk legend{color:var(--muted);font-size:.88rem;padding:0 4px}
+.qrow{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:6px 0;border-bottom:1px solid var(--line)}
+.qrow:last-child{border-bottom:0}
+.seg{display:flex;gap:6px;flex:0 0 auto}
+.cond{display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:10px;border:1px solid var(--line);border-radius:10px;margin:8px 0}
+.cond select:first-of-type{grid-column:1/-1}
+.cond .andlbl{grid-column:1/-1}
+@media (min-width:700px){.cond{grid-template-columns:2fr 1.2fr 1fr auto;align-items:center}.cond select:first-of-type{grid-column:auto}}
+.cond select,.cond input{width:100%}
+.runbox{border-top:1px solid var(--line);margin-top:12px;padding-top:10px}
+.autobox{border-top:1px solid var(--line);margin-top:14px;padding-top:10px}
+.facts{margin:6px 0}
+.cblbl{display:flex;align-items:center;gap:10px;margin:8px 0;color:var(--muted)}
+.cblbl input{flex:0 0 auto}
+.meta.small{display:flex;flex-wrap:wrap;gap:4px 8px;align-items:center;margin:4px 0}
 </style>
 </head>
 <body>
@@ -145,6 +175,8 @@ input[type=search]{min-height:44px;width:100%;background:var(--panel2);color:var
   <button data-tab="creators"><svg viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="12" rx="3"/><path d="M10 9l5 3-5 3z"/></svg>Creators</button>
   <button data-tab="analyst"><svg viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6"/><path d="M15 15l5 5M8 10.5h5M10.5 8v5"/></svg>Analyst</button>
   <button data-tab="sources"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="5" rx="1"/><path d="M5 9v10h14V9M10 13h4"/></svg><span>Archive<span class="dk"> &amp; sources</span></span></button>
+  <button data-tab="lab"><svg viewBox="0 0 24 24"><path d="M9 3h6M10 3v6l-5 9a2 2 0 0 0 2 3h10a2 2 0 0 0 2-3l-5-9V3M7.5 15h9"/></svg>Trade Lab</button>
+  <button data-tab="rules"><svg viewBox="0 0 24 24"><path d="M4 6h16M7 12h10M10 18h4"/></svg>My Rules</button>
 </nav>
 <main>
   <section class="screen" id="s-today" aria-labelledby="h-today"></section>
@@ -155,6 +187,8 @@ input[type=search]{min-height:44px;width:100%;background:var(--panel2);color:var
   <section class="screen" id="s-creators" aria-labelledby="h-creators"></section>
   <section class="screen" id="s-analyst" aria-labelledby="h-analyst"></section>
   <section class="screen" id="s-sources" aria-labelledby="h-sources"></section>
+  <section class="screen" id="s-lab" aria-labelledby="h-lab"></section>
+  <section class="screen" id="s-rules" aria-labelledby="h-rules"></section>
 </main>
 </div>
 
@@ -216,9 +250,9 @@ function loadFile(path,bust){
 }
 var FILES={live:["data/live.json",obj],news:["data/news.json",obj],wl:["data/watchlist.json",obj],analysis:["data/analysis.json",obj],archIdx:["data/archive/index.json",obj]};
 var rerenderT;
-function rerender(){clearTimeout(rerenderT);rerenderT=setTimeout(function(){var ae=document.activeElement;if(ae&&ae.closest&&ae.closest(".screen.on")&&/INPUT|SELECT/.test(ae.tagName))return;render(state.tab)},60)}
+function rerender(){clearTimeout(rerenderT);rerenderT=setTimeout(function(){var ae=document.activeElement;if(ae&&ae.closest&&ae.closest(".screen.on")&&/INPUT|SELECT|TEXTAREA/.test(ae.tagName))return;render(state.tab)},60)}
 function loadAll(){Object.keys(FILES).forEach(function(k){var f=FILES[k];
-  loadFile(f[0],true).then(function(r){var v=r&&f[1](r.j);if(v){DATA[k]=v;LOAD[k]=r.from}else if(!DATA[k])LOAD[k]="fail";rerender()},function(){if(!DATA[k])LOAD[k]="fail";rerender()});
+  loadFile(f[0],true).then(function(r){var v=r&&f[1](r.j);if(v){DATA[k]=v;LOAD[k]=r.from;if(k==="wl")try{labAuto()}catch(e){if(window.console)console.warn(e)}}else if(!DATA[k])LOAD[k]="fail";rerender()},function(){if(!DATA[k])LOAD[k]="fail";rerender()});
 })}
 function loadSnap(entry){var f=str(entry.file),d=str(entry.date),p=/^[\w.-]+\.json$/.test(f)&&f.indexOf("..")<0?"data/archive/"+f:/^\d{4}-\d{2}-\d{2}$/.test(d)?"data/archive/"+d+".json":null;
   if(!p){DATA.snaps[d]="fail";return Promise.resolve()}
@@ -336,7 +370,7 @@ MC.chart=chart;MC.rangeBars=rangeBars;
 
 /* ---------- state + routing ---------- */
 var state={tab:"today",year:LAST,log:true,series:"us_cpi_inflation_yoy_pct",k:7,scen:"stay",tl:"now",wl:{maxPrice:"",minOff:0,sector:"",mentioned:false,sort:"off"},news:{src:"",q:"",hot:false},arch:null};
-var TABS=["today","news","history","outlook","cheap","creators","analyst","sources"];
+var TABS=["today","news","history","outlook","cheap","creators","analyst","sources","lab","rules"];
 function go(tab){if(tab==="archive")tab="sources";if(TABS.indexOf(tab)<0)tab="today";state.tab=tab;
   TABS.forEach(function(t){document.getElementById("s-"+t).classList.toggle("on",t===tab)});
   var nav=document.querySelector("nav.tabs");
@@ -764,6 +798,415 @@ R.sources=function(){
   root.appendChild(E("div",{staticHtml:h})); /* script-tag data only, escaped */
   return root;
 };
+
+/* ---------- J) TRADE LAB + K) MY RULES ----------
+   Paper practice only. Nothing here connects to a broker or places orders, and the app never says what to buy.
+   Data lives only in this browser (localStorage, with an in-memory fallback) plus Export / Import.
+   Stored and fetched text is put on the page with textContent only (E()/add()). */
+var LABKEY="mc_trade_lab_v1",LAB_START=2000,BT_MIN_DAYS=60;
+var LAB={d:null,ok:true,bad:false};
+var CHK=[["cheap","Do I know why this is cheap (or why it moved)?","yes"],["exit","Do I know my exit if I am wrong?","yes"],["size","Is the size within my risk limit (see the risk calculator)?","yes"],["hype","Am I reacting to hype, a creator or a news headline?","no"],["horizon","Does this fit my time horizon?","yes"],["worst","Have I thought through the worst case?","yes"],["analyst","Have I read the Analyst tab's 'What would change this'?","yes"],["loseall","Would I be fine losing all of it?","yes"]];
+function p52(s){if(num(s.pct_from_52w_high))return s.pct_from_52w_high;if(num(s.price)&&num(s.week52_high)&&s.week52_high>0)return(s.price/s.week52_high-1)*100;return null}
+function rpos(s,k){var lo=s["low_"+k],hi=s["high_"+k];return num(s.price)&&num(lo)&&num(hi)&&hi>lo?(s.price-lo)/(hi-lo)*100:null}
+var RF={
+  pct_from_52w_high:{l:"% from 52-week high",t:"n",u:"%",g:p52,hint:"Below the high is negative: −30 means 30% under the 52-week high."},
+  pos5:{l:"Position in 5-year range",t:"n",u:"",g:function(s){return rpos(s,"5y")},hint:"0 = at the 5-year low, 100 = at the 5-year high."},
+  pos10:{l:"Position in 10-year range",t:"n",u:"",g:function(s){return rpos(s,"10y")},hint:"0 = at the 10-year low, 100 = at the 10-year high."},
+  group:{l:"Group",t:"c",o:[["us","US stocks"],["etf","ETFs"],["nordic","Nordic stocks"]],g:function(s){return str(s.group).toLowerCase()}},
+  currency:{l:"Currency",t:"c",o:[["USD","USD"],["DKK","DKK"],["SEK","SEK"],["NOK","NOK"]],g:function(s){return str(s.currency||"USD").toUpperCase()}}
+};
+var OPS={n:[["<=","is at most"],["<","is below"],[">=","is at least"],[">","is above"]],c:[["is","is"],["not","is not"]]};
+function today(){return dayKey(Date.now())}
+function uid(){return Date.now().toString(36)+Math.random().toString(36).slice(2,8)}
+function cleanNum(v){if(typeof v==="string"){v=v.trim();if(v==="")return null;v=Number(v)}return num(v)?v:null}
+function nf(v,d){return num(v)?v.toLocaleString("en-US",{minimumFractionDigits:d,maximumFractionDigits:d}):"–"}
+function mny(v,cur){return num(v)?(cur?cur+" ":"")+nf(v,2):"–"}
+function qf(v){return num(v)?String(+v.toFixed(6)):"–"}
+function daysBetween(a,b){var x=Date.parse(a),y=Date.parse(b);return isFinite(x)&&isFinite(y)?Math.round((y-x)/864e5):null}
+function curOf(s){return str(s&&s.currency||"USD").toUpperCase()}
+function wlRows(){var WL=getWL();return WL?arr(WL.stocks).filter(function(s){return obj(s)&&typeof s.ticker==="string"&&s.ticker}):[]}
+function wlBy(){var m={};wlRows().forEach(function(s){m[s.ticker]=s});return m}
+function wlAsOf(){var WL=getWL();if(!WL)return"";var a=str(WL.as_of||WL.updated_at);if(a)return a;var mx="";wlRows().forEach(function(s){if(str(s.price_date)>mx)mx=str(s.price_date)});return mx}
+function spyNow(){var s=wlBy().SPY;return s&&num(s.price)?{price:s.price,date:str(s.price_date||wlAsOf()),stale:!!s.stale}:null}
+
+/* ---- storage ---- */
+function labBlank(){return{v:1,start:LAB_START,trades:[],rules:[],bench:null,rstate:{}}}
+function cleanChk(c){var o={};CHK.forEach(function(q){if(c[q[0]]==="yes"||c[q[0]]==="no")o[q[0]]=c[q[0]]});return o}
+function cleanTrade(t){if(!obj(t))return null;var q=cleanNum(t.qty),p=cleanNum(t.price);
+  if(!str(t.ticker)||(t.side!=="buy"&&t.side!=="sell")||!(q>0)||!(p>0))return null;
+  return{id:str(t.id).slice(0,40)||uid(),ts:str(t.ts).slice(0,40),date:/^\d{4}-\d{2}-\d{2}$/.test(str(t.date))?str(t.date):today(),ticker:str(t.ticker).slice(0,20),name:str(t.name).slice(0,120),side:t.side,qty:q,price:p,cur:str(t.cur||"USD").toUpperCase().slice(0,6),
+    price_date:str(t.price_date).slice(0,20),stale:!!t.stale,edited:!!t.edited,fee:Math.max(0,cleanNum(t.fee)||0),why:str(t.why).slice(0,2000),wrong:str(t.wrong).slice(0,2000),chk:obj(t.chk)?cleanChk(t.chk):null,book:str(t.book||"me").slice(0,40),bookName:str(t.bookName||"You").slice(0,80)}}
+function cleanRule(r){if(!obj(r))return null;
+  var conds=arr(r.conds).filter(obj).map(function(c){var F=RF[c.f];if(!F)return null;if(OPS[F.t].map(function(o){return o[0]}).indexOf(c.op)<0)return null;return{f:c.f,op:c.op,v:str(c.v).slice(0,20)}}).filter(Boolean);
+  var name=str(r.name).trim().slice(0,80);if(!name||!conds.length)return null;
+  var a=obj(r.auto)||{},au={on:!!a.on,amount:cleanNum(a.amount),maxPos:cleanNum(a.maxPos),tp:cleanNum(a.tp),sl:cleanNum(a.sl),days:cleanNum(a.days),noMatch:!!a.noMatch,since:str(a.since).slice(0,10),spy0:null};
+  var s0=obj(a.spy0);if(s0&&num(cleanNum(s0.price)))au.spy0={price:cleanNum(s0.price),date:str(s0.date).slice(0,20)};
+  if(au.on&&autoErrors(au).length)au.on=false;
+  return{id:str(r.id).slice(0,40)||uid(),name:name,conds:conds,auto:au}}
+function labClean(j){if(!obj(j)||(!Array.isArray(j.trades)&&!Array.isArray(j.rules)))throw new Error("This is not a Trade Lab export file.");
+  var d=labBlank();d.trades=arr(j.trades).map(cleanTrade).filter(Boolean);d.rules=arr(j.rules).map(cleanRule).filter(Boolean);
+  var b=obj(j.bench);if(b&&/^\d{4}-\d{2}-\d{2}$/.test(str(b.date)))d.bench={date:str(b.date),spy:cleanNum(b.spy),spyDate:str(b.spyDate).slice(0,20)};
+  var rs=obj(j.rstate)||{};d.rules.forEach(function(r){var x=obj(rs[r.id]);if(x)d.rstate[r.id]={lastAsOf:str(x.lastAsOf).slice(0,40),log:arr(x.log).filter(obj).slice(-40).map(function(l){return{d:str(l.d).slice(0,20),t:str(l.t).slice(0,300)}})}});
+  return d}
+function labLoad(){LAB.d=labBlank();var ls=null;
+  try{ls=window.localStorage;ls.setItem(LABKEY+"_probe","1");ls.removeItem(LABKEY+"_probe")}catch(e){LAB.ok=false}
+  try{var raw=ls?ls.getItem(LABKEY):null;if(raw){try{LAB.d=labClean(JSON.parse(raw))}catch(e){LAB.bad=true}}}catch(e){LAB.ok=false}}
+function labSave(){if(LAB.bad)LAB.bad=false;try{window.localStorage.setItem(LABKEY,JSON.stringify(LAB.d))}catch(e){LAB.ok=false}}
+function storeNote(){var box=E("div");
+  if(!LAB.ok)box.appendChild(E("div",{cls:"danger",role:"alert",text:"This browser is not letting the app save (private mode or storage blocked). Everything still works, but only until you close this page. Use Export to keep a copy."}));
+  if(LAB.bad)box.appendChild(E("div",{cls:"danger",role:"alert",text:"The saved Trade Lab data in this browser could not be read, so you are starting empty. If you have an export file, use Import."}));
+  return box}
+
+/* ---- the ledger: pure arithmetic over the journal ---- */
+function ledger(trades){var cash=LAB_START,pos={},curs={},flow={};
+  trades.slice().sort(function(a,b){return str(a.ts).localeCompare(str(b.ts))}).forEach(function(t){
+    var k=t.book+"|"+t.ticker,p=pos[k]||(pos[k]={key:k,book:t.book,bookName:t.bookName,ticker:t.ticker,name:t.name,cur:t.cur,qty:0,cost:0,realized:0,last:t.price,entryDate:t.date});
+    curs[t.cur]=1;p.last=t.price;
+    if(t.side==="buy"){var c=t.qty*t.price+t.fee;if(p.qty<=0)p.entryDate=t.date;cash-=c;flow[t.cur]=(flow[t.cur]||0)-c;p.qty+=t.qty;p.cost+=c}
+    else{var q=Math.min(t.qty,p.qty),avg=p.qty>0?p.cost/p.qty:0,pr=q*t.price-t.fee;cash+=pr;flow[t.cur]=(flow[t.cur]||0)+pr;p.realized+=pr-q*avg;p.cost-=q*avg;p.qty-=q;if(p.qty<1e-9){p.qty=0;p.cost=0}}});
+  return{cash:cash,pos:pos,curs:Object.keys(curs).sort(),flow:flow}}
+function portfolio(){var L=ledger(LAB.d.trades),by=wlBy(),open=[],vbc={};
+  Object.keys(L.pos).forEach(function(k){var p=L.pos[k];if(!(p.qty>0))return;var s=by[p.ticker];
+    p.now=s&&num(s.price)?s.price:null;p.nowDate=s?str(s.price_date):"";p.stale=!!(s&&s.stale);p.noPrice=!num(p.now);
+    p.value=(p.noPrice?p.last:p.now)*p.qty;p.avg=p.cost/p.qty;p.gain=p.value-p.cost;p.gainPct=p.cost>0?p.gain/p.cost*100:null;
+    vbc[p.cur]=(vbc[p.cur]||0)+p.value;open.push(p)});
+  open.sort(function(a,b){return a.ticker.localeCompare(b.ticker)||a.bookName.localeCompare(b.bookName)});
+  var single=L.curs.length<=1?(L.curs[0]||""):null,hv=open.reduce(function(a,p){return a+p.value},0);
+  return{cash:L.cash,open:open,pos:L.pos,curs:L.curs,flow:L.flow,single:single,valueByCur:vbc,holdings:hv,total:single!==null?L.cash+hv:null}}
+function addTrade(t){if(!LAB.d.trades.length&&!LAB.d.bench){var sp=spyNow();LAB.d.bench={date:t.date,spy:sp?sp.price:null,spyDate:sp?sp.date:""}}LAB.d.trades.push(t)}
+
+/* ---- rules ---- */
+function condMatch(c,s){var F=RF[c.f];if(!F)return false;var v=F.g(s);
+  if(F.t==="n"){var x=cleanNum(c.v);if(!num(v)||x==null)return false;return c.op==="<="?v<=x:c.op==="<"?v<x:c.op===">="?v>=x:c.op===">"?v>x:false}
+  var w=str(c.v).toLowerCase();v=str(v).toLowerCase();return c.op==="not"?v!==w:v===w}
+function ruleMatch(r,s){return arr(r.conds).length>0&&r.conds.every(function(c){return condMatch(c,s)})}
+function condText(c){var F=RF[c.f];if(!F)return"?";var op=OPS[F.t].filter(function(o){return o[0]===c.op})[0];var v=c.v;
+  if(F.t==="c"){var o=F.o.filter(function(x){return x[0].toLowerCase()===str(c.v).toLowerCase()})[0];v=o?o[1]:c.v}else{var n=cleanNum(c.v);v=num(n)?(n<0?"−"+Math.abs(n):String(n))+(F.u||""):c.v}
+  return F.l+" "+(op?op[1]:c.op)+" "+v}
+function condVal(c,s){var F=RF[c.f],v=F?F.g(s):null;if(!F)return"–";if(F.t==="n")return num(v)?(c.f==="pct_from_52w_high"?spct(v,1):Math.round(v)+" / 100"):"no data";return v||"no data"}
+function autoErrors(a){var e=[];if(!(num(a.amount)&&a.amount>0))e.push("Amount per position must be above 0.");
+  if(!(num(a.maxPos)&&a.maxPos>=1&&Math.floor(a.maxPos)===a.maxPos&&a.maxPos<=50))e.push("Max positions must be a whole number from 1 to 50.");
+  if(a.tp!=null&&!(a.tp>0))e.push("Sell-at-gain % must be above 0, or left empty.");
+  if(a.sl!=null&&!(a.sl>0))e.push("Sell-at-loss % must be above 0 (write 10 for a 10% drop), or left empty.");
+  if(a.days!=null&&!(a.days>=1&&Math.floor(a.days)===a.days))e.push("Hold days must be a whole number of 1 or more, or left empty.");
+  if(a.tp==null&&a.sl==null&&a.days==null&&!a.noMatch)e.push("Set at least one hold-until condition (gain, loss, days, or stops matching).");
+  return e}
+function exitText(a){var p=[];if(num(a.tp))p.push("up "+a.tp+"% from entry");if(num(a.sl))p.push("down "+a.sl+"% from entry");if(num(a.days))p.push("held "+a.days+" day"+(a.days===1?"":"s"));if(a.noMatch)p.push("no longer matches the rule");return p.length?"Sell when "+p.join(" OR "):"No exit set"}
+function ruleLog(r,t){var rs=LAB.d.rstate[r.id]||(LAB.d.rstate[r.id]={lastAsOf:"",log:[]});rs.log.push({d:today(),t:t});if(rs.log.length>40)rs.log=rs.log.slice(-40)}
+/* Runs each switched-on rule once per watchlist date. Called when watchlist data arrives, i.e. only while the page is open. */
+function labAuto(){if(!LAB.d||!getWL())return;var asOf=wlAsOf();if(!asOf)return;var by=wlBy(),rows=wlRows(),changed=false,dt=today();
+  LAB.d.rules.forEach(function(r){var a=r.auto;if(!a||!a.on)return;var rs=LAB.d.rstate[r.id]||(LAB.d.rstate[r.id]={lastAsOf:"",log:[]});if(rs.lastAsOf===asOf)return;
+    var L=ledger(LAB.d.trades),ins=0,outs=0,notes=[];
+    Object.keys(L.pos).forEach(function(k){var p=L.pos[k];if(p.book!==r.id||!(p.qty>0))return;var s=by[p.ticker];
+      if(!s||!num(s.price)||s.stale){notes.push(p.ticker+": no fresh price, exit not checked");return}
+      var ch=(s.price/(p.cost/p.qty)-1)*100,held=daysBetween(p.entryDate,dt),why=null;
+      if(num(a.tp)&&ch>=a.tp)why="up "+nf(ch,1)+"% (your exit: "+a.tp+"%)";
+      else if(num(a.sl)&&ch<=-a.sl)why="down "+nf(Math.abs(ch),1)+"% (your exit: "+a.sl+"%)";
+      else if(num(a.days)&&num(held)&&held>=a.days)why="held "+held+" days (your exit: "+a.days+")";
+      else if(a.noMatch&&!ruleMatch(r,s))why="no longer matches your rule";
+      if(!why)return;
+      LAB.d.trades.push({id:uid(),ts:new Date().toISOString(),date:dt,ticker:p.ticker,name:p.name,side:"sell",qty:p.qty,price:s.price,cur:p.cur,price_date:str(s.price_date),stale:false,edited:false,fee:0,why:"Rule: "+r.name+" (automatic exit: "+why+")",wrong:"",chk:null,book:r.id,bookName:r.name});outs++});
+    L=ledger(LAB.d.trades);var cash=L.cash,open=0,held={};
+    Object.keys(L.pos).forEach(function(k){var p=L.pos[k];if(p.book===r.id&&p.qty>0){open++;held[p.ticker]=1}});
+    rows.filter(function(s){return ruleMatch(r,s)}).sort(function(x,y){return x.ticker.localeCompare(y.ticker)}).forEach(function(s){
+      if(held[s.ticker]||open>=a.maxPos)return;
+      if(s.stale||!num(s.price)||s.price<=0){notes.push(s.ticker+" matches but its price is stale or missing, skipped");return}
+      var qty=+(a.amount/s.price).toFixed(6),cost=qty*s.price;
+      if(!(qty>0)||cost>cash+1e-9){notes.push(s.ticker+" matches but there is not enough paper cash, skipped");return}
+      addTrade({id:uid(),ts:new Date().toISOString(),date:dt,ticker:s.ticker,name:str(s.name).slice(0,120),side:"buy",qty:qty,price:s.price,cur:curOf(s),price_date:str(s.price_date),stale:false,edited:false,fee:0,why:"Rule: "+r.name,wrong:exitText(a),chk:null,book:r.id,bookName:r.name});
+      cash-=cost;open++;held[s.ticker]=1;ins++});
+    rs.lastAsOf=asOf;ruleLog(r,"Checked prices of "+asOf+": "+ins+" paper entr"+(ins===1?"y":"ies")+", "+outs+" paper exit"+(outs===1?"":"s")+"."+(notes.length?" "+notes.join("; ")+".":""));changed=true});
+  if(changed)labSave()}
+function ruleResults(r){var L=ledger(LAB.d.trades.filter(function(t){return t.book===r.id})),by=wlBy(),g={};
+  LAB.d.trades.forEach(function(t){if(t.book!==r.id)return;var x=g[t.cur]||(g[t.cur]={inv:0,back:0,open:0,nopx:0});if(t.side==="buy")x.inv+=t.qty*t.price+t.fee;else x.back+=t.qty*t.price-t.fee});
+  Object.keys(L.pos).forEach(function(k){var p=L.pos[k];if(!(p.qty>0))return;var s=by[p.ticker],px=s&&num(s.price)?s.price:null;g[p.cur].open+=(px==null?p.last:px)*p.qty;if(px==null)g[p.cur].nopx++});
+  return g}
+
+/* ---- small UI pieces ---- */
+function fld(label,input,hint){return E("label",{cls:"fld"},[E("span",{text:label}),input,hint?E("span",{cls:"small dim",text:hint}):null])}
+function inp(val,type,extra){var a={type:type||"text",value:val==null?"":String(val),autocomplete:"off"};if(type==="number")a.step="any";for(var k in extra||{})a[k]=extra[k];return E("input",a)}
+function btn(text,fn,c,extra){var a={type:"button",cls:"btn"+(c?" "+c:""),text:text};for(var k in extra||{})a[k]=extra[k];var b=E("button",a);b.addEventListener("click",fn);return b}
+function kvBox(pairs){return E("div",{cls:"kv"},pairs.filter(Boolean).map(function(p){return E("div",null,[E("span",{text:p[0]}),E("b",{cls:p[2]||null,text:p[1]})])}))}
+function msgBox(m){if(!m)return null;return E("div",{cls:m.kind==="ok"?"okmsg":"danger",role:m.kind==="ok"?"status":"alert"},m.lines.length>1?E("ul",null,m.lines.map(function(l){return E("li",{text:l})})):E("span",{text:m.lines[0]}))}
+function stockFacts(s){var f5=rpos(s,"5y"),f10=rpos(s,"10y"),d=p52(s);
+  var box=E("div",{cls:"facts"},[E("p",{cls:"small muted",text:"Three plain facts from the data (no opinion):"}),
+    kvBox([["Distance from 52-week high",num(d)?spct(d,1):"no data",cls(d)],
+      ["Where in 5y / 10y range",(num(f5)?Math.round(f5):"–")+" / "+(num(f10)?Math.round(f10):"–")+" (0 = low, 100 = high)"],
+      ["Price date",str(s.price_date||"unknown")+(s.stale?" (stale)":"")]])]);
+  if(s.limited_history)box.appendChild(E("p",{cls:"small warn",text:"Limited history: the 5y/10y range may cover fewer years than the label says."}));
+  return box}
+
+/* ---- Trade Lab screen ---- */
+function labState(){if(!state.lab)state.lab={f:{side:"buy",ticker:"",price:"",qty:"",fee:"",why:"",wrong:"",chk:{},sell:""},rk:{acct:"2000",rp:"1",entry:"",stop:"",fee:"0"},msg:null,dmsg:null};return state.lab}
+function summaryCard(P){var c=E("div",{cls:"card"},E("h2",{text:"Your paper account"}));
+  if(P.single!==null){var cur=P.single,u=cur?"":" units",ch=P.total-LAB_START;
+    c.appendChild(kvBox([["Cash",mny(P.cash,cur)+u],["Holdings value",mny(P.holdings,cur)+u],["Account value",mny(P.total,cur)+u],["Change vs the 2,000 start",(ch>0?"+":ch<0?"−":"")+nf(Math.abs(ch),2)+" ("+spct(ch/LAB_START*100,2)+")",cls(ch)]]));
+    c.appendChild(E("p",{cls:"small dim",text:cur?"All your trades are in "+cur+", so the 2,000 start is counted as "+cur+" 2,000. No currency conversion is done anywhere.":"Start: 2,000 pretend units. Each trade is counted in the currency of the stock you pick; no conversion is done."}))}
+  else{c.appendChild(E("p",{cls:"warn",text:"Your trades use more than one currency ("+P.curs.join(", ")+"). The app has no exchange rates, so it does not add them together and shows no single total."}));
+    var pairs=[["Cash left (not converted)",nf(P.cash,2)+" units"]];
+    P.curs.forEach(function(cu){pairs.push(["Holdings in "+cu,mny(P.valueByCur[cu]||0,cu)]);pairs.push(["Net cash moved in "+cu,(P.flow[cu]<0?"−":"+")+mny(Math.abs(P.flow[cu]),cu)])});
+    c.appendChild(kvBox(pairs));
+    c.appendChild(E("p",{cls:"small dim",text:"Cash is the 2,000 start minus what you spent plus what you got back, with 1 unit = 1 of each stock's own currency. That mixes currencies, so treat it as a rough counter only."}))}
+  if(P.open.some(function(p){return p.noPrice}))c.appendChild(E("p",{cls:"small warn",text:"Some holdings have no current price in the watchlist, so they are valued at your last trade price."}));
+  return c}
+function holdingsCard(P){var c=E("div",{cls:"card"},E("h2",{text:"Holdings"}));
+  if(!P.open.length){c.appendChild(emptyD("No paper holdings.","Log a paper buy below. Nothing real is bought."));return c}
+  var tb=E("tbody");
+  P.open.forEach(function(p){var sb=btn("Sell",function(){var L=labState();L.f.side="sell";L.f.sell=p.key;L.f.price=String(p.noPrice?p.last:p.now);L.f.qty="";L.msg=null;render("lab");var f=document.getElementById("tradeform");if(f&&f.scrollIntoView)f.scrollIntoView()},null,{"aria-label":"Paper sell "+p.ticker+" ("+p.bookName+")"});
+    tb.appendChild(E("tr",null,[E("td",null,[E("b",{text:p.ticker}),E("div",{cls:"small muted",text:p.bookName==="You"?"You":"Rule: "+p.bookName})]),
+      E("td",{cls:"n",text:qf(p.qty)}),E("td",{cls:"n",text:mny(p.avg,p.cur)}),
+      E("td",{cls:"n"},[p.noPrice?E("span",{cls:"dim",text:"no price"}):mny(p.now,p.cur),p.stale?E("div",null,E("span",{cls:"pill amber",text:"stale"})):null,p.nowDate?E("div",{cls:"small dim",text:p.nowDate}):null]),
+      E("td",{cls:"n",text:mny(p.value,p.cur)}),
+      E("td",{cls:"n "+cls(p.gain)},[(p.gain>0?"+":p.gain<0?"−":"")+mny(Math.abs(p.gain),p.cur),E("div",{cls:"small",text:spct(p.gainPct,1)})]),E("td",null,sb)]))});
+  c.appendChild(E("div",{cls:"tblwrap"},E("table",null,[E("thead",null,E("tr",null,["Stock","Qty","Avg cost","Price now","Value","Gain/loss",""].map(function(h,i){return E("th",{cls:i>0&&i<6?"n":null,text:h})}))),tb])));
+  c.appendChild(E("p",{cls:"small dim",text:"Avg cost includes any fee you typed. Gain/loss is in each stock's own currency."}));
+  return c}
+function tradeCard(P){var L=labState(),f=L.f,by=wlBy(),rows=wlRows().slice().sort(function(a,b){return a.ticker.localeCompare(b.ticker)});
+  var c=E("div",{cls:"card",id:"tradeform"},[E("h2",{text:"Log a paper trade"}),E("p",{cls:"small muted",text:"Pretend money only. Use the latest price or type your own. You write down why, and what would prove you wrong."})]);
+  var seg=E("div",{cls:"controls",role:"group","aria-label":"Paper buy or sell"});
+  [["buy","Paper buy"],["sell","Paper sell"]].forEach(function(o){var b=btn(o[1],function(){f.side=o[0];L.msg=null;refreshTrade()},null,{"aria-pressed":String(f.side===o[0])});b.className="chip";seg.appendChild(b)});
+  c.appendChild(seg);add(c,msgBox(L.msg));
+  var priceIn,qtyIn,feeIn,prev=E("p",{cls:"small muted",id:"lab-prev","aria-live":"polite"}),s=null,p=null;
+  function cost(){var pr=cleanNum(f.price),q=cleanNum(f.qty),fe=cleanNum(f.fee)||0;return num(pr)&&num(q)?q*pr:null}
+  function upd(){var v=cost(),fe=cleanNum(f.fee)||0,cu=s?curOf(s):p?p.cur:"";
+    if(v==null){prev.textContent="Enter price and quantity to see the total.";return}
+    if(f.side==="buy")prev.textContent="Cost: "+mny(v+fe,cu)+(fe?" (incl. fee "+nf(fe,2)+")":"")+" · paper cash after: "+nf(P.cash-v-fe,2)+(P.single?" "+P.single:" units");
+    else prev.textContent="You get back: "+mny(v-fe,cu)+(fe?" (after fee "+nf(fe,2)+")":"")}
+  function wire(el,key){el.addEventListener("input",function(){f[key]=el.value;upd()});return el}
+  if(f.side==="buy"){
+    if(!rows.length){c.appendChild(emptyD("No price data yet.","Paper buys use watchlist prices. They appear once the watchlist loads."));return c}
+    var sel=E("select",{id:"lab-ticker"});sel.appendChild(E("option",{value:"",text:"Pick a stock…"}));
+    rows.forEach(function(r){sel.appendChild(E("option",{value:r.ticker,selected:r.ticker===f.ticker,text:r.ticker+" · "+str(r.name).slice(0,40)+" ("+curOf(r)+")"}))});
+    sel.addEventListener("change",function(){f.ticker=sel.value;var r=by[sel.value];f.price=r&&num(r.price)?String(r.price):"";L.msg=null;refreshTrade()});
+    c.appendChild(fld("Stock",sel));
+    s=by[f.ticker]||null;
+    if(s){c.appendChild(E("p",null,["Latest price: ",E("b",{text:mny(s.price,curOf(s))})," on ",str(s.price_date||"unknown date"),s.stale?" ":null,s.stale?E("span",{cls:"pill amber",title:"Price could not be refreshed on the last run",text:"stale: price may be old"}):null]));
+      c.appendChild(stockFacts(s));
+      if(P.curs.length&&P.curs.indexOf(curOf(s))<0)c.appendChild(E("p",{cls:"warn small",text:"This stock is priced in "+curOf(s)+", your other trades are in "+P.curs.join(", ")+". The app does not convert currencies, so after this your totals are shown per currency."}))}
+  }else{
+    if(!P.open.length){c.appendChild(emptyD("Nothing to sell.","You have no paper holdings yet."));return c}
+    var ps=E("select",{id:"lab-sellpos"});ps.appendChild(E("option",{value:"",text:"Pick a holding…"}));
+    P.open.forEach(function(x){ps.appendChild(E("option",{value:x.key,selected:x.key===f.sell,text:x.ticker+" · "+(x.bookName==="You"?"You":"Rule: "+x.bookName)+" · "+qf(x.qty)+" held"}))});
+    ps.addEventListener("change",function(){f.sell=ps.value;var x=P.pos[ps.value];f.price=x?String(num(x.now)?x.now:x.last):"";L.msg=null;refreshTrade()});
+    c.appendChild(fld("Holding",ps));
+    p=P.open.filter(function(x){return x.key===f.sell})[0]||null;
+    if(p)c.appendChild(E("p",{cls:"small muted",text:"You hold "+qf(p.qty)+" at avg "+mny(p.avg,p.cur)+". Latest price: "+(p.noPrice?"none in the watchlist":mny(p.now,p.cur)+(p.nowDate?" on "+p.nowDate:"")+(p.stale?" (stale)":""))+"."}))}
+  priceIn=wire(inp(f.price,"number",{id:"lab-price",min:"0"}),"price");qtyIn=wire(inp(f.qty,"number",{id:"lab-qty",min:"0"}),"qty");feeIn=wire(inp(f.fee,"number",{id:"lab-fee",min:"0",placeholder:"0"}),"fee");
+  c.appendChild(E("div",{cls:"row3"},[fld("Price",priceIn,"Editable"),fld("Quantity",qtyIn,"Fractions OK"),fld("Fee",feeIn,"Optional")]));
+  if(f.side==="sell"&&p)c.appendChild(btn("Sell all ("+qf(p.qty)+")",function(){f.qty=String(p.qty);qtyIn.value=f.qty;upd()}));
+  c.appendChild(prev);upd();
+  var why=E("textarea",{id:"lab-why",rows:2,text:f.why}),wrong=E("textarea",{id:"lab-wrong",rows:2,text:f.wrong});
+  why.addEventListener("input",function(){f.why=why.value});wrong.addEventListener("input",function(){f.wrong=wrong.value});
+  c.appendChild(fld("Why I'm doing this (required)",why));c.appendChild(fld("What would prove me wrong (required)",wrong));
+  if(f.side==="buy"){var ck=E("fieldset",{cls:"chk"},E("legend",{text:"Pre-trade checklist: answer all 8 (saved with the trade)"}));
+    CHK.forEach(function(q){var seg2=E("div",{cls:"seg",role:"group","aria-label":q[1]});
+      ["yes","no"].forEach(function(a){var b=btn(a==="yes"?"Yes":"No",function(){f.chk[q[0]]=a;Array.prototype.forEach.call(seg2.children,function(x){x.setAttribute("aria-pressed",String(x===b))})},null,{"aria-pressed":String(f.chk[q[0]]===a),"data-q":q[0],"data-a":a});b.className="chip";seg2.appendChild(b)});
+      ck.appendChild(E("div",{cls:"qrow"},[E("span",{text:q[1]}),seg2]))});
+    c.appendChild(ck)}
+  c.appendChild(E("div",{cls:"btnrow"},btn(f.side==="buy"?"Log paper buy":"Log paper sell",function(){submitTrade(P)},"primary",{id:"lab-submit"})));
+  return c}
+function refreshTrade(){var old=document.getElementById("tradeform");if(old)old.parentNode.replaceChild(tradeCard(portfolio()),old)}
+function submitTrade(P){var L=labState(),f=L.f,e=[],by=wlBy(),pr=cleanNum(f.price),q=cleanNum(f.qty),fee=f.fee===""?0:cleanNum(f.fee),s=null,p=null;
+  if(f.side==="buy"){s=by[f.ticker];if(!s)e.push("Pick a stock.")}else{p=P.open.filter(function(x){return x.key===f.sell})[0];if(!p)e.push("Pick a holding to sell.")}
+  if(!(pr>0))e.push("Enter a price above 0.");
+  if(!(q>0))e.push("Enter a quantity above 0 (fractions are fine).");
+  if(fee==null||fee<0)e.push("The fee must be 0 or more.");
+  if(!str(f.why).trim())e.push("Write why you're doing this.");
+  if(!str(f.wrong).trim())e.push("Write what would prove you wrong.");
+  if(f.side==="buy"&&CHK.some(function(x){return !f.chk[x[0]]}))e.push("Answer all 8 checklist questions (yes or no).");
+  if(!e.length&&f.side==="buy"&&q*pr+fee>P.cash+1e-9)e.push("Not enough paper cash: this costs "+nf(q*pr+fee,2)+", you have "+nf(P.cash,2)+".");
+  if(!e.length&&f.side==="sell"&&q>p.qty+1e-9)e.push("You only hold "+qf(p.qty)+" "+p.ticker+".");
+  if(e.length){L.msg={kind:"err",lines:e};refreshTrade();var m=document.querySelector("#tradeform .danger");if(m&&m.scrollIntoView)m.scrollIntoView({block:"center"});return}
+  var t={id:uid(),ts:new Date().toISOString(),date:today(),side:f.side,qty:f.side==="sell"?Math.min(q,p.qty):q,price:pr,fee:fee,why:str(f.why).trim().slice(0,2000),wrong:str(f.wrong).trim().slice(0,2000)};
+  if(s){t.ticker=s.ticker;t.name=str(s.name).slice(0,120);t.cur=curOf(s);t.price_date=str(s.price_date);t.stale=!!s.stale;t.edited=!(num(s.price)&&Math.abs(s.price-pr)<1e-9);t.chk=cleanChk(f.chk);t.book="me";t.bookName="You"}
+  else{var w=by[p.ticker];t.ticker=p.ticker;t.name=p.name;t.cur=p.cur;t.price_date=w?str(w.price_date):"";t.stale=!!(w&&w.stale);t.edited=!(w&&num(w.price)&&Math.abs(w.price-pr)<1e-9);t.chk=null;t.book=p.book;t.bookName=p.bookName}
+  addTrade(t);labSave();
+  L.msg={kind:"ok",lines:["Logged: paper "+t.side+" "+qf(t.qty)+" "+t.ticker+" at "+mny(t.price,t.cur)+". Nothing real was bought or sold."]};
+  f.qty="";f.fee="";f.why="";f.wrong="";f.chk={};if(t.side==="sell")f.sell="";
+  render("lab")}
+function riskCard(){var L=labState(),k=L.rk,c=E("div",{cls:"card",id:"riskcard"},[E("h2",{text:"Risk calculator"}),E("p",{cls:"small muted",text:"Calculator, not advice. It only does arithmetic on numbers you type, for buying (not short selling)."})]);
+  var out=E("div",{id:"rk-out","aria-live":"polite"});
+  function f(lbl,key,hint){var i=inp(k[key],"number",{id:"rk-"+key,min:"0"});i.addEventListener("input",function(){k[key]=i.value;calc()});return fld(lbl,i,hint)}
+  c.appendChild(E("div",{cls:"row3"},[f("Account size","acct"),f("Risk per trade %","rp"),f("Round-trip fee","fee","Buy + sell fees, added to the loss")]));
+  c.appendChild(E("div",{cls:"row3"},[f("Entry price","entry"),f("Stop price","stop","Where you get out if wrong")]));
+  function calc(){out.textContent="";var r=riskMath(k);
+    if(r.err){out.appendChild(E("p",{cls:"muted",text:r.err}));return}
+    out.appendChild(kvBox([["Max loss you allow",nf(r.maxLoss,2)],["Loss per share to stop",nf(r.per,2)],["Position size",r.shares+" share"+(r.shares===1?"":"s")],["Position value",nf(r.value,2)],["Share of account",nf(r.pctAcct,1)+"%"],["Loss if stop is hit (incl. fee)",nf(r.loss,2)]]));
+    if(r.shares===0)out.appendChild(E("p",{cls:"warn",text:"Your risk budget is smaller than the loss on one share, so 0 whole shares fit."+(r.frac>0?" With fractional shares: "+nf(r.frac,4)+".":"")}));
+    else if(r.frac-r.shares>1e-6)out.appendChild(E("p",{cls:"small dim",text:"Rounded down to whole shares. With fractional shares: "+nf(r.frac,4)+"."}));
+    r.warn.forEach(function(w){out.appendChild(E("div",{cls:"danger",role:"alert",text:w}))})}
+  c.appendChild(out);calc();return c}
+function riskMath(k){var a=cleanNum(k.acct),rp=cleanNum(k.rp),en=cleanNum(k.entry),st=cleanNum(k.stop),fe=k.fee===""?0:cleanNum(k.fee);
+  if(!(a>0)||!(rp>0)||!(en>0)||!(st>0)||fe==null||fe<0)return{err:"Fill in account size, risk %, entry and stop (all above 0; fee 0 or more)."};
+  if(st>=en)return{err:"The stop must be below the entry. This calculator only handles buying, not short selling."};
+  var maxLoss=a*rp/100,per=en-st,budget=maxLoss-fe;
+  if(budget<=0)return{err:"The fee alone ("+nf(fe,2)+") uses up your whole risk budget ("+nf(maxLoss,2)+")."};
+  var frac=budget/per,shares=Math.floor(frac+1e-9),value=shares*en,pctA=value/a*100,w=[];
+  if(rp>2)w.push("Risk above 2%: you would lose "+nf(rp,1)+"% of the account on one trade if the stop is hit.");
+  if(pctA>25)w.push("Big position: this one stock would be "+nf(pctA,1)+"% of the account (over 25%).");
+  if(value>a)w.push("This position costs more than the whole account.");
+  return{maxLoss:maxLoss,per:per,frac:frac,shares:shares,value:value,pctAcct:pctA,loss:shares*per+fe,warn:w}}
+MC.riskMath=riskMath;MC.ledger=ledger;
+function snapEntries(from){var I=DATA.archIdx;return I?arr(I.snapshots).filter(function(s){return obj(s)&&/^\d{4}-\d{2}-\d{2}$/.test(str(s.date))&&(!from||str(s.date)>=from)}).sort(function(a,b){return str(a.date).localeCompare(str(b.date))}):[]}
+function needSnaps(ents,tab){var miss=ents.filter(function(e){return DATA.snaps[str(e.date)]===undefined});if(miss.length)Promise.all(miss.map(loadSnap)).then(function(){if(state.tab===tab)rerender()});return miss.length||ents.some(function(e){return DATA.snaps[str(e.date)]==="loading"})}
+function snapPrices(sn){var m={};arr(sn&&sn.watchlist).forEach(function(s){if(obj(s)&&s.ticker&&num(s.price))m[String(s.ticker)]=s.price});return m}
+function scoreCard(P){var c=E("div",{cls:"card"},[E("h2",{text:"Scoreboard: you vs doing nothing"}),E("p",{cls:"small muted",text:"\"Doing nothing\" = putting the same 2,000 into SPY (a fund that follows the S&P 500) on your first paper trade date and leaving it."})]);
+  c.appendChild(E("p",{cls:"small",text:"Studies of real brokerage accounts keep finding that most people who trade actively end up behind a plain index fund over time, mostly because of costs and timing. This shows whether that is true for you."}));
+  var b=LAB.d.bench;
+  if(!LAB.d.trades.length||!b){c.appendChild(emptyD("No paper trades yet.","After your first trade this compares your account with simply buying SPY that day."));return c}
+  if(P.single===null){c.appendChild(E("p",{cls:"warn",text:"Your trades mix currencies ("+P.curs.join(", ")+") and SPY is in USD. Without exchange rates a fair comparison is not possible, so none is shown."}));return c}
+  if(P.single&&P.single!=="USD"){c.appendChild(E("p",{cls:"warn",text:"Your trades are in "+P.single+" but SPY is priced in USD. Without exchange rates a fair comparison is not possible, so none is shown."}));return c}
+  var spy0=b.spy;
+  if(!num(spy0)){var se=snapEntries(b.date).filter(function(s){return str(s.date)===b.date});if(se.length){needSnaps(se,"lab");var sp=snapPrices(obj(DATA.snaps[b.date]));if(num(sp.SPY)){spy0=sp.SPY;b.spy=spy0;b.spyDate=b.date+" (archive)";labSave()}}}
+  if(!num(spy0)){c.appendChild(E("p",{cls:"warn",text:"No SPY price was available for your start date ("+b.date+"), so there is no comparison. Nothing is filled in by guessing."}));return c}
+  var sn=spyNow(),sh=LAB_START/spy0;
+  c.appendChild(E("p",{cls:"small dim",text:"Start "+b.date+": SPY at "+mny(spy0,"USD")+(b.spyDate?" (price date "+b.spyDate+")":"")+" → "+qf(+sh.toFixed(6))+" SPY shares for 2,000."}));
+  if(!sn){c.appendChild(E("p",{cls:"warn",text:"No current SPY price in the watchlist, so today's comparison cannot be made."}))}
+  else{var sv=sh*sn.price,diff=P.total-sv;
+    c.appendChild(kvBox([["Your paper account now",mny(P.total,"USD"),cls(P.total-LAB_START)],["2,000 left in SPY now",mny(sv,"USD"),cls(sv-LAB_START)],["You vs doing nothing",(diff>0?"+":diff<0?"−":"")+mny(Math.abs(diff),"USD"),cls(diff)]]));
+    c.appendChild(E("p",{cls:"small dim",text:"SPY price "+sn.date+(sn.stale?" (stale)":"")+". Dividends are not included."}))}
+  /* over time: saved archive days since the start, valued with that day's saved prices */
+  var ents=snapEntries(b.date).slice(-60),loading=needSnaps(ents,"lab"),tb=E("tbody"),n=0;
+  ents.forEach(function(en){var d=str(en.date),sn2=DATA.snaps[d];if(!obj(sn2))return;var px=snapPrices(sn2),L=ledger(LAB.d.trades.filter(function(t){return t.date<=d})),v=L.cash,miss=[];
+    Object.keys(L.pos).forEach(function(k){var p=L.pos[k];if(!(p.qty>0))return;if(num(px[p.ticker]))v+=p.qty*px[p.ticker];else miss.push(p.ticker)});n++;
+    tb.appendChild(E("tr",null,[E("td",{text:d}),E("td",{cls:"n",text:miss.length?"missing price: "+miss.join(", "):mny(v,"USD")}),E("td",{cls:"n",text:num(px.SPY)?mny(sh*px.SPY,"USD"):"no SPY price saved"})]))});
+  if(n)c.appendChild(E("div",{cls:"tblwrap"},[E("h3",{style:"margin-top:12px",text:"Over time (saved days)"}),E("table",null,[E("thead",null,E("tr",null,[E("th",{text:"Saved day"}),E("th",{cls:"n",text:"Your account"}),E("th",{cls:"n",text:"2,000 in SPY"})])),tb])]));
+  else c.appendChild(E("p",{cls:"small muted",text:loading?"Loading saved days…":"No saved archive days since your start yet. The archive saves one day per live run, so this grows over time. Missing days are left out, never filled in."}));
+  return c}
+function journalCard(P){var c=E("div",{cls:"card"},E("h2",{text:"Trade journal"}));
+  var tr=LAB.d.trades.slice().sort(function(a,b){return str(b.ts).localeCompare(str(a.ts))});
+  if(!tr.length){c.appendChild(emptyD("Your journal is empty.","Every paper trade lands here with your reasons, so you can check later whether they held up."));return c}
+  var ul=E("ul",{cls:"list"});
+  tr.forEach(function(t){var li=E("li",null,[E("div",null,[E("b",{text:t.date+" · Paper "+t.side+" "+qf(t.qty)+" "+t.ticker+" at "+mny(t.price,t.cur)}),t.fee?E("span",{cls:"small dim",text:" · fee "+nf(t.fee,2)}):null]),
+      E("div",{cls:"meta small"},[E("span",{cls:"pill",text:t.book==="me"?"You":"Rule: "+t.bookName}),t.stale?E("span",{cls:"pill amber",text:"stale price"}):null,t.edited?E("span",{cls:"pill",text:"price typed by you"}):null,t.price_date?E("span",{cls:"dim",text:"price date "+t.price_date}):null]),
+      E("div",{cls:"small"},[E("span",{cls:"muted",text:"Why: "}),E("span",{cls:"jwhy",text:t.why})]),
+      t.wrong?E("div",{cls:"small"},[E("span",{cls:"muted",text:"Proved wrong if: "}),E("span",{text:t.wrong})]):null]);
+    if(t.chk){var good=CHK.filter(function(q){return t.chk[q[0]]===q[2]}).length;
+      li.appendChild(E("details",null,[E("summary",{text:"Checklist: "+good+" of 8 careful answers"}),E("ul",{cls:"small"},CHK.map(function(q){return E("li",{text:q[1]+" "+(t.chk[q[0]]==="yes"?"Yes":t.chk[q[0]]==="no"?"No":"–")})}))]))}
+    ul.appendChild(li)});
+  c.appendChild(ul);return c}
+function dataCard(){var L=labState(),c=E("div",{cls:"card"},[E("h2",{text:"Your data"}),E("p",{cls:"small muted",text:"Trades, rules and the journal live only in this browser on this device. Nothing is sent anywhere. Export a file now and then to keep a copy, or to move it to another device."})]);
+  add(c,msgBox(L.dmsg));
+  var file=E("input",{type:"file",accept:"application/json,.json",cls:"sr lab-import","aria-label":"Choose a Trade Lab export file"});
+  file.addEventListener("change",function(){var fl=file.files&&file.files[0];if(!fl)return;var rd=new FileReader();
+    rd.onload=function(){try{var d=labClean(JSON.parse(String(rd.result)));if(!window.confirm("Replace your current Trade Lab trades and rules with the file ("+d.trades.length+" trades, "+d.rules.length+" rules)?")){L.dmsg={kind:"ok",lines:["Import cancelled. Nothing changed."]};render(state.tab);return}
+        LAB.d=d;labSave();L.dmsg={kind:"ok",lines:["Imported "+d.trades.length+" trades and "+d.rules.length+" rules."]}}catch(e){L.dmsg={kind:"err",lines:["Could not import: "+(e&&e.message?e.message:"unreadable file")]}}render(state.tab)};
+    rd.onerror=function(){L.dmsg={kind:"err",lines:["Could not read that file."]};render(state.tab)};rd.readAsText(fl)});
+  c.appendChild(E("div",{cls:"btnrow"},[btn("Export JSON",labExport,"lab-export"),btn("Import JSON",function(){file.click()},"lab-import-btn"),file,
+    btn("Start over",function(){if(!window.confirm("Delete all paper trades, rules and the journal in this browser? This cannot be undone (export first if you want a copy)."))return;LAB.d=labBlank();labSave();L.dmsg={kind:"ok",lines:["Started over with a fresh 2,000."]};render(state.tab)},"del lab-reset")]));
+  return c}
+function labExport(){var data=JSON.stringify({app:"Market Compass Trade Lab",exported_at:new Date().toISOString(),v:1,start:LAB_START,trades:LAB.d.trades,rules:LAB.d.rules,bench:LAB.d.bench,rstate:LAB.d.rstate},null,1);
+  var url=URL.createObjectURL(new Blob([data],{type:"application/json"})),a=E("a",{href:url,download:"market-compass-trade-lab-"+today()+".json"});document.body.appendChild(a);a.click();setTimeout(function(){URL.revokeObjectURL(url);a.remove()},1000)}
+R.lab=function(){labState();var root=E("div"),P=portfolio();
+  root.appendChild(E("div",{cls:"head"},[E("div",null,[E("h1",{id:"h-lab",text:"Trade Lab"}),E("div",{cls:"sub",text:"Practise with pretend money: a 2,000 paper account, a risk calculator and a checklist. You choose every trade."})]),statusChip()]));
+  root.appendChild(E("div",{cls:"banner",role:"note",text:"Practice with pretend money. Not investment advice. Nothing here connects to Nordnet or any broker, and no real orders are placed."}));
+  root.appendChild(storeNote());
+  if(!wlRows().length)root.appendChild(!getWL()&&LOAD.wl===undefined?emptyD("Loading prices…"):emptyD("No price data yet.","Paper trades need watchlist prices. The risk calculator below still works."));
+  root.appendChild(summaryCard(P));root.appendChild(holdingsCard(P));
+  if(wlRows().length||P.open.length)root.appendChild(tradeCard(P));
+  root.appendChild(riskCard());root.appendChild(scoreCard(P));root.appendChild(journalCard(P));root.appendChild(dataCard());
+  return root};
+
+/* ---- My Rules screen ---- */
+function rulesState(){if(!state.rules)state.rules={draft:null,run:{},test:{},err:{},msg:null};if(!state.rules.draft)state.rules.draft={id:null,name:"",conds:[{f:"pct_from_52w_high",op:"<=",v:""}]};return state.rules}
+function editorCard(){var S2=rulesState(),d=S2.draft,c=E("div",{cls:"card",id:"ruleeditor"},E("h2",{text:d.id?"Edit rule":"New rule"}));
+  add(c,msgBox(S2.msg));
+  var nm=inp(d.name,"text",{id:"rule-name",maxlength:"80",placeholder:"e.g. Deep dip ETFs"});nm.addEventListener("input",function(){d.name=nm.value});
+  c.appendChild(fld("Rule name",nm));
+  c.appendChild(E("p",{cls:"small muted",text:"All conditions must be true (joined by AND)."}));
+  d.conds.forEach(function(cd,i){var F=RF[cd.f]||RF.pct_from_52w_high;
+    var fs=E("select",{"aria-label":"Condition "+(i+1)+" field",cls:"rc-f"});Object.keys(RF).forEach(function(k){fs.appendChild(E("option",{value:k,selected:k===cd.f,text:RF[k].l}))});
+    fs.addEventListener("change",function(){cd.f=fs.value;var F2=RF[cd.f];cd.op=OPS[F2.t][0][0];cd.v=F2.t==="c"?F2.o[0][0]:"";refreshEditor()});
+    var os=E("select",{"aria-label":"Condition "+(i+1)+" comparison",cls:"rc-op"});OPS[F.t].forEach(function(o){os.appendChild(E("option",{value:o[0],selected:o[0]===cd.op,text:o[1]}))});os.addEventListener("change",function(){cd.op=os.value});
+    var vi;if(F.t==="c"){vi=E("select",{"aria-label":"Condition "+(i+1)+" value",cls:"rc-v"});F.o.forEach(function(o){vi.appendChild(E("option",{value:o[0],selected:o[0]===cd.v,text:o[1]}))});if(!cd.v)cd.v=F.o[0][0];vi.addEventListener("change",function(){cd.v=vi.value})}
+    else{vi=inp(cd.v,"number",{"aria-label":"Condition "+(i+1)+" number",cls:"rc-v"});vi.addEventListener("input",function(){cd.v=vi.value})}
+    var rm=btn("Remove",function(){d.conds.splice(i,1);if(!d.conds.length)d.conds.push({f:"pct_from_52w_high",op:"<=",v:""});refreshEditor()},"del",{"aria-label":"Remove condition "+(i+1)});
+    c.appendChild(E("div",{cls:"cond"},[i?E("div",{cls:"small dim andlbl",text:"AND"}):null,fs,os,vi,rm,F.hint?E("div",{cls:"small dim",style:"grid-column:1/-1",text:F.hint}):null]))});
+  c.appendChild(E("div",{cls:"btnrow"},[btn("+ Add condition",function(){d.conds.push({f:"pct_from_52w_high",op:"<=",v:""});refreshEditor()},null,{id:"rule-addcond"}),
+    btn(d.id?"Save changes":"Save rule",saveDraft,"primary",{id:"rule-save"}),d.id?btn("Cancel",function(){S2.draft=null;S2.msg=null;render("rules")},null,{id:"rule-cancel"}):null]));
+  return c}
+function refreshEditor(){var old=document.getElementById("ruleeditor");if(old)old.parentNode.replaceChild(editorCard(),old)}
+function saveDraft(){var S2=rulesState(),d=S2.draft,e=[];var name=str(d.name).trim();if(!name)e.push("Give the rule a name.");
+  d.conds.forEach(function(cd,i){var F=RF[cd.f];if(F&&F.t==="n"&&cleanNum(cd.v)==null)e.push("Condition "+(i+1)+": type a number.")});
+  if(e.length){S2.msg={kind:"err",lines:e};refreshEditor();return}
+  var conds=d.conds.map(function(cd){return{f:cd.f,op:cd.op,v:str(cd.v)}});
+  if(d.id){var r=LAB.d.rules.filter(function(x){return x.id===d.id})[0];if(r){r.name=name.slice(0,80);r.conds=conds}S2.msg={kind:"ok",lines:["Saved changes to \""+name+"\"."]}}
+  else{LAB.d.rules.push({id:uid(),name:name.slice(0,80),conds:conds,auto:{on:false,amount:null,maxPos:null,tp:null,sl:null,days:null,noMatch:false,since:"",spy0:null}});S2.msg={kind:"ok",lines:["Saved rule \""+name+"\"."]}}
+  labSave();S2.draft=null;render("rules")}
+function runCard(r){var rows=wlRows(),box=E("div",{cls:"runbox","aria-live":"polite"});
+  if(!rows.length){box.appendChild(emptyD("No price data yet.","Run now needs the watchlist."));return box}
+  var m=rows.filter(function(s){return ruleMatch(r,s)}).sort(function(a,b){return a.ticker.localeCompare(b.ticker)});
+  box.appendChild(E("p",null,[E("b",{cls:"runcount",text:m.length+" of "+rows.length}),E("span",{text:" watchlist tickers match your rule today (prices as of "+(wlAsOf()||"unknown")+"). Listed A–Z, not ranked."})]));
+  if(!m.length){box.appendChild(E("p",{cls:"small muted",text:"Nothing matches your rule today. Tickers with missing data for a condition never match."}));return box}
+  var fs=[];r.conds.forEach(function(cd){if(fs.indexOf(cd.f)<0)fs.push(cd.f)});
+  box.appendChild(E("div",{cls:"tblwrap"},E("table",null,[E("thead",null,E("tr",null,[E("th",{text:"Ticker"}),E("th",{cls:"n",text:"Price"})].concat(fs.map(function(f){return E("th",{text:RF[f].l})}),[E("th",{text:"Result"})]))),
+    E("tbody",null,m.map(function(s){return E("tr",null,[E("td",null,[E("b",{text:s.ticker}),E("div",{cls:"small muted",text:str(s.name)})]),E("td",{cls:"n"},[mny(s.price,curOf(s)),s.stale?E("div",null,E("span",{cls:"pill amber",text:"stale"})):null]),].concat(fs.map(function(f){return E("td",{text:condVal({f:f},s)})}),[E("td",{cls:"small",text:"matches your rule"})]))}))])));
+  return box}
+function testCard(r){var box=E("div",{cls:"runbox","aria-live":"polite"}),I=DATA.archIdx;
+  if(!I){box.appendChild(E("p",{cls:"muted",text:LOAD.archIdx===undefined?"Loading the archive…":"The archive of saved days is not available, so nothing can be tested on history."}));return box}
+  var ents=snapEntries(),n=ents.length;
+  if(n<BT_MIN_DAYS){box.appendChild(E("p",{cls:"warn",text:"History is too short to backtest. The archive has "+n+" saved day"+(n===1?"":"s")+"; a test needs at least "+BT_MIN_DAYS+". Nothing is simulated or made up."}));box.appendChild(E("p",{cls:"small muted",text:"The live job saves one day each time it runs, so this becomes possible later."}));return box}
+  if(r.conds.some(function(cd){return cd.f==="pos5"||cd.f==="pos10"})){box.appendChild(E("p",{cls:"warn",text:"This rule uses the 5- or 10-year range. Saved days only store price and distance from the 52-week high, so it cannot be tested on history."}));return box}
+  if(needSnaps(ents,"rules")){box.appendChild(E("p",{cls:"muted",text:"Loading "+n+" saved days…"}));return box}
+  var ok=ents.filter(function(e){return obj(DATA.snaps[str(e.date)])}),last=ok[ok.length-1],lp=snapPrices(DATA.snaps[str(last.date)]),by=wlBy(),hits=0,sum=0,spySum=0,spyN=0,up=0,days=0;
+  ok.slice(0,-1).forEach(function(e){var sn=DATA.snaps[str(e.date)],px=snapPrices(sn),any=false;
+    arr(sn.watchlist).forEach(function(w){if(!obj(w)||!w.ticker||!num(w.price)||!num(lp[w.ticker]))return;var cur=by[w.ticker]||{};var s={ticker:w.ticker,price:w.price,pct_from_52w_high:w.pct_from_52w_high,group:cur.group,currency:cur.currency};
+      if(!ruleMatch(r,s))return;any=true;hits++;var fr=(lp[w.ticker]/w.price-1)*100;sum+=fr;if(fr>0)up++;
+      if(num(px.SPY)&&num(lp.SPY)){spySum+=(lp.SPY/px.SPY-1)*100;spyN++}});if(any)days++});
+  box.appendChild(E("p",{cls:"small muted",text:"Tested on "+ok.length+" saved days ("+str(ok[0].date)+" to "+str(last.date)+"). For each day, the tickers that matched, and how their price changed from that day to the last saved day. Group and currency are taken from today's list."}));
+  if(!hits){box.appendChild(E("p",{text:"No ticker matched your rule on any saved day."}));return box}
+  box.appendChild(kvBox([["Days with a match",String(days)],["Matches in total",String(hits)],["Avg change after a match",spct(sum/hits,1),cls(sum/hits)],["SPY over the same windows",spyN?spct(spySum/spyN,1):"no SPY data",cls(spyN?spySum/spyN:null)],["Matches higher on the last day",Math.round(up/hits*100)+"%"]]));
+  box.appendChild(E("p",{cls:"small dim",text:"Price change only, no dividends or fees. Overlapping windows from the same stock count many times. Past matches do not predict future results."}));
+  return box}
+function autoCard(r){var S2=rulesState(),a=r.auto,rs=LAB.d.rstate[r.id],c=E("div",{cls:"autobox"},E("h3",{text:"Rule on paper"}));
+  c.appendChild(E("p",{cls:"small muted",text:"Automatic paper trades with your settings: when a ticker matches, the app logs a pretend buy in your Trade Lab journal; it logs a pretend sell when your hold-until condition is met. There is no server, so this only updates when you open the app (once per new price date). Tickers are taken A–Z, never ranked. Stale prices are skipped."}));
+  if(a.on){c.appendChild(E("p",null,[E("span",{cls:"pill bull",text:"On"})," since "+(a.since||"?")+" · "+nf(a.amount,2)+" per position (in each stock's own currency) · max "+a.maxPos+" open · "+exitText(a)]));
+    c.appendChild(E("div",{cls:"btnrow"},btn("Switch off",function(){a.on=false;ruleLog(r,"Switched off. Open paper positions stay in Trade Lab.");labSave();render("rules")},null,{"aria-label":"Switch off automatic paper trading for "+r.name})))}
+  else{var f={amount:inp(num(a.amount)?a.amount:200,"number",{min:"0",cls:"au-amt"}),maxPos:inp(num(a.maxPos)?a.maxPos:3,"number",{min:"1",step:"1",cls:"au-max"}),tp:inp(a.tp,"number",{min:"0",cls:"au-tp",placeholder:"e.g. 20"}),sl:inp(a.sl,"number",{min:"0",cls:"au-sl",placeholder:"e.g. 10"}),days:inp(a.days,"number",{min:"1",step:"1",cls:"au-days",placeholder:"e.g. 30"})};
+    var nm=E("input",{type:"checkbox",cls:"au-nm",checked:!!a.noMatch,style:"width:22px;height:22px"});
+    c.appendChild(E("div",{cls:"row3"},[fld("Amount per position",f.amount,"In each stock's own currency"),fld("Max open positions",f.maxPos)]));
+    c.appendChild(E("p",{cls:"small muted",text:"Hold until (any one is enough; leave empty to skip):"}));
+    c.appendChild(E("div",{cls:"row3"},[fld("Up % from entry",f.tp),fld("Down % from entry",f.sl),fld("Held days",f.days)]));
+    c.appendChild(E("label",{cls:"cblbl small"},[nm,E("span",{text:"Sell when the ticker no longer matches the rule"})]));
+    if(S2.err[r.id])c.appendChild(msgBox({kind:"err",lines:S2.err[r.id]}));
+    c.appendChild(E("div",{cls:"btnrow"},btn("Switch on paper trading",function(){var na={on:true,amount:cleanNum(f.amount.value),maxPos:cleanNum(f.maxPos.value),tp:cleanNum(f.tp.value),sl:cleanNum(f.sl.value),days:cleanNum(f.days.value),noMatch:nm.checked,since:today(),spy0:null};
+      var e=autoErrors(na);if(e.length){S2.err[r.id]=e;render("rules");return}
+      delete S2.err[r.id];var sp=spyNow();na.spy0=sp?{price:sp.price,date:sp.date}:null;r.auto=na;
+      var st=LAB.d.rstate[r.id]||(LAB.d.rstate[r.id]={lastAsOf:"",log:[]});st.lastAsOf="";ruleLog(r,"Switched on: "+exitText(na)+".");labSave();labAuto();render("rules")},"primary",{"aria-label":"Switch on automatic paper trading for "+r.name})))}
+  var g=ruleResults(r),cu=Object.keys(g);
+  if(cu.length){var res=E("div",null,E("h3",{text:"Paper results vs SPY"}));
+    var sp=spyNow(),s0=a.spy0,spyPct=sp&&s0&&num(s0.price)?(sp.price/s0.price-1)*100:null;
+    cu.forEach(function(k){var x=g[k],pl=x.back+x.open-x.inv,pc=x.inv>0?pl/x.inv*100:null;
+      res.appendChild(kvBox([["Put in ("+k+")",mny(x.inv,k)],["Value now + sold ("+k+")",mny(x.back+x.open,k)],["Result",(pl>0?"+":pl<0?"−":"")+mny(Math.abs(pl),k)+" ("+spct(pc,1)+")",cls(pl)]]));
+      if(x.nopx)res.appendChild(E("p",{cls:"small warn",text:x.nopx+" open position(s) have no current price and are valued at the entry price."}))});
+    res.appendChild(E("p",{cls:"small"},num(spyPct)?["Same period, SPY: ",E("b",{cls:cls(spyPct),text:spct(spyPct,1)})," (from "+mny(s0.price,"USD")+" on "+s0.date+" to "+mny(sp.price,"USD")+" on "+sp.date+"). Price change only, no dividends."]:["Same period, SPY: no comparison (no SPY price recorded when this rule started, or none now). Nothing is guessed."]));
+    if(cu.length>1||cu[0]!=="USD")res.appendChild(E("p",{cls:"small dim",text:"Results are in each stock's own currency and SPY is in USD; percentages are compared, money amounts are not converted."}));
+    c.appendChild(res)}
+  if(rs&&rs.log.length)c.appendChild(E("details",null,[E("summary",{text:"Rule log ("+rs.log.length+")"}),E("ul",{cls:"small"},rs.log.slice().reverse().slice(0,15).map(function(l){return E("li",{text:l.d+": "+l.t})}))]));
+  return c}
+function ruleCard(r){var S2=rulesState(),c=E("div",{cls:"card rulecard"});
+  c.appendChild(E("h2",{cls:"rname",text:r.name}));
+  c.appendChild(E("p",{cls:"small muted",text:r.conds.map(condText).join("  AND  ")}));
+  c.appendChild(E("div",{cls:"btnrow"},[btn(S2.run[r.id]?"Hide results":"Run now",function(){S2.run[r.id]=!S2.run[r.id];render("rules")},"primary",{"aria-label":"Run now: "+r.name}),
+    btn(S2.test[r.id]?"Hide test":"Test on history",function(){S2.test[r.id]=!S2.test[r.id];render("rules")},null,{"aria-label":"Test on history: "+r.name}),
+    btn("Edit",function(){S2.draft={id:r.id,name:r.name,conds:r.conds.map(function(x){return{f:x.f,op:x.op,v:x.v}})};S2.msg=null;render("rules");var ed=document.getElementById("ruleeditor");if(ed&&ed.scrollIntoView)ed.scrollIntoView()},null,{"aria-label":"Edit "+r.name}),
+    btn("Delete",function(){if(!window.confirm("Delete the rule \""+r.name+"\"? Its past paper trades stay in your journal and holdings."))return;LAB.d.rules=LAB.d.rules.filter(function(x){return x.id!==r.id});delete LAB.d.rstate[r.id];if(S2.draft&&S2.draft.id===r.id)S2.draft=null;S2.msg={kind:"ok",lines:["Deleted \""+r.name+"\"."]};labSave();render("rules")},"del",{"aria-label":"Delete "+r.name})]));
+  if(S2.run[r.id])c.appendChild(runCard(r));
+  if(S2.test[r.id])c.appendChild(testCard(r));
+  c.appendChild(autoCard(r));
+  return c}
+R.rules=function(){rulesState();var root=E("div");
+  root.appendChild(E("div",{cls:"head"},[E("div",null,[E("h1",{id:"h-rules",text:"My Rules"}),E("div",{cls:"sub",text:"Write your own screening rules, see what matches today, and try them with pretend money."})]),statusChip()]));
+  root.appendChild(E("div",{cls:"banner",role:"note",text:"Your rules, your decisions. Practice tool, not advice. Past matches do not predict future results. Not investment advice."}));
+  root.appendChild(storeNote());
+  root.appendChild(E("p",{cls:"small muted",text:"Rules can only use prices: distance from the 52-week high, where the price sits in its 5- and 10-year range, group and currency. The data has no earnings, debt or other company numbers, so rules on those are not possible here."}));
+  if(!wlRows().length)root.appendChild(!getWL()&&LOAD.wl===undefined?emptyD("Loading prices…"):emptyD("No price data yet.","You can still write rules; Run now works once the watchlist loads."));
+  root.appendChild(editorCard());
+  if(!LAB.d.rules.length)root.appendChild(emptyD("No rules yet.","Make one above, for example: % from 52-week high is at most −30."));
+  else LAB.d.rules.forEach(function(r){root.appendChild(ruleCard(r))});
+  root.appendChild(dataCard());
+  return root};
+labLoad();
 
 /* ---------- events (delegated) ---------- */
 document.addEventListener("click",function(e){var b=e.target.closest("[data-act],[data-year]");if(!b)return;
