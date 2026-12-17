@@ -1,0 +1,10 @@
+{
+  "video_id": "demo_vid_2",
+  "claims": [
+    {
+      "theme": "demo recession risk",
+      "status": "contradicted",
+      "note": "FAKE: demo data says no recession"
+    }
+  ]
+}

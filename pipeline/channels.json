@@ -1,0 +1,14 @@
+{
+  "_note": "Edit 'enabled' to true/false to include or skip a channel. All IDs were verified to exist. Sentiment signal only.",
+  "channels": [
+    {"name": "ZIPTRADER", "id": "UC0BGhWsIbV7Dm-lsvhdlMbA", "url": "https://www.youtube.com/channel/UC0BGhWsIbV7Dm-lsvhdlMbA", "handle_url": "https://www.youtube.com/@ziptrader", "focus": "stock picks (Charlie Plattus), ~2-3 long videos/week", "enabled": true},
+    {"name": "Stealth Wealth Investing", "id": "UCjeFguVhLAsxuFK4D4Ngr9A", "url": "https://www.youtube.com/channel/UCjeFguVhLAsxuFK4D4Ngr9A", "focus": "stocks", "enabled": true},
+    {"name": "Financial Education", "id": "UCnMn36GT_H0X-w5_ckLtlgQ", "url": "https://www.youtube.com/channel/UCnMn36GT_H0X-w5_ckLtlgQ", "focus": "stocks / investing education", "enabled": true},
+    {"name": "Tom Nash", "id": "UCJwKCyEIFHwUOPQQ-4kC1Zw", "url": "https://www.youtube.com/channel/UCJwKCyEIFHwUOPQQ-4kC1Zw", "focus": "stocks", "enabled": true},
+    {"name": "Ross Givens", "id": "UCRa7RtGn8UYt5EQodqmIZ3Q", "url": "https://www.youtube.com/channel/UCRa7RtGn8UYt5EQodqmIZ3Q", "focus": "stocks", "enabled": true},
+    {"name": "The Traveling Trader", "id": "UCWt3Cx6RrHX86_yF4I7f1LA", "url": "https://www.youtube.com/channel/UCWt3Cx6RrHX86_yF4I7f1LA", "focus": "trading", "enabled": true},
+    {"name": "Let's Talk Money with Joseph Hogue CFA", "id": "UCbKdotYtcY9SxoU8CYAXdvg", "url": "https://www.youtube.com/channel/UCbKdotYtcY9SxoU8CYAXdvg", "focus": "more macro", "enabled": true},
+    {"name": "Stansberry Research", "id": "UCVgL_VeHteGecp5nn0NRztQ", "url": "https://www.youtube.com/channel/UCVgL_VeHteGecp5nn0NRztQ", "focus": "macro", "enabled": true},
+    {"name": "Invest with Henry", "id": "UC2Zg12phLyX1KTnH6D47d9g", "url": "https://www.youtube.com/channel/UC2Zg12phLyX1KTnH6D47d9g", "focus": "investing", "enabled": true}
+  ]
+}

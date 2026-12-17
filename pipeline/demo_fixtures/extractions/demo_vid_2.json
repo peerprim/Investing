@@ -1,0 +1,98 @@
+{
+  "video": {
+    "id": "demo_vid_2",
+    "channel": "Demo Channel B",
+    "title": "[DEMO] Fake video two",
+    "url": "https://example.invalid/watch?v=demo_vid_2",
+    "published": "2026-12-03"
+  },
+  "summary": [
+    "FAKE demo line one",
+    "FAKE demo line two",
+    "FAKE demo line three"
+  ],
+  "clickbait_score": 8,
+  "sponsor_or_course_pitch": false,
+  "market_call": {
+    "direction": "bullish",
+    "horizon": "months",
+    "quote": {
+      "text": "[DEMO] fake market call",
+      "timestamp": "01:00"
+    }
+  },
+  "macro_themes": [
+    {
+      "theme": "demo rate cuts",
+      "direction": "bullish",
+      "verifiable_claim": true,
+      "claim_text": "FAKE demo claim",
+      "quote": {
+        "text": "[DEMO] fake claim about demo rate cuts",
+        "timestamp": "00:45"
+      }
+    },
+    {
+      "theme": "demo ai boom",
+      "direction": "bullish",
+      "verifiable_claim": false,
+      "claim_text": "",
+      "quote": {
+        "text": "[DEMO] fake claim about demo ai boom",
+        "timestamp": "00:45"
+      }
+    },
+    {
+      "theme": "demo recession risk",
+      "direction": "bearish",
+      "verifiable_claim": true,
+      "claim_text": "FAKE demo claim",
+      "quote": {
+        "text": "[DEMO] fake claim about demo recession risk",
+        "timestamp": "00:45"
+      }
+    }
+  ],
+  "mentions": [
+    {
+      "ticker": "DEMO1",
+      "asset_type": "stock",
+      "direction": "bullish",
+      "horizon": "months",
+      "entry": 101,
+      "target": 125,
+      "stop": 92,
+      "catalyst": "fake demo catalyst",
+      "reasoning_type": "fundamental",
+      "confidence_language": "strong",
+      "risk_acknowledged": false,
+      "quote": {
+        "text": "[DEMO] DEMO1 is a fake demo pick",
+        "timestamp": "02:30"
+      }
+    },
+    {
+      "ticker": "DEMO2",
+      "asset_type": "stock",
+      "direction": "bearish",
+      "horizon": "weeks",
+      "entry": 50,
+      "target": 40,
+      "stop": 55,
+      "catalyst": "fake demo catalyst",
+      "reasoning_type": "technical",
+      "confidence_language": "hedged",
+      "risk_acknowledged": true,
+      "quote": {
+        "text": "[DEMO] DEMO2 is a fake demo pick",
+        "timestamp": "02:30"
+      }
+    }
+  ],
+  "quotes": [
+    {
+      "text": "[DEMO] fake extra quote",
+      "timestamp": "01:00"
+    }
+  ]
+}

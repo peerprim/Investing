@@ -1,0 +1,61 @@
+{
+  "video": {
+    "id": "demo_vid_5",
+    "channel": "Demo Channel B",
+    "title": "[DEMO] Fake video five",
+    "url": "https://example.invalid/watch?v=demo_vid_5",
+    "published": "2026-12-10"
+  },
+  "summary": [
+    "FAKE demo line one",
+    "FAKE demo line two",
+    "FAKE demo line three"
+  ],
+  "clickbait_score": 4,
+  "sponsor_or_course_pitch": false,
+  "market_call": {
+    "direction": "bearish",
+    "horizon": "months",
+    "quote": {
+      "text": "[DEMO] fake market call",
+      "timestamp": "01:00"
+    }
+  },
+  "macro_themes": [
+    {
+      "theme": "demo oil squeeze",
+      "direction": "bearish",
+      "verifiable_claim": true,
+      "claim_text": "FAKE demo claim",
+      "quote": {
+        "text": "[DEMO] fake claim about demo oil squeeze",
+        "timestamp": "00:45"
+      }
+    }
+  ],
+  "mentions": [
+    {
+      "ticker": "DEMO2",
+      "asset_type": "stock",
+      "direction": "bearish",
+      "horizon": "months",
+      "entry": 48,
+      "target": 35,
+      "stop": 54,
+      "catalyst": "fake demo catalyst",
+      "reasoning_type": "fundamental",
+      "confidence_language": "strong",
+      "risk_acknowledged": false,
+      "quote": {
+        "text": "[DEMO] DEMO2 is a fake demo pick",
+        "timestamp": "02:30"
+      }
+    }
+  ],
+  "quotes": [
+    {
+      "text": "[DEMO] fake extra quote",
+      "timestamp": "01:00"
+    }
+  ]
+}

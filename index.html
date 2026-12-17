@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<title>Market Compass</title>
+<style>
+:root{
+  --bg:#0b1016;--panel:#121a23;--panel2:#18222e;--line:#263342;--text:#e8eef5;--muted:#a3b1c0;--dim:#7f8fa1;
+  --accent:#6cb6ff;--up:#4cc38a;--down:#ff7b72;--warn:#e3b341;--band:rgba(255,123,114,.13);
+  --r:14px;--fs:16px;
+}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--text);font:var(--fs)/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;-webkit-text-size-adjust:100%}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+h1,h2,h3{margin:0 0 .5rem;line-height:1.2}
+h1{font-size:1.6rem}h2{font-size:1.15rem}h3{font-size:1rem}
+p{margin:.4rem 0}
+.app{display:flex;min-height:100vh}
+nav.tabs{position:fixed;z-index:10;background:#0e151d;border-color:var(--line)}
+nav.tabs .brand{display:none}
+nav.tabs button{background:none;border:0;color:var(--muted);font:inherit;cursor:pointer;min-height:48px;min-width:44px}
+nav.tabs button[aria-current="page"]{color:var(--text)}
+main{flex:1;min-width:0;padding:16px 14px 96px;max-width:1180px;margin:0 auto}
+@media (max-width:899px){
+  nav.tabs{left:0;right:0;bottom:0;display:grid;grid-template-columns:repeat(6,1fr);border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom)}
+  nav.tabs button{font-size:.72rem;padding:6px 2px;display:flex;flex-direction:column;align-items:center;gap:2px}
+  nav.tabs button[aria-current="page"]{box-shadow:inset 0 3px 0 var(--accent)}
+}
+@media (min-width:900px){
+  nav.tabs{top:0;bottom:0;left:0;width:220px;border-right:1px solid var(--line);padding:18px 12px;display:flex;flex-direction:column;gap:4px}
+  nav.tabs .brand{display:block;font-weight:700;font-size:1.15rem;padding:4px 10px 16px}
+  nav.tabs .brand small{display:block;color:var(--dim);font-weight:400;font-size:.8rem}
+  nav.tabs button{text-align:left;padding:10px 12px;border-radius:10px;font-size:1rem;display:flex;align-items:center;gap:10px}
+  nav.tabs button:hover{background:var(--panel)}
+  nav.tabs button[aria-current="page"]{background:var(--panel2)}
+  main{margin-left:220px;padding:28px 32px 48px}
+}
+nav.tabs svg{width:20px;height:20px;stroke:currentColor;fill:none;stroke-width:1.8}
+@media (max-width:899px){.dk{display:none}}
+label{min-height:44px}
+.screen{display:none}.screen.on{display:block}
+.head{display:flex;justify-content:space-between;align-items:flex-end;gap:12px;flex-wrap:wrap;margin-bottom:14px}
+.sub{color:var(--muted);font-size:.92rem}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);padding:16px;margin-bottom:14px}
+.grid{display:grid;gap:12px}
+.tiles{grid-template-columns:repeat(auto-fill,minmax(160px,1fr))}
+.two{grid-template-columns:1fr}
+@media (min-width:900px){.two{grid-template-columns:1fr 1fr}}
+.tile{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);padding:14px}
+.tile .lbl{color:var(--muted);font-size:.82rem}
+.tile .big{font-size:1.75rem;font-weight:700;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+.tile .delta{font-size:.85rem;font-variant-numeric:tabular-nums}
+.tile .note{color:var(--dim);font-size:.75rem}
+.up{color:var(--up)}.down{color:var(--down)}.flat{color:var(--muted)}
+.spark{display:block;width:100%;height:36px;margin-top:6px}
+.banner{border:1px solid var(--warn);background:rgba(227,179,65,.09);color:#f3d27a;border-radius:var(--r);padding:12px 14px;margin-bottom:14px;font-weight:600}
+.empty{border:1px dashed var(--line);border-radius:var(--r);padding:18px;color:var(--muted);text-align:center}
+.empty b{color:var(--text)}
+.pill{display:inline-block;padding:2px 9px;border-radius:999px;font-size:.78rem;border:1px solid var(--line);color:var(--muted);margin:2px 4px 2px 0;white-space:nowrap}
+.pill.bull{color:var(--up);border-color:rgba(76,195,138,.5)}
+.pill.bear{color:var(--down);border-color:rgba(255,123,114,.5)}
+.pill.mixed{color:var(--warn);border-color:rgba(227,179,65,.5)}
+.pill.low{color:var(--dim)}.pill.medium{color:var(--warn)}.pill.high{color:var(--up)}
+.warn{color:#f3d27a}
+.list{list-style:none;margin:0;padding:0}
+.list li{padding:10px 0;border-bottom:1px solid var(--line)}
+.list li:last-child{border-bottom:0}
+.controls{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:8px 0 12px}
+.controls label{color:var(--muted);font-size:.88rem;display:flex;align-items:center;gap:6px}
+select,input[type=number],.btn,.chip{min-height:44px;background:var(--panel2);color:var(--text);border:1px solid var(--line);border-radius:10px;font:inherit;padding:0 12px}
+.btn,.chip{cursor:pointer}
+.btn:hover,.chip:hover{border-color:var(--accent)}
+.chip[aria-pressed="true"]{background:var(--accent);color:#06121f;border-color:var(--accent);font-weight:600}
+input[type=range]{width:100%;min-height:44px;accent-color:var(--accent)}
+.yearbar{display:flex;align-items:center;gap:10px}
+.yearbar .yr{font-size:2rem;font-weight:800;min-width:4.5ch;text-align:center;font-variant-numeric:tabular-nums}
+.chart{width:100%;height:auto;display:block}
+.chart text{fill:var(--muted);font-size:12px}
+.chart .axis{stroke:var(--line)}
+.tblwrap{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums;font-size:.92rem}
+th,td{padding:9px 8px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{color:var(--muted);font-weight:600;font-size:.8rem}
+td.n,th.n{text-align:right}
+.kv{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+.kv div{background:var(--panel2);border-radius:10px;padding:10px}
+.kv span{display:block;color:var(--muted);font-size:.78rem}
+.kv b{font-size:1.2rem;font-variant-numeric:tabular-nums}
+.analysis{font-size:1.02rem;line-height:1.65}
+.legend{display:flex;gap:14px;flex-wrap:wrap;font-size:.8rem;color:var(--muted)}
+.sw{display:inline-block;width:12px;height:12px;border-radius:3px;vertical-align:-1px;margin-right:5px}
+.matrix td,.matrix th{text-align:center}
+.matrix td:first-child,.matrix th:first-child{text-align:left}
+.dot{display:inline-block;width:14px;height:14px;border-radius:50%}
+.muted{color:var(--muted)}.dim{color:var(--dim)}.small{font-size:.85rem}
+.err{border:1px solid var(--down);color:var(--down);border-radius:var(--r);padding:12px;margin-bottom:12px}
+details summary{cursor:pointer;min-height:44px;display:flex;align-items:center;color:var(--accent)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+</style>
+</head>
+<body>
+<div class="app">
+<nav class="tabs" aria-label="Screens">
+  <div class="brand">Market Compass<small>History, not prediction</small></div>
+  <button data-tab="today"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><path d="M12 7v5l3 2"/></svg>Today</button>
+  <button data-tab="history"><svg viewBox="0 0 24 24"><path d="M3 19h18M5 16l4-5 4 3 6-8"/></svg>History</button>
+  <button data-tab="outlook"><svg viewBox="0 0 24 24"><path d="M4 12h16M12 4l8 8-8 8"/></svg>Outlook</button>
+  <button data-tab="cheap"><svg viewBox="0 0 24 24"><path d="M4 6l8 12 8-12"/></svg><span>Cheap<span class="dk"> now</span></span></button>
+  <button data-tab="creators"><svg viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="12" rx="3"/><path d="M10 9l5 3-5 3z"/></svg>Creators</button>
+  <button data-tab="sources"><svg viewBox="0 0 24 24"><path d="M6 3h9l3 3v15H6z"/><path d="M9 11h6M9 15h6"/></svg>Sources</button>
+</nav>
+<main>
+  <section class="screen" id="s-today" aria-labelledby="h-today"></section>
+  <section class="screen" id="s-history" aria-labelledby="h-history"></section>
+  <section class="screen" id="s-outlook" aria-labelledby="h-outlook"></section>
+  <section class="screen" id="s-cheap" aria-labelledby="h-cheap"></section>
+  <section class="screen" id="s-creators" aria-labelledby="h-creators"></section>
+  <section class="screen" id="s-sources" aria-labelledby="h-sources"></section>
+</main>
+</div>
+
+<!-- Data files. Missing ones are fine: the app shows an empty state. -->
+<script src="data/macro_yearly.js"></script>
+<script src="data/signals.js"></script>
+<script src="data/brain.js"></script>
+<script src="data/watchlist.js"></script>
+
+<script>
+"use strict";
+/* ---------- helpers ---------- */
+var MC = window.MC = {};
+function esc(s){return String(s==null?"":s).replace(/[&<>"']/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})}
+function safeUrl(u){return /^https?:\/\//i.test(String(u||""))?esc(u):"#"}
+function link(u,t){var s=safeUrl(u);return s==="#"?esc(t):'<a href="'+s+'" target="_blank" rel="noopener noreferrer">'+esc(t)+'</a>'}
+function num(v){return typeof v==="number"&&isFinite(v)}
+function arr(v){return Array.isArray(v)?v:[]}
+function f1(v,d){return num(v)?v.toFixed(d==null?1:d):"–"}
+function pct(v,d){return num(v)?v.toFixed(d==null?1:d)+"%":"–"}
+function spct(v,d){return num(v)?(v>0?"+":v<0?"−":"")+Math.abs(v).toFixed(d==null?1:d)+"%":"–"}
+function cls(v){return !num(v)?"flat":v>0?"up":v<0?"down":"flat"}
+function money(v,cur){if(!num(v))return"–";var s=v>=100?v.toLocaleString("en-US",{maximumFractionDigits:0}):v.toFixed(2);return (cur&&cur!=="USD"?esc(cur)+" ":"$")+s}
+function bigNum(v){if(!num(v))return esc(v||"–");var a=Math.abs(v);return a>=1e12?(v/1e12).toFixed(1)+"T":a>=1e9?(v/1e9).toFixed(1)+"B":a>=1e6?(v/1e6).toFixed(0)+"M":String(v)}
+function empty(msg,hint){return '<div class="empty"><b>'+msg+'</b>'+(hint?'<p>'+hint+'</p>':'')+'</div>'}
+function quantile(sorted,q){if(!sorted.length)return NaN;var p=(sorted.length-1)*q,lo=Math.floor(p),hi=Math.ceil(p);return sorted[lo]+(sorted[hi]-sorted[lo])*(p-lo)}
+function stats(vals){var s=vals.filter(num).slice().sort(function(a,b){return a-b});return{n:s.length,min:s[0],q1:quantile(s,.25),med:quantile(s,.5),q3:quantile(s,.75),max:s[s.length-1],mean:s.length?s.reduce(function(a,b){return a+b},0)/s.length:NaN,pos:s.filter(function(v){return v>0}).length}}
+MC.quantile=quantile;MC.stats=stats;MC.esc=esc;
+
+/* ---------- data ---------- */
+var MACRO=window.MACRO_DATA&&Array.isArray(window.MACRO_DATA.years)?window.MACRO_DATA:null;
+var SIG=window.SIGNALS&&typeof window.SIGNALS==="object"?window.SIGNALS:null;
+var BRAIN=window.BRAIN&&typeof window.BRAIN==="object"?window.BRAIN:null;
+var WL=window.WATCHLIST&&typeof window.WATCHLIST==="object"?window.WATCHLIST:null;
+var YEARS=MACRO?MACRO.years.filter(function(r){return r&&num(r.year)}).sort(function(a,b){return a.year-b.year}):[];
+var BY={};YEARS.forEach(function(r){BY[r.year]=r});
+function row(y){return BY[y]||null}
+function close(r){return r?(num(r.sp500_year_end_close)?r.sp500_year_end_close:num(r.sp500_latest_close)?r.sp500_latest_close:null):null}
+function full(r){return r&&!r.partial}
+var FIRST=YEARS.length?YEARS[0].year:1990, LAST=YEARS.length?YEARS[YEARS.length-1].year:2026;
+var CUR=YEARS.length?YEARS[YEARS.length-1]:null;
+
+var SERIES={
+  sp500_total_return_pct:{l:"S&P 500 total return",u:"%",bars:true},
+  us_cpi_inflation_yoy_pct:{l:"Inflation (CPI, Dec vs Dec)",u:"%"},
+  us_10y_yield_year_end_pct:{l:"10-year Treasury yield",u:"%"},
+  fed_funds_rate_year_end_pct:{l:"Fed funds (Dec avg)",u:"%"},
+  unemployment_rate_year_end_pct:{l:"Unemployment (Dec)",u:"%"},
+  us_real_gdp_growth_pct:{l:"Real GDP growth",u:"%",bars:true},
+  max_drawdown_pct_in_year:{l:"Worst drop within the year",u:"%",bars:true}
+};
+var FEATURES=["us_cpi_inflation_yoy_pct","us_10y_yield_year_end_pct","fed_funds_rate_year_end_pct","unemployment_rate_year_end_pct","us_real_gdp_growth_pct"];
+var FEAT_SHORT={us_cpi_inflation_yoy_pct:"Inflation",us_10y_yield_year_end_pct:"10y yield",fed_funds_rate_year_end_pct:"Fed funds",unemployment_rate_year_end_pct:"Jobless",us_real_gdp_growth_pct:"GDP"};
+
+/* z-score scale per feature (full years only) */
+var SCALE={};
+FEATURES.forEach(function(f){var v=YEARS.filter(full).map(function(r){return r[f]}).filter(num);var m=v.reduce(function(a,b){return a+b},0)/(v.length||1);var sd=Math.sqrt(v.reduce(function(a,b){return a+(b-m)*(b-m)},0)/(v.length||1))||1;SCALE[f]={m:m,sd:sd}});
+function distance(a,b){var s=0,c=0;FEATURES.forEach(function(f){if(num(a[f])&&num(b[f])){var d=(a[f]-b[f])/SCALE[f].sd;s+=d*d;c++}});return c>=3?Math.sqrt(s/c):Infinity}
+function nearest(target,pool,k){return pool.filter(function(r){return r.year!==target.year}).map(function(r){return{r:r,d:distance(target,r)}}).filter(function(x){return isFinite(x.d)}).sort(function(a,b){return a.d-b.d}).slice(0,k)}
+function nextRet(y){var n=row(y+1);return n?{v:n.sp500_total_return_pct,partial:!!n.partial}:null}
+MC.distance=distance;MC.nearest=nearest;
+
+/* rank of year's return among full years (1 = best) */
+function rankOf(y){var r=row(y);if(!r||!num(r.sp500_total_return_pct))return null;var all=YEARS.filter(full).filter(function(x){return num(x.sp500_total_return_pct)});var better=all.filter(function(x){return x.sp500_total_return_pct>r.sp500_total_return_pct&&x.year!==y}).length;return{rank:better+1,of:all.length+(r.partial?1:0)}}
+function ordinal(n){var s=["th","st","nd","rd"],v=n%100;return n+(s[(v-20)%10]||s[v]||s[0])}
+
+/* ---------- SVG charts ---------- */
+function sparkline(vals,color){
+  var v=vals.filter(num);if(v.length<2)return '<svg class="spark" aria-hidden="true"></svg>';
+  var mn=Math.min.apply(null,v),mx=Math.max.apply(null,v),w=160,h=36,pad=3,pts=[];
+  vals.forEach(function(x,i){if(num(x))pts.push([pad+i*(w-2*pad)/(vals.length-1),h-pad-(mx===mn?.5:(x-mn)/(mx-mn))*(h-2*pad)])});
+  var last=pts[pts.length-1];
+  return '<svg class="spark" viewBox="0 0 '+w+' '+h+'" preserveAspectRatio="none" aria-hidden="true"><polyline fill="none" stroke="'+(color||"#6cb6ff")+'" stroke-width="2" vector-effect="non-scaling-stroke" points="'+pts.map(function(p){return p[0].toFixed(1)+","+p[1].toFixed(1)}).join(" ")+'"/><circle cx="'+last[0]+'" cy="'+last[1]+'" r="2.5" fill="'+(color||"#6cb6ff")+'"/></svg>';
+}
+function niceTicks(mn,mx,n){var span=mx-mn||1,step=Math.pow(10,Math.floor(Math.log10(span/n))),err=span/n/step;step*=err>=7.5?10:err>=3.5?5:err>=1.5?2:1;var t=[];for(var x=Math.ceil(mn/step)*step;x<=mx+1e-9;x+=step)t.push(+x.toFixed(6));return t}
+/* opts: pts[{x,y,partial}], log, bars, bands[], sel, unit, label, id */
+function CW(){return (window.innerWidth||1000)<600?400:820}
+function chart(o){
+  var W=CW(),H=o.h||(W<600?260:300),L=W<600?42:56,R=W<600?8:14,T=14,B=30,pts=o.pts.filter(function(p){return num(p.y)&&(!o.log||p.y>0)});
+  if(pts.length<2)return empty("Not enough data for this chart.");
+  var xs=o.pts.map(function(p){return p.x}),x0=Math.min.apply(null,xs)-.5,x1=Math.max.apply(null,xs)+.5;
+  var ys=pts.map(function(p){return p.y}),y0=Math.min.apply(null,ys),y1=Math.max.apply(null,ys);
+  if(o.bars){y0=Math.min(0,y0);y1=Math.max(0,y1)}
+  var tf=o.log?function(v){return Math.log10(v)}:function(v){return v};
+  var a=tf(y0),b=tf(y1),padY=(b-a)*.06||1;a-=o.bars&&y0===0?0:padY;b+=padY;
+  var X=function(x){return L+(x-x0)/(x1-x0)*(W-L-R)},Y=function(v){return T+(1-(tf(v)-a)/(b-a))*(H-T-B)};
+  var s='<svg class="chart" viewBox="0 0 '+W+' '+H+'" role="img" aria-label="'+esc(o.label||"chart")+'">';
+  arr(o.bands).forEach(function(y){if(y>=x0&&y<=x1)s+='<rect x="'+X(y-.5).toFixed(1)+'" y="'+T+'" width="'+(X(y+.5)-X(y-.5)).toFixed(1)+'" height="'+(H-T-B)+'" fill="var(--band)"/>'});
+  var ticks=o.log?[100,250,500,1000,2000,4000,8000,16000].filter(function(t){return tf(t)>=a&&tf(t)<=b}):niceTicks(o.bars?Math.min(0,y0):y0,y1,5);
+  ticks.forEach(function(t){var yy=Y(t);if(yy<T-1||yy>H-B+1)return;s+='<line class="axis" x1="'+L+'" x2="'+(W-R)+'" y1="'+yy.toFixed(1)+'" y2="'+yy.toFixed(1)+'" stroke-dasharray="'+(t===0?"0":"3 4")+'"/><text x="'+(L-6)+'" y="'+(yy+4).toFixed(1)+'" text-anchor="end">'+(o.unit==="%"?t+"%":t.toLocaleString("en-US"))+'</text>'});
+  for(var yr=Math.ceil(x0/5)*5;yr<=x1;yr+=5)s+='<text x="'+X(yr).toFixed(1)+'" y="'+(H-10)+'" text-anchor="middle">'+yr+'</text>';
+  if(num(o.sel))s+='<line x1="'+X(o.sel).toFixed(1)+'" x2="'+X(o.sel).toFixed(1)+'" y1="'+T+'" y2="'+(H-B)+'" stroke="var(--accent)" stroke-width="2"/>';
+  if(o.bars){var bw=(X(1)-X(0))*.7,z=Y(o.log?1:0);pts.forEach(function(p){var yy=Y(p.y);s+='<rect x="'+(X(p.x)-bw/2).toFixed(1)+'" y="'+Math.min(yy,z).toFixed(1)+'" width="'+bw.toFixed(1)+'" height="'+Math.max(1,Math.abs(z-yy)).toFixed(1)+'" rx="2" fill="'+(p.y>=0?"var(--up)":"var(--down)")+'" opacity="'+(p.x===o.sel?1:p.partial?.45:.75)+'"/>'})}
+  else{s+='<polyline fill="none" stroke="var(--accent)" stroke-width="2.5" stroke-linejoin="round" points="'+pts.map(function(p){return X(p.x).toFixed(1)+","+Y(p.y).toFixed(1)}).join(" ")+'"/>';
+    pts.forEach(function(p){if(p.x===o.sel||p.partial)s+='<circle cx="'+X(p.x).toFixed(1)+'" cy="'+Y(p.y).toFixed(1)+'" r="'+(p.x===o.sel?6:4)+'" fill="'+(p.partial?"var(--bg)":"var(--accent)")+'" stroke="var(--accent)" stroke-width="2"/>'})}
+  /* click / hover targets */
+  o.pts.forEach(function(p){s+='<rect data-year="'+p.x+'" x="'+X(p.x-.5).toFixed(1)+'" y="'+T+'" width="'+(X(1)-X(0)).toFixed(1)+'" height="'+(H-T-B)+'" fill="transparent" style="cursor:pointer"><title>'+p.x+(p.partial?" (so far)":"")+": "+(num(p.y)?(o.unit==="%"?f1(p.y,2)+"%":p.y.toLocaleString("en-US")):"no data")+'</title></rect>'});
+  return s+'</svg>';
+}
+/* range bars: rows [{label, st, color}] */
+function rangeBars(rows){
+  var W=CW(),C=W<600,L=C?10:170,R=C?10:20,rowH=C?70:56,H=rows.length*rowH+34,lo=-50,hi=50;
+  rows.forEach(function(r){if(r.st.n){lo=Math.min(lo,Math.floor(r.st.min/10)*10);hi=Math.max(hi,Math.ceil(r.st.max/10)*10)}});
+  var X=function(v){return L+(v-lo)/(hi-lo)*(W-L-R)};
+  var s='<svg class="chart" viewBox="0 0 '+W+' '+H+'" role="img" aria-label="Range of next-year S&amp;P 500 returns">';
+  for(var t=lo;t<=hi;t+=(C?20:10))s+='<line class="axis" x1="'+X(t)+'" x2="'+X(t)+'" y1="4" y2="'+(H-24)+'" stroke-dasharray="'+(t===0?"0":"3 4")+'" '+(t===0?'stroke-width="2"':'')+'/><text x="'+X(t)+'" y="'+(H-8)+'" text-anchor="middle">'+(t>0?"+":"")+t+'%</text>';
+  rows.forEach(function(r,i){var y=8+i*rowH,c=C?y+rowH-24:y+rowH/2-6,st=r.st;
+    if(C)s+='<text x="0" y="'+(y+12)+'" style="fill:var(--text);font-size:13px">'+esc(r.label)+' <tspan style="fill:var(--dim)">n = '+st.n+(st.n<8?" (small!)":"")+'</tspan></text>';
+    else s+='<text x="0" y="'+(c-4)+'" style="fill:var(--text);font-size:13px">'+esc(r.label)+'</text><text x="0" y="'+(c+12)+'">n = '+st.n+(st.n<8?" (small!)":"")+'</text>';
+    if(!st.n)return;
+    s+='<line x1="'+X(st.min)+'" x2="'+X(st.max)+'" y1="'+c+'" y2="'+c+'" stroke="'+r.color+'" stroke-width="2"/>'+
+       '<rect x="'+X(st.q1)+'" y="'+(c-11)+'" width="'+Math.max(2,X(st.q3)-X(st.q1))+'" height="22" rx="4" fill="'+r.color+'" opacity=".35" stroke="'+r.color+'"/>'+
+       '<line x1="'+X(st.med)+'" x2="'+X(st.med)+'" y1="'+(c-14)+'" y2="'+(c+14)+'" stroke="var(--text)" stroke-width="3"/>'+
+       '<line x1="'+X(st.min)+'" x2="'+X(st.min)+'" y1="'+(c-7)+'" y2="'+(c+7)+'" stroke="'+r.color+'" stroke-width="2"/><line x1="'+X(st.max)+'" x2="'+X(st.max)+'" y1="'+(c-7)+'" y2="'+(c+7)+'" stroke="'+r.color+'" stroke-width="2"/>'+
+       '<title>'+esc(r.label)+': min '+f1(st.min)+'%, 25% '+f1(st.q1)+'%, median '+f1(st.med)+'%, 75% '+f1(st.q3)+'%, max '+f1(st.max)+'%</title>';
+  });
+  return s+'</svg>';
+}
+MC.chart=chart;MC.rangeBars=rangeBars;
+
+/* ---------- state + routing ---------- */
+var state={tab:"today",year:LAST,log:true,series:"us_cpi_inflation_yoy_pct",k:7,scen:"stay",tl:"now",wl:{maxPrice:"",minOff:0,sector:"",mentioned:false,sort:"off"}};
+var TABS=["today","history","outlook","cheap","creators","sources"];
+function go(tab){if(TABS.indexOf(tab)<0)tab="today";state.tab=tab;
+  TABS.forEach(function(t){document.getElementById("s-"+t).classList.toggle("on",t===tab)});
+  document.querySelectorAll("nav.tabs button").forEach(function(b){if(b.dataset.tab===tab)b.setAttribute("aria-current","page");else b.removeAttribute("aria-current")});
+  render(tab);if(location.hash!=="#"+tab)history.replaceState(null,"","#"+tab);window.scrollTo(0,0)}
+function render(tab){var el=document.getElementById("s-"+tab);try{el.innerHTML=R[tab]()}catch(e){el.innerHTML='<div class="err">This screen hit a problem reading its data: '+esc(e.message)+'. The other screens still work. Ask Claude to check the data file.</div>';if(window.console)console.warn(e)}}
+document.querySelectorAll("nav.tabs button").forEach(function(b){b.addEventListener("click",function(){go(b.dataset.tab)})});
+window.addEventListener("hashchange",function(){go(location.hash.slice(1))});
+
+var R={};
+var NO_MACRO=empty("No market history file found.","Expected data/macro_yearly.js next to this page. Ask Claude: rebuild the macro history.");
+
+/* ---------- A) TODAY ---------- */
+R.today=function(){
+  var h='<div class="head"><div><h1 id="h-today">Today</h1><div class="sub">'+(CUR?"Market data as of "+esc(CUR.as_of||CUR.year):"")+'</div></div></div>';
+  h+='<div class="banner" role="note">History, not prediction. Not financial advice.</div>';
+  if(!CUR)return h+NO_MACRO;
+  var last10=YEARS.slice(-10),prev=row(CUR.year-1);
+  function tile(lbl,val,deltaHtml,field,note,color){return '<div class="tile"><div class="lbl">'+lbl+'</div><div class="big">'+val+'</div><div class="delta">'+deltaHtml+'</div>'+sparkline(last10.map(function(r){return field==="close"?close(r):r[field]}),color)+'<div class="note">'+note+'</div></div>'}
+  function chg(f,unit){if(!prev||!num(CUR[f])||!num(prev[f]))return'<span class="flat">–</span>';var d=CUR[f]-prev[f];return '<span class="muted">'+(d>0?"+":d<0?"−":"")+Math.abs(d).toFixed(2)+' pts vs end '+prev.year+'</span>'}
+  var c=close(CUR);
+  h+='<div class="grid tiles">'+
+    tile("S&amp;P 500 latest close",num(c)?c.toLocaleString("en-US",{maximumFractionDigits:0}):"–",'<span class="'+cls(CUR.sp500_total_return_pct)+'">'+spct(CUR.sp500_total_return_pct,2)+' YTD (with dividends)</span>',"close",esc(CUR.sp500_latest_close_date?"Close on "+CUR.sp500_latest_close_date:"")+" · 10 yrs")+
+    tile("10-year yield",pct(CUR.us_10y_yield_year_end_pct,2),chg("us_10y_yield_year_end_pct"),"us_10y_yield_year_end_pct",esc(CUR.us10y_note||"")+" · 10 yrs","#c9a2ff")+
+    tile("Inflation (CPI)",pct(CUR.us_cpi_inflation_yoy_pct),chg("us_cpi_inflation_yoy_pct"),"us_cpi_inflation_yoy_pct",esc(CUR.cpi_note||"")+" · 10 yrs","#e3b341")+
+    tile("Unemployment",pct(CUR.unemployment_rate_year_end_pct),chg("unemployment_rate_year_end_pct"),"unemployment_rate_year_end_pct",esc(CUR.unemployment_note||"")+" · 10 yrs","#7ee0d0")+
+    tile("Fed funds (Dec avg)",pct(CUR.fed_funds_rate_year_end_pct,2),chg("fed_funds_rate_year_end_pct"),"fed_funds_rate_year_end_pct",esc(CUR.fed_funds_note?"Latest: "+CUR.fed_funds_note:"")+" · 10 yrs","#ff9bce")+
+  '</div>';
+  /* rhymes for today */
+  var nn=nearest(CUR,YEARS.filter(function(r){return r.year<CUR.year}),3);
+  if(nn.length)h+='<div class="card" style="margin-top:14px"><h2>Today\'s economy rhymes with…</h2><p>'+nn.map(function(x){var n=nextRet(x.r.year);return '<b>'+x.r.year+'</b> (the year after: <span class="'+cls(n&&n.v)+'">'+(n?spct(n.v):"–")+(n&&n.partial?" so far":"")+'</span>)'}).join(" · ")+'</p><p class="small dim">Matched on inflation, 10-year yield, Fed funds, unemployment and GDP. See Outlook for the full picture.</p></div>';
+  h+='<div class="grid two">';
+  /* creators */
+  h+='<div class="card"><h2>What creators are saying</h2>';
+  var th=SIG?arr(SIG.themes):[];
+  if(!th.length)h+=empty("No creator data yet. Ask Claude: run the scout.","YouTube creators get summarised into themes here. Entertainers, not advisors: this is sentiment only.");
+  else{h+='<ul class="list">'+th.slice().sort(function(a,b){return(b.channels_agreeing||0)-(a.channels_agreeing||0)}).slice(0,6).map(function(t){return '<li><b>'+esc(t.theme)+'</b> '+dirPill(t.direction)+'<div class="small muted">'+esc(t.channels_agreeing)+' of '+esc(t.channels_total)+' channels agree'+(t.last_seen?" · last seen "+esc(t.last_seen):"")+'</div>'+(t.crowded?'<div class="small warn">Crowded trade: when nearly everyone agrees, a lot of the move may already be priced in.</div>':'')+'</li>'}).join("")+'</ul><p class="small dim">Updated '+esc(SIG.generated_at||"?")+'. Entertainers, not advisors.</p>'}
+  h+='</div>';
+  /* brain */
+  h+='<div class="card"><h2>What the macro brain learned</h2>';
+  var ls=BRAIN?arr(BRAIN.lessons):[];
+  if(!ls.length)h+=empty("No lessons yet.","Ask Claude: run the macro brain. It writes down lessons from history and checks them against new data.");
+  else h+='<ul class="list">'+ls.slice().sort(function(a,b){return String(b.date).localeCompare(String(a.date))}).slice(0,5).map(function(l){return '<li>'+esc(l.lesson)+' <span class="pill '+esc(l.confidence)+'">'+esc(l.confidence||"?")+' confidence</span><div class="small dim">'+esc(l.date)+(l.source_year_or_event?" · from "+esc(l.source_year_or_event):"")+(l.evidence?" · "+esc(l.evidence):"")+'</div></li>'}).join("")+'</ul><p class="small dim">Brain updated '+esc(BRAIN.updated_at||"?")+'</p>';
+  var rn=BRAIN?arr(BRAIN.regime_notes):[];
+  if(rn.length)h+='<details><summary>Market regimes the brain tracks ('+rn.length+')</summary><ul class="list">'+rn.map(function(n){return '<li><b>'+esc(n.regime)+'</b><div class="small muted">'+esc(n.description)+'</div>'+(arr(n.historical_years).length?'<div class="small dim">Years: '+arr(n.historical_years).map(esc).join(", ")+'</div>':'')+'</li>'}).join("")+'</ul></details>';
+  h+='</div></div>';
+  return h;
+};
+function dirPill(d){d=String(d||"mixed").toLowerCase();var c=d==="bullish"?"bull":d==="bearish"?"bear":"mixed";return '<span class="pill '+c+'">'+esc(d)+'</span>'}
+
+/* ---------- B) HISTORY ---------- */
+function analysis(y){
+  var r=row(y),p=row(y-1);if(!r)return"";var out=[],ret=r.sp500_total_return_pct,rk=rankOf(y);
+  if(num(ret)){out.push((r.partial?"So far in "+y:"In "+y)+", the S&P 500 "+(ret>=0?"gained ":"lost ")+Math.abs(ret).toFixed(1)+"% including dividends"+(rk?" — "+(r.partial?"so far that would rank ":"the ")+ordinal(rk.rank)+(r.partial?"":" best")+" of "+rk.of+" years here":"")+(p&&num(p.sp500_total_return_pct)?", after "+spct(p.sp500_total_return_pct)+" the year before.":"."));}
+  var dd=r.max_drawdown_pct_in_year;
+  if(num(dd))out.push(dd<=-20?"At its worst point it was down "+Math.abs(dd).toFixed(0)+"% from its high — bear-market territory.":dd<=-10?"Along the way it had a "+Math.abs(dd).toFixed(0)+"% correction"+(num(ret)&&ret>10?", yet still finished strongly — dips were bought.":"."):"It was a fairly calm ride: the deepest dip was only "+Math.abs(dd).toFixed(0)+"%.");
+  var ff=r.fed_funds_rate_year_end_pct,pff=p&&p.fed_funds_rate_year_end_pct;
+  if(num(ff)&&num(pff)){var d=ff-pff;out.push(d<=-.5?"The Fed cut rates hard, from "+pff.toFixed(2)+"% to "+ff.toFixed(2)+"%.":d>=.5?"The Fed raised rates, from "+pff.toFixed(2)+"% to "+ff.toFixed(2)+"%.":"The Fed kept rates roughly steady near "+ff.toFixed(2)+"%.")}
+  var cpi=r.us_cpi_inflation_yoy_pct,pc=p&&p.us_cpi_inflation_yoy_pct;
+  if(num(cpi)){var reg=cpi>=5?"high":cpi>=3?"above the Fed's 2% target":cpi>=1.5?"close to normal":"very low";out.push("Inflation was "+reg+" at "+cpi.toFixed(1)+"%"+(num(pc)?(cpi-pc>=.75?", speeding up from "+pc.toFixed(1)+"%.":cpi-pc<=-.75?", cooling from "+pc.toFixed(1)+"%.":", about the same as the year before."):"."))}
+  if(num(ff)&&num(cpi)){var real=ff-cpi;out.push(real>=1?"Short-term rates sat above inflation, so money was tight.":real<=-1?"Short-term rates were below inflation, so money was cheap — usually a tailwind for stocks.":"Short-term rates were roughly equal to inflation: neither tight nor loose.")}
+  var u=r.unemployment_rate_year_end_pct,pu=p&&p.unemployment_rate_year_end_pct;
+  if(num(u)&&num(pu))out.push("Unemployment "+(u-pu>=.5?"rose to ":u-pu<=-.5?"fell to ":"held around ")+u.toFixed(1)+"%.");
+  if(r.recession_flag)out.push("The US was in recession for at least part of the year (official NBER dating).");
+  if(num(r.us_real_gdp_growth_pct))out.push("The economy "+(r.us_real_gdp_growth_pct<0?"shrank "+Math.abs(r.us_real_gdp_growth_pct).toFixed(1)+"%":"grew "+r.us_real_gdp_growth_pct.toFixed(1)+"%")+" after inflation.");
+  if(num(ret)){if(r.recession_flag&&ret>10)out.push("Lesson: stocks rose despite a recession — markets tend to look 6–12 months ahead.");
+    else if(!r.recession_flag&&ret<-5)out.push("Lesson: stocks fell without a recession — prices, rates or valuations alone can do it.");
+    else if(num(dd)&&dd<=-15&&ret>0)out.push("Lesson: a scary drop inside the year did not decide how the year ended.")}
+  return out.join(" ");
+}
+MC.analysis=analysis;
+R.history=function(){
+  if(!YEARS.length)return '<h1 id="h-history">History</h1>'+NO_MACRO;
+  var y=state.year,r=row(y)||CUR;y=r.year;
+  var h='<div class="head"><div><h1 id="h-history">History '+FIRST+'–'+LAST+'</h1><div class="sub">Slide or tap the chart to pick a year. Red bands = recession years.</div></div></div>';
+  h+='<div class="card"><div class="yearbar"><button class="btn" data-act="yr" data-d="-1" aria-label="Previous year">◀</button><input type="range" id="yr" min="'+FIRST+'" max="'+LAST+'" value="'+y+'" aria-label="Select year"><button class="btn" data-act="yr" data-d="1" aria-label="Next year">▶</button><div class="yr" aria-live="polite">'+y+'</div></div></div>';
+  var rec=YEARS.filter(function(x){return x.recession_flag}).map(function(x){return x.year});
+  h+='<div class="card"><div class="head" style="margin:0"><h2>S&amp;P 500 at year end</h2><label class="small muted"><input type="checkbox" id="logt" '+(state.log?"checked":"")+' style="width:20px;height:20px"> Log scale (fair % view)</label></div>'+
+    chart({pts:YEARS.map(function(x){return{x:x.year,y:close(x),partial:x.partial}}),log:state.log,bands:rec,sel:y,label:"S&P 500 year-end close"})+
+    '<div class="legend"><span><span class="sw" style="background:var(--band)"></span>Recession year</span><span><span class="sw" style="background:var(--accent)"></span>Selected year</span><span>Hollow dot = year still running</span></div></div>';
+  h+='<div class="card"><div class="head" style="margin:0"><h2>'+esc(SERIES[state.series].l)+'</h2><select id="ser" aria-label="Choose a series">'+Object.keys(SERIES).map(function(k){return '<option value="'+k+'"'+(k===state.series?" selected":"")+'>'+esc(SERIES[k].l)+'</option>'}).join("")+'</select></div>'+
+    chart({pts:YEARS.map(function(x){return{x:x.year,y:x[state.series],partial:x.partial}}),bars:SERIES[state.series].bars,bands:rec,sel:y,unit:"%",h:240,label:SERIES[state.series].l})+'</div>';
+  /* year card */
+  var rk=rankOf(y),dd=r.max_drawdown_pct_in_year;
+  h+='<div class="card"><h2>Year card: '+y+(r.partial?' <span class="pill mixed">year in progress</span>':'')+(r.recession_flag?' <span class="pill bear">recession</span>':'')+'</h2>';
+  h+='<div class="kv">'+
+    '<div><span>S&amp;P 500 '+(r.partial?"latest":"year-end")+'</span><b>'+(num(close(r))?close(r).toLocaleString("en-US",{maximumFractionDigits:0}):"–")+'</b></div>'+
+    '<div><span>Total return'+(r.partial?" (YTD)":"")+'</span><b class="'+cls(r.sp500_total_return_pct)+'">'+spct(r.sp500_total_return_pct)+'</b></div>'+
+    '<div><span>Rank of '+(rk?rk.of:"–")+' years</span><b>'+(rk?ordinal(rk.rank):"–")+'</b></div>'+
+    '<div><span>Worst drawdown</span><b class="down">'+(num(dd)?pct(dd,1):"n/a")+'</b></div>'+
+    '<div><span>Inflation</span><b>'+pct(r.us_cpi_inflation_yoy_pct)+'</b></div>'+
+    '<div><span>Fed funds (Dec avg)</span><b>'+pct(r.fed_funds_rate_year_end_pct,2)+'</b></div>'+
+    '<div><span>10-year yield</span><b>'+pct(r.us_10y_yield_year_end_pct,2)+'</b></div>'+
+    '<div><span>Unemployment</span><b>'+pct(r.unemployment_rate_year_end_pct)+'</b></div>'+
+    '<div><span>Real GDP growth</span><b>'+(num(r.us_real_gdp_growth_pct)?spct(r.us_real_gdp_growth_pct):"n/a")+'</b></div>'+
+  '</div>';
+  h+='<h3 style="margin-top:16px">Yearly analysis <span class="small dim">(written by code from the numbers)</span></h3><p class="analysis">'+esc(analysis(y))+'</p>';
+  if(r.what_defined_this_year)h+='<p class="small muted"><b>What defined the year:</b> '+esc(r.what_defined_this_year)+' <span class="dim">— editorial note, unsourced</span></p>';
+  h+='</div>';
+  /* rhymes */
+  var nn=nearest(r,YEARS,3);
+  h+='<div class="card"><h2>'+y+' rhymes with…</h2><p class="small muted">The 3 years with the most similar inflation, 10-year yield, Fed funds, unemployment and GDP growth — and what the S&amp;P did the <b>next</b> year.</p>';
+  if(!nn.length)h+=empty("Not enough data to compare this year.");
+  else h+='<div class="tblwrap"><table><thead><tr><th>Year</th><th class="n">Closeness</th><th class="n">Inflation</th><th class="n">10y</th><th class="n">Fed funds</th><th class="n">Jobless</th><th class="n">Next year S&amp;P</th></tr></thead><tbody>'+nn.map(function(x){var n=nextRet(x.r.year);return '<tr><td><button class="btn" data-act="pick" data-y="'+x.r.year+'">'+x.r.year+'</button></td><td class="n">'+Math.max(0,Math.round(100-x.d*40))+'/100</td><td class="n">'+pct(x.r.us_cpi_inflation_yoy_pct)+'</td><td class="n">'+pct(x.r.us_10y_yield_year_end_pct,2)+'</td><td class="n">'+pct(x.r.fed_funds_rate_year_end_pct,2)+'</td><td class="n">'+pct(x.r.unemployment_rate_year_end_pct)+'</td><td class="n '+cls(n&&n.v)+'"><b>'+(n?spct(n.v):"n/a")+'</b>'+(n&&n.partial?" <span class=\"dim\">so far</span>":"")+'</td></tr>'}).join("")+'</tbody></table></div>';
+  h+='</div>';
+  return h;
+};
+
+/* ---------- C) OUTLOOK / PROJECTION ---------- */
+var SCEN={
+  fall:{l:"Rates fall",d:"Years when Fed funds ended at least 0.5 pts lower than the year before.",t:function(r,p){return num(r.fed_funds_rate_year_end_pct)&&num(p.fed_funds_rate_year_end_pct)&&r.fed_funds_rate_year_end_pct<=p.fed_funds_rate_year_end_pct-.5}},
+  stay:{l:"Rates stay",d:"Years when Fed funds moved less than 0.5 pts.",t:function(r,p){return num(r.fed_funds_rate_year_end_pct)&&num(p.fed_funds_rate_year_end_pct)&&Math.abs(r.fed_funds_rate_year_end_pct-p.fed_funds_rate_year_end_pct)<.5}},
+  infl:{l:"Inflation re-accelerates",d:"Years when inflation rose by at least 0.75 pts vs the year before.",t:function(r,p){return num(r.us_cpi_inflation_yoy_pct)&&num(p.us_cpi_inflation_yoy_pct)&&r.us_cpi_inflation_yoy_pct>=p.us_cpi_inflation_yoy_pct+.75}},
+  rec:{l:"Recession",d:"Years with at least one month of official (NBER) recession.",t:function(r){return !!r.recession_flag}}
+};
+function scenarioYears(key){return YEARS.filter(function(r){var p=row(r.year-1);return full(r)&&p&&num(r.sp500_total_return_pct)&&SCEN[key].t(r,p)})}
+function analogs(k){return nearest(CUR,YEARS.filter(function(r){var n=row(r.year+1);return r.year<CUR.year&&n&&full(n)&&num(n.sp500_total_return_pct)}),k)}
+MC.scenarioYears=scenarioYears;MC.analogs=analogs;
+R.outlook=function(){
+  var h='<div class="head"><div><h1 id="h-outlook">Outlook: what history suggests</h1><div class="sub">Not a forecast. A look at what happened next in years that looked like today.</div></div></div>';
+  h+='<div class="banner" role="note">History, not prediction. Not financial advice.</div>';
+  if(!CUR||YEARS.length<10)return h+NO_MACRO;
+  var an=analogs(state.k),aSt=stats(an.map(function(x){return row(x.r.year+1).sp500_total_return_pct}));
+  var base=stats(YEARS.filter(full).map(function(r){return r.sp500_total_return_pct}));
+  var sy=scenarioYears(state.scen),sSt=stats(sy.map(function(r){return r.sp500_total_return_pct}));
+  h+='<div class="card"><h2>Today\'s state ('+esc(CUR.year)+(CUR.partial?", year in progress":"")+')</h2><div class="kv">'+FEATURES.map(function(f){return '<div><span>'+FEAT_SHORT[f]+'</span><b>'+(num(CUR[f])?pct(CUR[f],2):"n/a")+'</b></div>'}).join("")+'</div>'+(FEATURES.some(function(f){return !num(CUR[f])})?'<p class="small dim">Missing values are left out of the matching (nothing is guessed).</p>':'')+'</div>';
+  h+='<div class="card"><h2>Next-year S&amp;P 500 return: the range</h2>';
+  h+='<div class="controls"><label for="kk">Analog years to use</label><select id="kk">'+[3,5,7,10,12].map(function(k){return '<option'+(k===state.k?" selected":"")+'>'+k+'</option>'}).join("")+'</select></div>';
+  h+='<div class="controls" role="group" aria-label="Scenario">'+Object.keys(SCEN).map(function(k){return '<button class="chip" data-act="scen" data-k="'+k+'" aria-pressed="'+(k===state.scen)+'">'+esc(SCEN[k].l)+'</button>'}).join("")+'</div>';
+  h+=rangeBars([{label:"Years like today",st:aSt,color:"#6cb6ff"},{label:"Scenario: "+SCEN[state.scen].l,st:sSt,color:"#e3b341"},{label:"All years since "+FIRST,st:base,color:"#a3b1c0"}]);
+  h+='<div class="legend"><span>Thin line = worst to best</span><span>Box = middle half of outcomes</span><span>White mark = median</span></div>';
+  if(aSt.n<8||sSt.n<8)h+='<p class="warn small" style="margin-top:10px">Small sample warning: '+(aSt.n<8?"the analog group has only "+aSt.n+" years":"")+(aSt.n<8&&sSt.n<8?" and ":"")+(sSt.n<8?"this scenario has only "+sSt.n+" years":"")+'. One unusual year can swing these numbers a lot.</p>';
+  function rowT(lbl,st){return '<tr><td>'+lbl+'</td><td class="n">'+st.n+'</td><td class="n '+cls(st.min)+'">'+spct(st.min)+'</td><td class="n '+cls(st.q1)+'">'+spct(st.q1)+'</td><td class="n '+cls(st.med)+'"><b>'+spct(st.med)+'</b></td><td class="n '+cls(st.q3)+'">'+spct(st.q3)+'</td><td class="n '+cls(st.max)+'">'+spct(st.max)+'</td><td class="n">'+(st.n?Math.round(st.pos/st.n*100)+"%":"–")+'</td></tr>'}
+  h+='<div class="tblwrap" style="margin-top:12px"><table><thead><tr><th>Group</th><th class="n">n</th><th class="n">Worst</th><th class="n">25%</th><th class="n">Median</th><th class="n">75%</th><th class="n">Best</th><th class="n">Up years</th></tr></thead><tbody>'+rowT("Years like today",aSt)+rowT("Scenario: "+esc(SCEN[state.scen].l),sSt)+rowT("All years",base)+'</tbody></table></div></div>';
+  h+='<div class="grid two"><div class="card"><h2>Analog years (most similar first)</h2><div class="tblwrap"><table><thead><tr><th>Year</th><th class="n">Inflation</th><th class="n">10y</th><th class="n">Fed</th><th class="n">Next year</th></tr></thead><tbody>'+an.map(function(x){var n=row(x.r.year+1);return '<tr><td>'+x.r.year+(x.r.recession_flag?' <span class="pill bear">rec.</span>':'')+'</td><td class="n">'+pct(x.r.us_cpi_inflation_yoy_pct)+'</td><td class="n">'+pct(x.r.us_10y_yield_year_end_pct,2)+'</td><td class="n">'+pct(x.r.fed_funds_rate_year_end_pct,2)+'</td><td class="n '+cls(n.sp500_total_return_pct)+'"><b>'+spct(n.sp500_total_return_pct)+'</b> <span class="dim">('+n.year+')</span></td></tr>'}).join("")+'</tbody></table></div></div>';
+  h+='<div class="card"><h2>Scenario: '+esc(SCEN[state.scen].l)+'</h2><p class="small muted">'+esc(SCEN[state.scen].d)+' Shows the S&amp;P return in that same year — i.e. "if next year looks like this".</p>'+(sy.length?'<p>'+sy.map(function(r){return '<span class="pill '+(r.sp500_total_return_pct>=0?"bull":"bear")+'">'+r.year+' '+spct(r.sp500_total_return_pct,0)+'</span>'}).join("")+'</p>':empty("No years match this rule."))+'</div></div>';
+  h+='<div class="card small muted"><h3>How this works</h3><p>1. Each year is described by 5 numbers: inflation, 10-year yield, Fed funds, unemployment, GDP growth. 2. Each number is put on the same scale (how unusual it is vs 1990–2025). 3. The closest years to today are the "analogs". 4. We show what the S&amp;P 500 did in the year <i>after</i> each analog. Only 36 years of data exist, so treat every number as a rough hint about the spread of outcomes, never as a target.</p></div>';
+  return h;
+};
+
+/* ---------- D) CHEAP NOW ---------- */
+var TL={now:{l:"Right now"},y1:{l:"1 year"},y5:{l:"5 years",hi:"high_5y",lo:"low_5y"},y10:{l:"10 years",hi:"high_10y",lo:"low_10y"}};
+function offHigh(s){if(state.tl==="now"||state.tl==="y1"){if(num(s.pct_from_52w_high))return s.pct_from_52w_high;if(num(s.price)&&num(s.week52_high)&&s.week52_high>0)return (s.price/s.week52_high-1)*100;return null}
+  var t=TL[state.tl];return num(s.price)&&num(s[t.hi])&&s[t.hi]>0?(s.price/s[t.hi]-1)*100:null}
+function rangePos(s){var lo,hi;if(state.tl==="now"||state.tl==="y1"){lo=s.week52_low;hi=s.week52_high}else{lo=s[TL[state.tl].lo];hi=s[TL[state.tl].hi]}return num(s.price)&&num(lo)&&num(hi)&&hi>lo?(s.price-lo)/(hi-lo)*100:null}
+MC.offHigh=offHigh;
+R.cheap=function(){
+  var h='<div class="head"><div><h1 id="h-cheap">Cheap now</h1><div class="sub">Low-priced or beaten-down stocks. Cheap is not the same as good value — many are down for a reason.</div></div></div>';
+  h+='<div class="banner" role="note">A list to research, not a list to buy. Not financial advice.</div>';
+  var st=WL?arr(WL.stocks).filter(function(s){return s&&s.ticker}):[];
+  if(!st.length)return h+empty("No watchlist yet.","Ask Claude: refresh the watchlist. Prices are only shown when they come from a real data source — nothing here is made up.");
+  h+='<p class="small muted">Prices as of <b>'+esc(WL.as_of||"unknown date")+'</b>'+(WL.note?" · "+esc(WL.note):"")+'</p>';
+  h+='<div class="controls" role="group" aria-label="Timeline">'+Object.keys(TL).map(function(k){return '<button class="chip" data-act="tl" data-k="'+k+'" aria-pressed="'+(k===state.tl)+'">'+TL[k].l+'</button>'}).join("")+'</div>';
+  var t=TL[state.tl],hasLong=!t.hi||st.some(function(s){return num(s[t.hi])});
+  var w=state.wl,sectors=[];st.forEach(function(s){if(s.sector&&sectors.indexOf(s.sector)<0)sectors.push(s.sector)});sectors.sort();
+  var tlNote={now:"Using today's price and distance from the 52-week high.",y1:"Using where the price sits inside its 52-week low–high range.",y5:"Using the 5-year high/low.",y10:"Using the 10-year high/low."}[state.tl];
+  h+='<p class="small dim">'+tlNote+'</p>';
+  if(!hasLong)return h+empty("No "+t.l.replace("s","").replace(" ","-")+" price history in the watchlist yet.","Nothing is faked here. Ask Claude: add "+t.l.replace("s","")+" highs and lows to the watchlist.");
+  h+='<div class="controls"><label>Price under <select id="wmax"><option value="">any</option>'+[5,10,20,50,100].map(function(v){return '<option value="'+v+'"'+(String(v)===String(w.maxPrice)?" selected":"")+'>$'+v+'</option>'}).join("")+'</select></label>'+
+    '<label>At least <select id="woff">'+[0,10,20,30,50,70].map(function(v){return '<option value="'+v+'"'+(v===+w.minOff?" selected":"")+'>'+v+'%</option>'}).join("")+'</select> off high</label>'+
+    '<label>Sector <select id="wsec"><option value="">all</option>'+sectors.map(function(s){return '<option'+(s===w.sector?" selected":"")+'>'+esc(s)+'</option>'}).join("")+'</select></label>'+
+    '<label><input type="checkbox" id="wmen" '+(w.mentioned?"checked":"")+' style="width:22px;height:22px"> Mentioned by creators</label>'+
+    '<label>Sort <select id="wsort">'+[["off","Most beaten-down"],["price","Lowest price"],["pos","Nearest its low"],["cap","Largest company"],["men","Most mentioned"]].map(function(o){return '<option value="'+o[0]+'"'+(o[0]===w.sort?" selected":"")+'>'+o[1]+'</option>'}).join("")+'</select></label></div>';
+  var list=st.filter(function(s){var o=offHigh(s);if(w.maxPrice&&!(num(s.price)&&s.price<+w.maxPrice))return false;if(+w.minOff>0&&!(num(o)&&o<=-w.minOff))return false;if(w.sector&&s.sector!==w.sector)return false;if(w.mentioned&&!arr(s.mentioned_by).length)return false;return true});
+  var key={off:function(s){var o=offHigh(s);return num(o)?o:999},price:function(s){return num(s.price)?s.price:1e12},pos:function(s){var p=rangePos(s);return num(p)?p:999},cap:function(s){return num(s.market_cap)?-s.market_cap:0},men:function(s){return -arr(s.mentioned_by).length}}[w.sort]||function(){return 0};
+  list.sort(function(a,b){return key(a)-key(b)});
+  h+='<p class="small muted">'+list.length+' of '+st.length+' stocks shown</p>';
+  if(!list.length)return h+empty("No stocks match these filters.","Try loosening the price or % off high.");
+  h+='<div class="tblwrap card" style="padding:6px 10px"><table><thead><tr><th>Stock</th><th class="n">Price</th><th class="n">Off '+(state.tl==="y5"?"5y":state.tl==="y10"?"10y":"52w")+' high</th><th>Where in range</th><th>Sector</th><th>Creators</th></tr></thead><tbody>'+list.map(function(s){var o=offHigh(s),p=rangePos(s);
+    return '<tr><td><b>'+esc(s.ticker)+'</b><div class="small muted">'+esc(s.name||"")+'</div>'+(s.note?'<div class="small dim">'+esc(s.note)+'</div>':'')+'</td><td class="n">'+money(s.price,s.currency)+'<div class="small dim">cap '+bigNum(s.market_cap)+'</div></td><td class="n '+cls(o)+'"><b>'+spct(o,0)+'</b></td><td style="min-width:110px">'+(num(p)?'<svg viewBox="0 0 100 14" width="110" height="16" aria-label="'+Math.round(p)+'% of the way from low to high"><rect x="0" y="5" width="100" height="4" rx="2" fill="#263342"/><circle cx="'+Math.min(98,Math.max(2,p))+'" cy="7" r="5" fill="var(--accent)"/></svg><div class="small dim">low → high</div>':'<span class="dim">–</span>')+'</td><td class="small">'+esc(s.sector||"–")+'</td><td>'+(arr(s.mentioned_by).length?arr(s.mentioned_by).map(function(c){return '<span class="pill">'+esc(c)+'</span>'}).join(""):'<span class="dim small">none</span>')+'</td></tr>'}).join("")+'</tbody></table></div>';
+  return h;
+};
+
+/* ---------- E) CREATORS ---------- */
+R.creators=function(){
+  var h='<div class="head"><div><h1 id="h-creators">Creators</h1><div class="sub">What finance YouTubers are saying, boiled down.</div></div></div>';
+  h+='<div class="banner" role="note">Entertainers, not advisors. This is sentiment only — creators earn from views, sponsors and courses, and loud calls get more clicks.</div>';
+  var ch=SIG?arr(SIG.channels):[];
+  if(!SIG||(!ch.length&&!arr(SIG.themes).length&&!arr(SIG.tickers).length))return h+empty("No creator data yet. Ask Claude: run the scout.","The scout watches channels like ZipTrader, pulls out themes and tickers, and saves them here.");
+  h+='<p class="small dim">Updated '+esc(SIG.generated_at||"?")+'</p>';
+  /* channel cards + hit rate */
+  h+='<h2>Channels &amp; hit-rate scoreboard</h2><div class="grid tiles" style="margin-bottom:14px">'+(ch.length?ch.slice().sort(function(a,b){return(num(b.hit_rate)?b.hit_rate:-1)-(num(a.hit_rate)?a.hit_rate:-1)}).map(function(c){return '<div class="tile"><div class="lbl">'+link(c.url,c.name)+'</div><div class="big">'+(num(c.hit_rate)?Math.round(c.hit_rate<=1?c.hit_rate*100:c.hit_rate)+"%":'<span class="small muted">not measured yet</span>')+'</div><div class="note">hit rate · '+esc(c.videos_analyzed||0)+' videos analysed</div></div>'}).join(""):empty("No channels listed."))+'</div>';
+  /* theme matrix */
+  var th=arr(SIG.themes),names=ch.map(function(c){return c.name});
+  th.forEach(function(t){arr(t.quotes).forEach(function(q){if(q&&q.channel&&names.indexOf(q.channel)<0)names.push(q.channel)})});
+  h+='<div class="card"><h2>Who agrees on what</h2>';
+  if(!th.length)h+=empty("No themes yet.");
+  else{h+='<div class="tblwrap"><table class="matrix"><thead><tr><th>Theme</th>'+names.map(function(n){return '<th>'+esc(n)+'</th>'}).join("")+'<th>Agree</th></tr></thead><tbody>'+th.map(function(t){var by={};arr(t.quotes).forEach(function(q){if(q)by[q.channel]=1});var col=t.direction==="bullish"?"var(--up)":t.direction==="bearish"?"var(--down)":"var(--warn)";
+    return '<tr><td><b>'+esc(t.theme)+'</b> '+dirPill(t.direction)+(t.crowded?'<div class="small warn">crowded</div>':'')+'</td>'+names.map(function(n){return '<td>'+(by[n]?'<span class="dot" style="background:'+col+'" title="'+esc(n)+' talked about this"></span><span class="sr">yes</span>':'<span class="dim">·</span>')+'</td>'}).join("")+'<td>'+esc(t.channels_agreeing)+'/'+esc(t.channels_total)+'</td></tr>'}).join("")+'</tbody></table></div><p class="small dim">Dot = the channel was quoted on this theme. Colour = overall direction.</p>';
+    h+='<details><summary>Show quotes</summary><ul class="list">'+th.map(function(t){return arr(t.quotes).map(function(q){return '<li><b>'+esc(q.channel)+'</b> on <i>'+esc(t.theme)+'</i>: "'+esc(q.quote)+'"<div class="small dim">'+link(q.url,q.video_title||"video")+(q.timestamp?" @ "+esc(q.timestamp):"")+'</div></li>'}).join("")}).join("")+'</ul></details>'}
+  h+='</div>';
+  /* tickers */
+  var tk=arr(SIG.tickers);
+  h+='<div class="card"><h2>Tickers mentioned</h2>'+(tk.length?'<div class="tblwrap"><table><thead><tr><th>Ticker</th><th class="n">Mentions</th><th class="n">Bull / Bear</th><th>Channels</th><th>Horizon</th><th>Stated targets</th></tr></thead><tbody>'+tk.slice().sort(function(a,b){return(b.mentions||0)-(a.mentions||0)}).map(function(t){return '<tr><td><b>'+esc(t.ticker)+'</b><div class="small dim">'+esc(t.last_seen||"")+'</div></td><td class="n">'+esc(t.mentions)+'</td><td class="n"><span class="up">'+esc(t.bullish||0)+'</span> / <span class="down">'+esc(t.bearish||0)+'</span></td><td>'+arr(t.channels).map(function(c){return '<span class="pill">'+esc(c)+'</span>'}).join("")+'</td><td class="small">'+esc(t.horizon||"–")+'</td><td class="small">'+(arr(t.stated_targets).length?arr(t.stated_targets).map(function(s){return esc(s.channel)+": target "+esc(s.target==null?"–":s.target)+(s.entry!=null?", entry "+esc(s.entry):"")+(s.stop!=null?", stop "+esc(s.stop):"")+" "+(safeUrl(s.url)!=="#"?link(s.url,"(source)"):"")}).join("<br>"):'<span class="dim">none stated</span>')+'</td></tr>'}).join("")+'</tbody></table></div><p class="small dim">Targets are what creators said on camera, not checked or endorsed.</p>':empty("No tickers yet."))+'</div>';
+  /* videos */
+  var vids=arr(SIG.videos);
+  h+='<div class="card"><h2>Videos analysed</h2>'+(vids.length?'<ul class="list">'+vids.slice().sort(function(a,b){return String(b.published).localeCompare(String(a.published))}).slice(0,30).map(function(v){var cb=v.clickbait_score;return '<li>'+link(v.url,v.title||v.id)+' <span class="small muted">· '+esc(v.channel)+' · '+esc(v.published||"")+'</span>'+(num(cb)?' <span class="pill '+(cb>=0.7||cb>=7?"bear":"low")+'">clickbait '+esc(cb)+'</span>':'')+(v.summary?'<div class="small muted">'+esc(v.summary)+'</div>':'')+'</li>'}).join("")+'</ul>':empty("No videos yet."))+'</div>';
+  return h;
+};
+
+/* ---------- F) SOURCES ---------- */
+R.sources=function(){
+  var h='<div class="head"><div><h1 id="h-sources">Sources &amp; honesty</h1><div class="sub">Where every number comes from, and what we are unsure of.</div></div></div>';
+  function st(name,obj,when){return '<tr><td>'+name+'</td><td>'+(obj?'<span class="up">loaded</span>':'<span class="dim">not found yet</span>')+'</td><td class="small">'+(obj?esc(when||"–"):"–")+'</td></tr>'}
+  h+='<div class="card"><h2>Data files</h2><div class="tblwrap"><table><thead><tr><th>File</th><th>Status</th><th>Updated</th></tr></thead><tbody>'+st("Market history (macro_yearly.js)",MACRO,MACRO&&MACRO.meta&&MACRO.meta.generated)+st("Creator signals (signals.js)",SIG,SIG&&SIG.generated_at)+st("Macro brain (brain.js)",BRAIN,BRAIN&&BRAIN.updated_at)+st("Watchlist (watchlist.js)",WL,WL&&WL.as_of)+'</tbody></table></div></div>';
+  var m=MACRO&&MACRO.meta||{};
+  h+='<div class="card"><h2>Sources</h2>'+(arr(m.sources).length?'<ul class="list">'+arr(m.sources).map(function(s){if(typeof s==="string")return '<li>'+(safeUrl(s)!=="#"?link(s,s):esc(s))+'</li>';return '<li><b>'+esc(s.column||s.name||"")+'</b><div class="small">'+link(s.url,s.url||"")+'</div>'+(s.note?'<div class="small muted">'+esc(s.note)+'</div>':'')+'</li>'}).join("")+'</ul>':empty("No sources listed."))+'</div>';
+  h+='<div class="grid two"><div class="card"><h2>Not fully verified</h2>'+(arr(m.unverified_fields).length?'<ul>'+arr(m.unverified_fields).map(function(s){return '<li>'+esc(s)+'</li>'}).join("")+'</ul>':'<p class="muted">Nothing flagged.</p>')+'</div>';
+  h+='<div class="card"><h2>Caveats</h2>'+(arr(m.caveats).length?'<ul>'+arr(m.caveats).map(function(s){return '<li>'+esc(s)+'</li>'}).join("")+'</ul>':'<p class="muted">None listed.</p>')+'</div></div>';
+  h+='<div class="card"><h2>Method notes</h2><ul>'+
+    '<li><b>Fed funds</b> is the December <i>average</i> effective rate, not the Fed\'s target range. For the current year it is the latest month available.</li>'+
+    '<li><b>Total return</b> includes dividends. The current year is year-to-date and is never used as a "next year" outcome in the Outlook.</li>'+
+    '<li><b>"Rhymes with" and analog years</b>: years are compared on inflation, 10-year yield, Fed funds, unemployment and real GDP growth, each scaled by how much it normally varies (z-score), using plain average distance. Missing values are skipped, not guessed; at least 3 must exist.</li>'+
+    '<li><b>Projection ranges</b> are the min / 25% / median / 75% / max of what actually happened. With 36 years of data, a group of 5–10 years is a small sample: the range will move a lot when one year is added.</li>'+
+    '<li><b>Scenarios</b> are simple rules over the data: rates fall = Fed funds down ≥ 0.5 pts in the year; rates stay = moved &lt; 0.5 pts; inflation re-accelerates = CPI up ≥ 0.75 pts; recession = any NBER recession month. They show the S&amp;P return in those same years.</li>'+
+    '<li><b>Yearly analysis</b> text is generated by code from the numbers. The "what defined the year" line is an editorial note without a source.</li>'+
+    '<li><b>Creator data</b> is sentiment from entertainers. Hit rates show "not measured yet" until calls are checked against real prices.</li>'+
+    '<li><b>Watchlist</b> prices are never invented: if a field is missing it shows as a dash.</li>'+
+    '<li>Nothing in this app is financial advice. Past returns do not predict future returns.</li></ul></div>';
+  return h;
+};
+
+/* ---------- events (delegated) ---------- */
+document.addEventListener("click",function(e){var b=e.target.closest("[data-act],[data-year]");if(!b)return;
+  if(b.dataset.year&&!b.dataset.act){state.year=+b.dataset.year;render("history");return}
+  var a=b.dataset.act;
+  if(a==="yr"){state.year=Math.min(LAST,Math.max(FIRST,state.year+(+b.dataset.d)));render("history")}
+  else if(a==="pick"){state.year=+b.dataset.y;render("history");window.scrollTo(0,0)}
+  else if(a==="scen"){state.scen=b.dataset.k;render("outlook")}
+  else if(a==="tl"){state.tl=b.dataset.k;render("cheap")}
+});
+document.addEventListener("input",function(e){if(e.target.id==="yr"){state.year=+e.target.value;var y=document.querySelector("#s-history .yr");if(y)y.textContent=state.year}});
+document.addEventListener("change",function(e){var t=e.target,id=t.id;
+  if(id==="yr"){state.year=+t.value;render("history");var r=document.getElementById("yr");if(r)r.focus()}
+  else if(id==="logt"){state.log=t.checked;render("history")}
+  else if(id==="ser"){state.series=t.value;render("history")}
+  else if(id==="kk"){state.k=+t.value;render("outlook")}
+  else if(id==="wmax"){state.wl.maxPrice=t.value;render("cheap")}
+  else if(id==="woff"){state.wl.minOff=+t.value;render("cheap")}
+  else if(id==="wsec"){state.wl.sector=t.value;render("cheap")}
+  else if(id==="wmen"){state.wl.mentioned=t.checked;render("cheap")}
+  else if(id==="wsort"){state.wl.sort=t.value;render("cheap")}
+});
+go(location.hash.slice(1)||"today");
+var lastW=CW(),rt;window.addEventListener("resize",function(){clearTimeout(rt);rt=setTimeout(function(){if(CW()!==lastW){lastW=CW();render(state.tab)}},200)});
+</script>
+</body>
+</html>

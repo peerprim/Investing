@@ -1,0 +1,23 @@
+{
+  "_note": "FAKE demo channels. Never used by the real app.",
+  "channels": [
+    {
+      "name": "Demo Channel A",
+      "id": "DEMOA",
+      "url": "https://example.invalid/demo/A",
+      "enabled": true
+    },
+    {
+      "name": "Demo Channel B",
+      "id": "DEMOB",
+      "url": "https://example.invalid/demo/B",
+      "enabled": true
+    },
+    {
+      "name": "Demo Channel C",
+      "id": "DEMOC",
+      "url": "https://example.invalid/demo/C",
+      "enabled": true
+    }
+  ]
+}

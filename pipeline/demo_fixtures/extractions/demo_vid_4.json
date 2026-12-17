@@ -1,0 +1,71 @@
+{
+  "video": {
+    "id": "demo_vid_4",
+    "channel": "Demo Channel A",
+    "title": "[DEMO] Fake video four",
+    "url": "https://example.invalid/watch?v=demo_vid_4",
+    "published": "2026-12-08"
+  },
+  "summary": [
+    "FAKE demo line one",
+    "FAKE demo line two",
+    "FAKE demo line three"
+  ],
+  "clickbait_score": 9,
+  "sponsor_or_course_pitch": true,
+  "market_call": {
+    "direction": "bullish",
+    "horizon": "months",
+    "quote": {
+      "text": "[DEMO] fake market call",
+      "timestamp": "01:00"
+    }
+  },
+  "macro_themes": [
+    {
+      "theme": "demo ai boom",
+      "direction": "bullish",
+      "verifiable_claim": true,
+      "claim_text": "FAKE demo claim",
+      "quote": {
+        "text": "[DEMO] fake claim about demo ai boom",
+        "timestamp": "00:45"
+      }
+    },
+    {
+      "theme": "demo oil squeeze",
+      "direction": "bullish",
+      "verifiable_claim": true,
+      "claim_text": "FAKE demo claim",
+      "quote": {
+        "text": "[DEMO] fake claim about demo oil squeeze",
+        "timestamp": "00:45"
+      }
+    }
+  ],
+  "mentions": [
+    {
+      "ticker": "DEMO3",
+      "asset_type": "stock",
+      "direction": "bullish",
+      "horizon": "weeks",
+      "entry": 5,
+      "target": 9,
+      "stop": 4,
+      "catalyst": "fake demo catalyst",
+      "reasoning_type": "momentum",
+      "confidence_language": "certain",
+      "risk_acknowledged": false,
+      "quote": {
+        "text": "[DEMO] DEMO3 is a fake demo pick",
+        "timestamp": "02:30"
+      }
+    }
+  ],
+  "quotes": [
+    {
+      "text": "[DEMO] fake extra quote",
+      "timestamp": "01:00"
+    }
+  ]
+}

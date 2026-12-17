@@ -1,0 +1,84 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Creator video extraction",
+  "description": "One file per video: pipeline/inbox/extractions/<videoId>.json. Quotes must be under 25 words. Never store full transcripts.",
+  "type": "object",
+  "required": ["video", "summary", "clickbait_score", "sponsor_or_course_pitch", "market_call", "macro_themes", "mentions", "quotes"],
+  "additionalProperties": false,
+  "properties": {
+    "video": {
+      "type": "object",
+      "required": ["id", "channel", "title", "url", "published"],
+      "additionalProperties": false,
+      "properties": {
+        "id": {"type": "string"},
+        "channel": {"type": "string", "description": "Must equal a name in channels.json"},
+        "title": {"type": "string"},
+        "url": {"type": "string"},
+        "published": {"type": "string", "description": "YYYY-MM-DD"}
+      }
+    },
+    "summary": {"type": "array", "minItems": 3, "maxItems": 3, "items": {"type": "string"}, "description": "Exactly 3 short lines"},
+    "clickbait_score": {"type": "integer", "minimum": 0, "maximum": 10, "description": "0 = calm and factual title/thumbnail, 10 = pure hype"},
+    "sponsor_or_course_pitch": {"type": "boolean"},
+    "market_call": {
+      "type": "object",
+      "required": ["direction", "horizon"],
+      "additionalProperties": false,
+      "properties": {
+        "direction": {"enum": ["bullish", "bearish", "mixed", "none"]},
+        "horizon": {"enum": ["days", "weeks", "months", "years", "unspecified"]},
+        "quote": {"$ref": "#/$defs/quote"}
+      }
+    },
+    "macro_themes": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["theme", "direction", "verifiable_claim", "quote"],
+        "additionalProperties": false,
+        "properties": {
+          "theme": {"type": "string", "description": "Short lowercase label, e.g. 'fed rate cuts', 'ai capex boom', 'recession risk'. Reuse the same wording across videos."},
+          "direction": {"enum": ["bullish", "bearish", "mixed"], "description": "Effect on stocks as the creator frames it"},
+          "verifiable_claim": {"type": "boolean", "description": "true only if the creator states a checkable number or date"},
+          "claim_text": {"type": "string", "description": "The checkable fact in plain words, e.g. 'CPI was 3.7% in November'"},
+          "quote": {"$ref": "#/$defs/quote"}
+        }
+      }
+    },
+    "mentions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["ticker", "direction", "horizon", "reasoning_type", "confidence_language", "risk_acknowledged", "quote"],
+        "additionalProperties": false,
+        "properties": {
+          "ticker": {"type": "string", "description": "Ticker or asset, upper case, e.g. NVDA, BTC"},
+          "asset_type": {"enum": ["stock", "etf", "crypto", "commodity", "index", "other"]},
+          "direction": {"enum": ["bullish", "bearish", "neutral"]},
+          "horizon": {"enum": ["days", "weeks", "months", "years", "unspecified"]},
+          "entry": {"type": ["number", "null"]},
+          "target": {"type": ["number", "null"]},
+          "stop": {"type": ["number", "null"]},
+          "catalyst": {"type": ["string", "null"]},
+          "reasoning_type": {"enum": ["fundamental", "technical", "macro", "momentum", "valuation", "news", "none_given"]},
+          "confidence_language": {"enum": ["certain", "strong", "hedged", "speculative"], "description": "How sure the creator sounds"},
+          "risk_acknowledged": {"type": "boolean"},
+          "quote": {"$ref": "#/$defs/quote"}
+        }
+      }
+    },
+    "quotes": {"type": "array", "items": {"$ref": "#/$defs/quote"}, "description": "Other notable quotes, each with timestamp"}
+  },
+  "$defs": {
+    "quote": {
+      "type": "object",
+      "required": ["text", "timestamp"],
+      "additionalProperties": false,
+      "properties": {
+        "text": {"type": "string", "maxLength": 160, "description": "Exact words, under 25 words"},
+        "timestamp": {"type": "string", "description": "mm:ss or h:mm:ss into the video"}
+      }
+    }
+  }
+}
