@@ -1,6 +1,30 @@
 {
- "updated_at": "2026-12-17T06:34:49Z",
+ "updated_at": "2026-12-17T09:39:51Z",
  "items": [
+  {
+   "id": "b47d0df4ac6bde7a",
+   "title": "Modi’s mega trade deals could turn India into a $2 trillion export powerhouse",
+   "url": "https://www.cnbc.com/2026/12/17/us-india-eu-trade-deal-modi.html",
+   "source": "CNBC top news",
+   "published": "2026-12-17T08:56:23Z",
+   "category": "markets"
+  },
+  {
+   "id": "28d937ba02b4ce49",
+   "title": "ExxonMobil invests $14.5 billion in Papua New Guinea as the country eyes Asian energy market",
+   "url": "https://www.cnbc.com/2026/12/17/exxonmobil-papua-new-guinea-lng-asia.html",
+   "source": "CNBC top news",
+   "published": "2026-12-17T08:01:06Z",
+   "category": "markets"
+  },
+  {
+   "id": "cf8ebc7ab4f8591f",
+   "title": "Trump vetoes Epstein files bill ahead of midnight deadline, House plans override vote",
+   "url": "https://www.cnbc.com/2026/12/17/trump-vetoes-epstein-files-bill.html",
+   "source": "CNBC top news",
+   "published": "2026-12-17T07:29:23Z",
+   "category": "markets"
+  },
   {
    "id": "9c87a9152abe1f29",
    "title": "Wall Street is growing wary of AI debt. Here’s what it will still finance",

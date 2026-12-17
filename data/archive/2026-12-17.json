@@ -33,8 +33,32 @@
    "date": "2026-11-01"
   }
  },
- "news_count": 101,
+ "news_count": 104,
  "news_top": [
+  {
+   "id": "b47d0df4ac6bde7a",
+   "title": "Modi’s mega trade deals could turn India into a $2 trillion export powerhouse",
+   "url": "https://www.cnbc.com/2026/12/17/us-india-eu-trade-deal-modi.html",
+   "source": "CNBC top news",
+   "published": "2026-12-17T08:56:23Z",
+   "category": "markets"
+  },
+  {
+   "id": "28d937ba02b4ce49",
+   "title": "ExxonMobil invests $14.5 billion in Papua New Guinea as the country eyes Asian energy market",
+   "url": "https://www.cnbc.com/2026/12/17/exxonmobil-papua-new-guinea-lng-asia.html",
+   "source": "CNBC top news",
+   "published": "2026-12-17T08:01:06Z",
+   "category": "markets"
+  },
+  {
+   "id": "cf8ebc7ab4f8591f",
+   "title": "Trump vetoes Epstein files bill ahead of midnight deadline, House plans override vote",
+   "url": "https://www.cnbc.com/2026/12/17/trump-vetoes-epstein-files-bill.html",
+   "source": "CNBC top news",
+   "published": "2026-12-17T07:29:23Z",
+   "category": "markets"
+  },
   {
    "id": "9c87a9152abe1f29",
    "title": "Wall Street is growing wary of AI debt. Here’s what it will still finance",
@@ -250,37 +274,253 @@
    "source": "MarketWatch top stories",
    "published": "2026-12-16T21:13:00Z",
    "category": "markets"
-  },
-  {
-   "id": "88a4a0a89ae4f56a",
-   "title": "Disney’s ABC renews ‘Jimmy Kimmel Live!’ for one year",
-   "url": "https://www.cnbc.com/2026/12/16/abc-jimmy-kimmel-contract-renewal.html",
-   "source": "CNBC top news",
-   "published": "2026-12-16T21:00:15Z",
-   "category": "markets"
-  },
-  {
-   "id": "3f52678ee10dc655",
-   "title": "‘I’m so stressed’: My wife wants to buy a $450,000 home, but we have three children and only $80,000 in cash. Who’s right?",
-   "url": "https://www.marketwatch.com/story/im-so-stressed-my-wife-wants-to-buy-a-450-000-home-but-we-have-three-children-and-only-80-000-in-cash-whos-right-1efa0ef6?mod=mw_rss_topstories",
-   "source": "MarketWatch top stories",
-   "published": "2026-12-16T21:00:00Z",
-   "category": "markets"
-  },
-  {
-   "id": "6c5407cc443308d2",
-   "title": "Options Action: A massive trade just happened in Anthropic",
-   "url": "https://www.cnbc.com/2026/12/16/a-massive-trade-just-happened-in-anthropic-watch-options-action-live.html",
-   "source": "CNBC top news",
-   "published": "2026-12-16T20:56:25Z",
-   "category": "markets"
   }
  ],
  "watchlist": [
   {
+   "ticker": "AAPL",
+   "price": 326.57,
+   "pct_from_52w_high": -9.49
+  },
+  {
+   "ticker": "ABBV",
+   "price": 284.5,
+   "pct_from_52w_high": -6.1
+  },
+  {
+   "ticker": "ABT",
+   "price": 104.79,
+   "pct_from_52w_high": -19.06
+  },
+  {
+   "ticker": "ADBE",
+   "price": 201.28,
+   "pct_from_52w_high": -44.04
+  },
+  {
+   "ticker": "AMAT",
+   "price": 304.9,
+   "pct_from_52w_high": -58.78
+  },
+  {
+   "ticker": "AMD",
+   "price": 454.45,
+   "pct_from_52w_high": -30.99
+  },
+  {
+   "ticker": "AMGN",
+   "price": 466.91,
+   "pct_from_52w_high": -4.43
+  },
+  {
+   "ticker": "AMZN",
+   "price": 250.29,
+   "pct_from_52w_high": -12.85
+  },
+  {
+   "ticker": "ATCO-A.ST",
+   "price": 188.4,
+   "pct_from_52w_high": -12.0
+  },
+  {
+   "ticker": "AVGO",
+   "price": 360.68,
+   "pct_from_52w_high": -27.14
+  },
+  {
+   "ticker": "AXP",
+   "price": 289.07,
+   "pct_from_52w_high": -25.16
+  },
+  {
+   "ticker": "BA",
+   "price": 150.52,
+   "pct_from_52w_high": -40.82
+  },
+  {
+   "ticker": "BAC",
+   "price": 44.78,
+   "pct_from_52w_high": -31.35
+  },
+  {
+   "ticker": "BLK",
+   "price": 1082.6,
+   "pct_from_52w_high": -12.84
+  },
+  {
+   "ticker": "BRK-B",
+   "price": 558.17,
+   "pct_from_52w_high": -6.49
+  },
+  {
+   "ticker": "C",
+   "price": 105.46,
+   "pct_from_52w_high": -28.72
+  },
+  {
+   "ticker": "CARL-B.CO",
+   "price": 1018.0,
+   "pct_from_52w_high": -2.35
+  },
+  {
+   "ticker": "CAT",
+   "price": 544.63,
+   "pct_from_52w_high": -49.26
+  },
+  {
+   "ticker": "CMCSA",
+   "price": 25.59,
+   "pct_from_52w_high": -22.12
+  },
+  {
+   "ticker": "COP",
+   "price": 123.54,
+   "pct_from_52w_high": -19.92
+  },
+  {
+   "ticker": "COST",
+   "price": 1013.51,
+   "pct_from_52w_high": -9.8
+  },
+  {
+   "ticker": "CRM",
+   "price": 156.77,
+   "pct_from_52w_high": -41.75
+  },
+  {
+   "ticker": "CSCO",
+   "price": 120.15,
+   "pct_from_52w_high": -7.84
+  },
+  {
+   "ticker": "CSPX.L",
+   "price": 761.37,
+   "pct_from_52w_high": -14.33
+  },
+  {
+   "ticker": "CVX",
+   "price": 192.81,
+   "pct_from_52w_high": -18.47
+  },
+  {
+   "ticker": "DE",
+   "price": 604.01,
+   "pct_from_52w_high": -16.25
+  },
+  {
+   "ticker": "DIS",
+   "price": 126.24,
+   "pct_from_52w_high": -6.06
+  },
+  {
+   "ticker": "DNB.OL",
+   "price": 312.6,
+   "pct_from_52w_high": -5.84
+  },
+  {
+   "ticker": "DSV.CO",
+   "price": 1403.5,
+   "pct_from_52w_high": -26.65
+  },
+  {
+   "ticker": "EEM",
+   "price": 55.85,
+   "pct_from_52w_high": -21.96
+  },
+  {
+   "ticker": "EIMI.L",
+   "price": 47.29,
+   "pct_from_52w_high": -21.9
+  },
+  {
+   "ticker": "EQNR.OL",
+   "price": 365.6,
+   "pct_from_52w_high": -19.58
+  },
+  {
+   "ticker": "ERIC-B.ST",
+   "price": 105.25,
+   "pct_from_52w_high": -18.06
+  },
+  {
+   "ticker": "EUNH.DE",
+   "price": 107.465,
+   "pct_from_52w_high": -3.64
+  },
+  {
+   "ticker": "EXS1.DE",
+   "price": 206.5,
+   "pct_from_52w_high": -7.17
+  },
+  {
+   "ticker": "EXSA.DE",
+   "price": 62.82,
+   "pct_from_52w_high": -5.15
+  },
+  {
+   "ticker": "GE",
+   "price": 320.2,
+   "pct_from_52w_high": -17.65
+  },
+  {
+   "ticker": "GILD",
+   "price": 155.24,
+   "pct_from_52w_high": -13.6
+  },
+  {
    "ticker": "GLD",
    "price": 335.09,
    "pct_from_52w_high": -34.26
+  },
+  {
+   "ticker": "GOOGL",
+   "price": 266.0,
+   "pct_from_52w_high": -34.9
+  },
+  {
+   "ticker": "GS",
+   "price": 792.94,
+   "pct_from_52w_high": -31.29
+  },
+  {
+   "ticker": "HD",
+   "price": 328.54,
+   "pct_from_52w_high": -17.38
+  },
+  {
+   "ticker": "HM-B.ST",
+   "price": 168.55,
+   "pct_from_52w_high": -13.25
+  },
+  {
+   "ticker": "HON",
+   "price": 215.94,
+   "pct_from_52w_high": -17.04
+  },
+  {
+   "ticker": "IBM",
+   "price": 267.77,
+   "pct_from_52w_high": -19.46
+  },
+  {
+   "ticker": "IGLN.L",
+   "price": 71.355,
+   "pct_from_52w_high": -33.74
+  },
+  {
+   "ticker": "INTC",
+   "price": 53.65,
+   "pct_from_52w_high": -62.31
+  },
+  {
+   "ticker": "IUSN.DE",
+   "price": 9.06,
+   "pct_from_52w_high": -3.42
+  },
+  {
+   "ticker": "IWDA.AS",
+   "price": 126.06,
+   "pct_from_52w_high": -4.8
   },
   {
    "ticker": "IWM",
@@ -288,9 +528,174 @@
    "pct_from_52w_high": -15.28
   },
   {
+   "ticker": "JNJ",
+   "price": 253.5,
+   "pct_from_52w_high": -12.66
+  },
+  {
+   "ticker": "JPM",
+   "price": 292.01,
+   "pct_from_52w_high": -20.32
+  },
+  {
+   "ticker": "KO",
+   "price": 93.14,
+   "pct_from_52w_high": -7.38
+  },
+  {
+   "ticker": "LIN",
+   "price": 487.91,
+   "pct_from_52w_high": -11.0
+  },
+  {
+   "ticker": "LLY",
+   "price": 1331.11,
+   "pct_from_52w_high": -9.77
+  },
+  {
+   "ticker": "LMT",
+   "price": 578.3,
+   "pct_from_52w_high": -16.43
+  },
+  {
+   "ticker": "LOW",
+   "price": 215.51,
+   "pct_from_52w_high": -26.46
+  },
+  {
+   "ticker": "MA",
+   "price": 642.64,
+   "pct_from_52w_high": -5.79
+  },
+  {
+   "ticker": "MAERSK-B.CO",
+   "price": 20590.0,
+   "pct_from_52w_high": -18.87
+  },
+  {
+   "ticker": "MCD",
+   "price": 279.0,
+   "pct_from_52w_high": -18.36
+  },
+  {
+   "ticker": "META",
+   "price": 677.91,
+   "pct_from_52w_high": -13.07
+  },
+  {
+   "ticker": "MMM",
+   "price": 178.65,
+   "pct_from_52w_high": -9.27
+  },
+  {
+   "ticker": "MRK",
+   "price": 134.27,
+   "pct_from_52w_high": -14.43
+  },
+  {
+   "ticker": "MS",
+   "price": 161.36,
+   "pct_from_52w_high": -30.52
+  },
+  {
+   "ticker": "MSFT",
+   "price": 422.29,
+   "pct_from_52w_high": -24.48
+  },
+  {
+   "ticker": "MU",
+   "price": 801.79,
+   "pct_from_52w_high": -36.11
+  },
+  {
+   "ticker": "NDA-SE.ST",
+   "price": 174.85,
+   "pct_from_52w_high": -14.71
+  },
+  {
+   "ticker": "NEE",
+   "price": 80.09,
+   "pct_from_52w_high": -18.9
+  },
+  {
+   "ticker": "NFLX",
+   "price": 59.6,
+   "pct_from_52w_high": -45.3
+  },
+  {
+   "ticker": "NKE",
+   "price": 33.59,
+   "pct_from_52w_high": -50.96
+  },
+  {
+   "ticker": "NOVO-B.CO",
+   "price": 275.4,
+   "pct_from_52w_high": -32.82
+  },
+  {
+   "ticker": "NVDA",
+   "price": 123.28,
+   "pct_from_52w_high": -49.34
+  },
+  {
+   "ticker": "ORCL",
+   "price": 112.42,
+   "pct_from_52w_high": -55.08
+  },
+  {
+   "ticker": "ORSTED.CO",
+   "price": 156.2,
+   "pct_from_52w_high": -9.29
+  },
+  {
+   "ticker": "PEP",
+   "price": 136.1,
+   "pct_from_52w_high": -20.63
+  },
+  {
+   "ticker": "PFE",
+   "price": 25.5,
+   "pct_from_52w_high": -18.89
+  },
+  {
+   "ticker": "PG",
+   "price": 172.78,
+   "pct_from_52w_high": -3.06
+  },
+  {
+   "ticker": "PLTR",
+   "price": 182.96,
+   "pct_from_52w_high": -14.08
+  },
+  {
+   "ticker": "PYPL",
+   "price": 53.67,
+   "pct_from_52w_high": -14.44
+  },
+  {
+   "ticker": "QCOM",
+   "price": 157.21,
+   "pct_from_52w_high": -39.52
+  },
+  {
    "ticker": "QQQ",
    "price": 638.94,
    "pct_from_52w_high": -16.24
+  },
+  {
+   "ticker": "RTX",
+   "price": 196.61,
+   "pct_from_52w_high": -13.34
+  },
+  {
+   "ticker": "SBUX",
+   "price": 100.61,
+   "pct_from_52w_high": -10.27
+  },
+  {
+   "ticker": "SLV",
+   "price": 38.25,
+   "pct_from_52w_high": -65.17
   },
   {
    "ticker": "SPY",
@@ -298,10 +703,140 @@
    "pct_from_52w_high": -10.93
   },
   {
+   "ticker": "SXRV.DE",
+   "price": 1434.0,
+   "pct_from_52w_high": -10.52
+  },
+  {
    "ticker": "TLT",
    "price": 81.64,
    "pct_from_52w_high": -10.15
+  },
+  {
+   "ticker": "TMO",
+   "price": 698.45,
+   "pct_from_52w_high": -4.0
+  },
+  {
+   "ticker": "TSLA",
+   "price": 363.56,
+   "pct_from_52w_high": -27.12
+  },
+  {
+   "ticker": "TXN",
+   "price": 273.26,
+   "pct_from_52w_high": -18.19
+  },
+  {
+   "ticker": "UBER",
+   "price": 58.3,
+   "pct_from_52w_high": -33.93
+  },
+  {
+   "ticker": "UNH",
+   "price": 338.88,
+   "pct_from_52w_high": -26.59
+  },
+  {
+   "ticker": "UNP",
+   "price": 275.75,
+   "pct_from_52w_high": -12.73
+  },
+  {
+   "ticker": "UPS",
+   "price": 107.69,
+   "pct_from_52w_high": -12.03
+  },
+  {
+   "ticker": "V",
+   "price": 418.96,
+   "pct_from_52w_high": -5.26
+  },
+  {
+   "ticker": "VEA",
+   "price": 64.54,
+   "pct_from_52w_high": -12.83
+  },
+  {
+   "ticker": "VHYL.L",
+   "price": 67.255,
+   "pct_from_52w_high": -5.05
+  },
+  {
+   "ticker": "VOLV-B.ST",
+   "price": 329.5,
+   "pct_from_52w_high": -12.02
+  },
+  {
+   "ticker": "VT",
+   "price": 144.14,
+   "pct_from_52w_high": -11.41
+  },
+  {
+   "ticker": "VTI",
+   "price": 343.82,
+   "pct_from_52w_high": -10.72
+  },
+  {
+   "ticker": "VUSA.L",
+   "price": 104.2925,
+   "pct_from_52w_high": -7.0
+  },
+  {
+   "ticker": "VWO",
+   "price": 52.6,
+   "pct_from_52w_high": -14.53
+  },
+  {
+   "ticker": "VWRL.L",
+   "price": 132.43,
+   "pct_from_52w_high": -7.03
+  },
+  {
+   "ticker": "VWS.CO",
+   "price": 167.6,
+   "pct_from_52w_high": -23.89
+  },
+  {
+   "ticker": "VZ",
+   "price": 47.83,
+   "pct_from_52w_high": -7.45
+  },
+  {
+   "ticker": "WFC",
+   "price": 74.24,
+   "pct_from_52w_high": -24.06
+  },
+  {
+   "ticker": "WMT",
+   "price": 119.43,
+   "pct_from_52w_high": -11.64
+  },
+  {
+   "ticker": "XLE",
+   "price": 57.19,
+   "pct_from_52w_high": -18.47
+  },
+  {
+   "ticker": "XLF",
+   "price": 53.17,
+   "pct_from_52w_high": -11.44
+  },
+  {
+   "ticker": "XLK",
+   "price": 156.54,
+   "pct_from_52w_high": -22.98
+  },
+  {
+   "ticker": "XLV",
+   "price": 176.34,
+   "pct_from_52w_high": -8.31
+  },
+  {
+   "ticker": "XOM",
+   "price": 146.9,
+   "pct_from_52w_high": -22.07
   }
  ],
- "run_id": "49993152116"
+ "run_id": "50022813738"
 }
