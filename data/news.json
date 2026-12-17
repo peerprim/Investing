@@ -1,0 +1,813 @@
+{
+ "updated_at": "2026-12-17T06:34:49Z",
+ "items": [
+  {
+   "id": "9c87a9152abe1f29",
+   "title": "Wall Street is growing wary of AI debt. Here’s what it will still finance",
+   "url": "https://www.cnbc.com/2026/12/17/ai-data-center-debt-financing-banks.html",
+   "source": "CNBC top news",
+   "published": "2026-12-17T06:00:01Z",
+   "category": "markets"
+  },
+  {
+   "id": "1be6f7c25c667164",
+   "title": "Small businesses are betting against their own losses. Here’s how it could pay off",
+   "url": "https://www.cnbc.com/2026/12/17/prediction-market-small-business-hedges-risk-loss.html",
+   "source": "CNBC top news",
+   "published": "2026-12-17T05:07:40Z",
+   "category": "markets"
+  },
+  {
+   "id": "26665689f50166ab",
+   "title": "Singapore non-oil exports growth plunges in November, missing expectations by a wide margin",
+   "url": "https://www.cnbc.com/2026/12/17/singapore-nodx-exports-trade.html",
+   "source": "CNBC top news",
+   "published": "2026-12-17T03:52:12Z",
+   "category": "markets"
+  },
+  {
+   "id": "dbb2546d6efdca28",
+   "title": "Beyond the hype: The race to bring robots into everyday life in Asia",
+   "url": "https://www.cnbc.com/2026/12/17/humanoid-robots-ai-china.html",
+   "source": "CNBC top news",
+   "published": "2026-12-17T03:40:41Z",
+   "category": "markets"
+  },
+  {
+   "id": "212564e789fbc6b7",
+   "title": "Dr. Oz missed ethics deadline, sold hospital bonds on day of federal funding announcement",
+   "url": "https://www.cnbc.com/2026/12/16/dr-mehmet-oz-trump-medicare-jpmorgan-stock-ethics-disclosure.html",
+   "source": "CNBC top news",
+   "published": "2026-12-17T01:39:29Z",
+   "category": "markets"
+  },
+  {
+   "id": "1d53bf785e0f92fd",
+   "title": "U.S. and South Korean officials reject claims Washington wanted a piece of Samsung",
+   "url": "https://www.cnbc.com/2026/12/17/samsung-stake-us-korea-denial.html",
+   "source": "CNBC top news",
+   "published": "2026-12-17T01:34:16Z",
+   "category": "markets"
+  },
+  {
+   "id": "2031527f4f63beb8",
+   "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
+   "url": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
+   "source": "MarketWatch top stories",
+   "published": "2026-12-17T01:30:00Z",
+   "category": "markets"
+  },
+  {
+   "id": "4f1457e28784a0b5",
+   "title": "Microsoft and Amazon join Trump's voluntary AI safety pact",
+   "url": "https://www.cnbc.com/2026/12/17/trump-amazon-microsoft-ai-pact.html",
+   "source": "CNBC top news",
+   "published": "2026-12-17T01:22:57Z",
+   "category": "markets"
+  },
+  {
+   "id": "60e6d19f63106f52",
+   "title": "Kalshi traders give nearly 50% odds that bitcoin hits $25,000 before $100,000",
+   "url": "https://www.cnbc.com/2026/12/16/nearly-50percent-odds-that-bitcoin-hits-25000-before-100000-per-kalshi-.html",
+   "source": "CNBC top news",
+   "published": "2026-12-17T01:16:01Z",
+   "category": "markets"
+  },
+  {
+   "id": "2f302ba95c7f511a",
+   "title": "My wife and I bought a beach house in Orange County 15 years ago. Here’s why I regret it.",
+   "url": "https://www.marketwatch.com/story/my-wife-and-i-bought-a-beach-house-in-orange-county-15-years-ago-heres-why-i-regret-it-71f6c4c1?mod=mw_rss_topstories",
+   "source": "MarketWatch top stories",
+   "published": "2026-12-17T01:16:00Z",
+   "category": "markets"
+  },
+  {
+   "id": "1f3a8ef67e3e7728",
+   "title": "My son will receive a $300,000 settlement from a lawsuit. How do we protect it from the IRS?",
+   "url": "https://www.marketwatch.com/story/we-want-to-avoid-any-costly-mistakes-my-son-will-receive-300-000-from-a-lawsuit-how-can-he-minimize-his-taxes-13852aef?mod=mw_rss_topstories",
+   "source": "MarketWatch top stories",
+   "published": "2026-12-17T01:15:00Z",
+   "category": "markets"
+  },
+  {
+   "id": "adc3188a25df79e4",
+   "title": "Inside India newsletter: Trump wants a Boeing boom in India. Its airlines may not be ready",
+   "url": "https://www.cnbc.com/2026/12/17/trump-boeing-airbus-india-aviation-.html",
+   "source": "CNBC top news",
+   "published": "2026-12-17T01:14:18Z",
+   "category": "markets"
+  },
+  {
+   "id": "7d8e6263ba28bd39",
+   "title": "Senate passes bill banning Chinese automakers in U.S. through at least 2042",
+   "url": "https://www.cnbc.com/2026/12/16/connected-vehicle-security-act-china-cars.html",
+   "source": "CNBC top news",
+   "published": "2026-12-17T00:52:38Z",
+   "category": "markets"
+  },
+  {
+   "id": "ee3c01f30cd3ada1",
+   "title": "Europe’s major central banks poised to follow the Fed with year-end rate hikes",
+   "url": "https://www.cnbc.com/2026/12/16/bank-of-england-ecb-interest-rate-decisions-december-2026.html",
+   "source": "CNBC top news",
+   "published": "2026-12-17T00:01:01Z",
+   "category": "markets"
+  },
+  {
+   "id": "5955826445c228b2",
+   "title": "Pirro slams JPMorgan Chase, Capital One for debanking Trump but says no laws were broken",
+   "url": "https://www.cnbc.com/2026/12/16/jeanine-pirro-jpmorgan-chase-capital-one-debanking-trump.html",
+   "source": "CNBC top news",
+   "published": "2026-12-16T23:48:39Z",
+   "category": "markets"
+  },
+  {
+   "id": "37fab7548510cf34",
+   "title": "‘We were basically flying blind’ — Schwab customers bristle as popular Thinkorswim desktop platform hit with outage",
+   "url": "https://www.marketwatch.com/story/we-were-basically-flying-blind-schwab-customers-bristle-as-popular-thinkorswim-desktop-platform-hit-with-outage-ee7b726a?mod=mw_rss_topstories",
+   "source": "MarketWatch top stories",
+   "published": "2026-12-16T23:27:00Z",
+   "category": "markets"
+  },
+  {
+   "id": "9a75d795021f1f23",
+   "title": "Gov. Abbott looks to cement his legacy with TSMC’s $22 billion Texas buildout plan",
+   "url": "https://www.cnbc.com/2026/12/16/abbott-cements-legacy-with-tsmcs-22-billion-texas-expansion-plan.html",
+   "source": "CNBC top news",
+   "published": "2026-12-16T23:18:14Z",
+   "category": "markets"
+  },
+  {
+   "id": "47c1b247c73d2bc2",
+   "title": "Jim Cramer explains why Wall Street needs some bad news — but not too much of it",
+   "url": "https://www.cnbc.com/2026/12/16/cramer-why-wall-street-needs-some-bad-news-but-not-too-much-of-it.html",
+   "source": "CNBC top news",
+   "published": "2026-12-16T23:14:02Z",
+   "category": "markets"
+  },
+  {
+   "id": "d3376d7163b3080a",
+   "title": "$200 million worth of Nvidia chips found in stolen tractor-trailers in California",
+   "url": "https://www.cnbc.com/2026/12/16/nvidia-chips-stolen-tractor-trailers.html",
+   "source": "CNBC top news",
+   "published": "2026-12-16T23:11:24Z",
+   "category": "markets"
+  },
+  {
+   "id": "c5af6ba6d6ea9736",
+   "title": "Salesforce’s stock could trail its rivals as AI worries turn into financial reality, analyst warns",
+   "url": "https://www.marketwatch.com/story/salesforces-stock-could-trail-its-rivals-as-ai-worries-turn-into-financial-reality-analyst-warns-f7a1cb55?mod=mw_rss_topstories",
+   "source": "MarketWatch top stories",
+   "published": "2026-12-16T22:48:00Z",
+   "category": "markets"
+  },
+  {
+   "id": "4b5bd53c9e5754fe",
+   "title": "Nvidia’s stock edges higher, but the company’s challenges are mounting",
+   "url": "https://www.marketwatch.com/story/nvidias-stock-rallies-but-the-companys-challenges-are-mounting-872c87f7?mod=mw_rss_topstories",
+   "source": "MarketWatch top stories",
+   "published": "2026-12-16T22:46:00Z",
+   "category": "markets"
+  },
+  {
+   "id": "834ad6600672c0aa",
+   "title": "Uber snaps record losing streak as robotaxi pressure drags on the stock",
+   "url": "https://www.cnbc.com/2026/12/16/uber-stock-robotaxi-pressures.html",
+   "source": "CNBC top news",
+   "published": "2026-12-16T22:45:46Z",
+   "category": "markets"
+  },
+  {
+   "id": "69be25697e0ddc3a",
+   "title": "Charles Schwab's Thinkorswim trading platform experiencing outage",
+   "url": "https://www.cnbc.com/2026/12/16/charles-schwab-thinkorswim-trading-platform-issue.html",
+   "source": "CNBC top news",
+   "published": "2026-12-16T22:11:21Z",
+   "category": "markets"
+  },
+  {
+   "id": "86815d8946778696",
+   "title": "Micron’s earnings report is expected to show major growth — but Wall Street is jittery",
+   "url": "https://www.marketwatch.com/story/microns-earnings-report-is-expected-to-show-major-growth-but-wall-street-is-jittery-beea1707?mod=mw_rss_topstories",
+   "source": "MarketWatch top stories",
+   "published": "2026-12-16T21:54:00Z",
+   "category": "markets"
+  },
+  {
+   "id": "f2d0fa691a6f14ec",
+   "title": "For the first time since 1941, the S&P 500 is on pace to book losses in each of the final four months of a year",
+   "url": "https://www.marketwatch.com/story/for-the-first-time-since-1941-the-s-p-500-is-on-pace-to-book-losses-in-each-of-the-final-four-months-of-a-year-55e93c38?mod=mw_rss_topstories",
+   "source": "MarketWatch top stories",
+   "published": "2026-12-16T21:41:00Z",
+   "category": "markets"
+  },
+  {
+   "id": "5d14f09f55fc9525",
+   "title": "Howard Lutnick will testify Thursday. He's already started answering questions",
+   "url": "https://www.cnbc.com/2026/12/16/howard-lutnick-testimony-senate-nvidia-chips.html",
+   "source": "CNBC top news",
+   "published": "2026-12-16T21:15:47Z",
+   "category": "markets"
+  },
+  {
+   "id": "36891419f2dc3ff3",
+   "title": "These hardware stocks look like the safest bets in an ‘AI doomsday’ scenario, analyst says",
+   "url": "https://www.marketwatch.com/story/these-hardware-stocks-look-like-the-safest-bets-in-an-ai-doomsday-scenario-analyst-says-2f9760a1?mod=mw_rss_topstories",
+   "source": "MarketWatch top stories",
+   "published": "2026-12-16T21:13:00Z",
+   "category": "markets"
+  },
+  {
+   "id": "88a4a0a89ae4f56a",
+   "title": "Disney’s ABC renews ‘Jimmy Kimmel Live!’ for one year",
+   "url": "https://www.cnbc.com/2026/12/16/abc-jimmy-kimmel-contract-renewal.html",
+   "source": "CNBC top news",
+   "published": "2026-12-16T21:00:15Z",
+   "category": "markets"
+  },
+  {
+   "id": "3f52678ee10dc655",
+   "title": "‘I’m so stressed’: My wife wants to buy a $450,000 home, but we have three children and only $80,000 in cash. Who’s right?",
+   "url": "https://www.marketwatch.com/story/im-so-stressed-my-wife-wants-to-buy-a-450-000-home-but-we-have-three-children-and-only-80-000-in-cash-whos-right-1efa0ef6?mod=mw_rss_topstories",
+   "source": "MarketWatch top stories",
+   "published": "2026-12-16T21:00:00Z",
+   "category": "markets"
+  },
+  {
+   "id": "6c5407cc443308d2",
+   "title": "Options Action: A massive trade just happened in Anthropic",
+   "url": "https://www.cnbc.com/2026/12/16/a-massive-trade-just-happened-in-anthropic-watch-options-action-live.html",
+   "source": "CNBC top news",
+   "published": "2026-12-16T20:56:25Z",
+   "category": "markets"
+  },
+  {
+   "id": "1a3b1a274361df3b",
+   "title": "Trump made a fortune in crypto. Now billions in family wealth are evaporating",
+   "url": "https://www.cnbc.com/2026/12/16/trump-crypto-world-liberty-financial-losses.html",
+   "source": "CNBC top news",
+   "published": "2026-12-16T20:33:59Z",
+   "category": "markets"
+  },
+  {
+   "id": "2b04c27867989da6",
+   "title": "Principal CEO: Signs ‘AI was involved’ in cyberattack",
+   "url": "https://www.cnbc.com/2026/12/16/principal-ceo-cyberattack-ai.html",
+   "source": "CNBC top news",
+   "published": "2026-12-16T20:33:01Z",
+   "category": "markets"
+  },
+  {
+   "id": "61928550e0d7d14c",
+   "title": "Jeffries releases AI 'bill of rights,' laying out Democrats' plan to regulate the technology",
+   "url": "https://www.cnbc.com/2026/12/16/ai-bill-of-rights-hakeem-jeffries.html",
+   "source": "CNBC top news",
+   "published": "2026-12-16T19:46:38Z",
+   "category": "markets"
+  },
+  {
+   "id": "deef0e4bf81fbdec",
+   "title": "Kathryn Minshew: Jensen Huang isn’t the problem with corporate America, he’s a symptom",
+   "url": "https://www.cnbc.com/make-it/2026/12/16/jensen-huang-ceo-accountability.html",
+   "source": "CNBC top news",
+   "published": "2026-12-16T19:40:34Z",
+   "category": "markets"
+  },
+  {
+   "id": "74a6c81d7e855b89",
+   "title": "Anthropic, OpenAI, Meta, SpaceX, Alphabet sued by four states over safety concerns",
+   "url": "https://www.cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html",
+   "source": "CNBC top news",
+   "published": "2026-12-16T19:15:44Z",
+   "category": "markets"
+  },
+  {
+   "id": "cb86db1b37f8ef41",
+   "title": "Can the government, and billions of dollars, make flying safer and more efficient?",
+   "url": "https://www.cnbc.com/2026/12/16/airline-safety-air-traffic-control.html",
+   "source": "CNBC top news",
+   "published": "2026-12-16T18:35:10Z",
+   "category": "markets"
+  },
+  {
+   "id": "caea21f89edec5e9",
+   "title": "The 'Santa Claus' rally looks in doubt. Here's how to hedge",
+   "url": "https://www.cnbc.com/2026/12/16/santa-claus-rally-qqq-put-spread-hedge.html",
+   "source": "CNBC top news",
+   "published": "2026-12-16T18:19:10Z",
+   "category": "markets"
+  },
+  {
+   "id": "c7aeeb00af0583b8",
+   "title": "Google launches its most powerful cyber AI model as rival labs weigh hacking risks",
+   "url": "https://www.cnbc.com/2026/12/16/google-gemini-titanium-cybersecurity-ai-wiz.html",
+   "source": "CNBC top news",
+   "published": "2026-12-16T16:39:42Z",
+   "category": "markets"
+  },
+  {
+   "id": "0b23b8f4ae015cad",
+   "title": "Homebuilders warn frozen housing market could impact 2027 economy, as sentiment drops to 15-year low",
+   "url": "https://www.cnbc.com/2026/12/16/homebuilders-warn-frozen-housing-market-could-impact-2027-economy.html",
+   "source": "CNBC top news",
+   "published": "2026-12-16T15:27:07Z",
+   "category": "markets"
+  },
+  {
+   "id": "653c84fd3ba4afa4",
+   "title": "Major Economic Indicators Latest Numbers",
+   "url": "https://www.bls.gov/bls/",
+   "source": "BLS latest numbers",
+   "published": "2026-12-16T15:00:25Z",
+   "category": "macro data"
+  },
+  {
+   "id": "5576d54b5e25b8ab",
+   "title": "SEC Charges Investment Adviser RTW with Repeat Beneficial Ownership Reporting Violations During Contested Director Election",
+   "url": "https://www.sec.gov/newsroom/press-releases/2026-134-sec-charges-investment-adviser-rtw-repeat-beneficial-ownership-reporting-violations-during-contested",
+   "source": "SEC press releases",
+   "published": "2026-12-16T14:30:24Z",
+   "category": "regulation"
+  },
+  {
+   "id": "eff0c2501ec269a3",
+   "title": "Nvidia’s Huang admitted to affairs with more foreign nationals, sources say",
+   "url": "https://www.cnbc.com/2026/12/15/nvidia-jensen-huang-affairs-foreign-nationals-congress.html",
+   "source": "CNBC top news",
+   "published": "2026-12-16T12:55:28Z",
+   "category": "markets"
+  },
+  {
+   "id": "b18c5060bc18481a",
+   "title": "SEC Hosts Examinations Summit With CFTC, FINRA and NFA",
+   "url": "https://www.sec.gov/newsroom/press-releases/2026-133-sec-hosts-examinations-summit-cftc-finra-nfa",
+   "source": "SEC press releases",
+   "published": "2026-12-15T18:00:14Z",
+   "category": "regulation"
+  },
+  {
+   "id": "2d2a14fdf71b0287",
+   "title": "SEC Approves 2027 PCAOB Budget and Accounting Support Fee",
+   "url": "https://www.sec.gov/newsroom/press-releases/2026-132-sec-approves-2027-pcaob-budget-accounting-support-fee",
+   "source": "SEC press releases",
+   "published": "2026-12-14T16:45:00Z",
+   "category": "regulation"
+  },
+  {
+   "id": "21526084bf38a806",
+   "title": "ECB selects design for new euro banknotes",
+   "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214~b573aaf2f2.en.html",
+   "source": "ECB press",
+   "published": "2026-12-14T16:40:00Z",
+   "category": "central bank"
+  },
+  {
+   "id": "670f12dcc938f4d3",
+   "title": "ECB adopts opinions on appointment of its future President and two Executive Board members",
+   "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214_1~0cab69b29f.en.html",
+   "source": "ECB press",
+   "published": "2026-12-14T15:00:00Z",
+   "category": "central bank"
+  },
+  {
+   "id": "642ff535958a34c4",
+   "title": "SEC Proposes Amendments to Reduce Burdens and Streamline Reporting of Securities Loans, Short Positions",
+   "url": "https://www.sec.gov/newsroom/press-releases/2026-131-sec-proposes-amendments-reduce-burdens-streamline-reporting-securities-loans-short-positions",
+   "source": "SEC press releases",
+   "published": "2026-12-11T19:00:00Z",
+   "category": "regulation"
+  },
+  {
+   "id": "9c4c224a3a14c3c3",
+   "title": "SEC Seeks Candidates for Membership on the Investor Advisory Committee",
+   "url": "https://www.sec.gov/newsroom/press-releases/2026-130-sec-seeks-candidates-membership-investor-advisory-committee",
+   "source": "SEC press releases",
+   "published": "2026-12-11T17:39:07Z",
+   "category": "regulation"
+  },
+  {
+   "id": "945176581ec88896",
+   "title": "SEC Appoints Steven D. Laughton to Second Term on PCAOB",
+   "url": "https://www.sec.gov/newsroom/press-releases/2026-129-sec-appoints-steven-d-laughton-second-term-pcaob",
+   "source": "SEC press releases",
+   "published": "2026-12-11T16:18:00Z",
+   "category": "regulation"
+  },
+  {
+   "id": "d0d0930caf4f908a",
+   "title": "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261211a.htm",
+   "source": "Federal Reserve press releases",
+   "published": "2026-12-11T16:00:00Z",
+   "category": "central bank"
+  },
+  {
+   "id": "7541aff91f9ba412",
+   "title": "SEC Publishes Staff Report on Capital-Raising Dynamics",
+   "url": "https://www.sec.gov/newsroom/press-releases/2026-128-sec-publishes-staff-report-capital-raising-dynamics",
+   "source": "SEC press releases",
+   "published": "2026-12-11T15:20:46Z",
+   "category": "regulation"
+  },
+  {
+   "id": "9e93363e538c4985",
+   "title": "Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm",
+   "source": "Federal Reserve press releases",
+   "published": "2026-12-10T16:45:00Z",
+   "category": "central bank"
+  },
+  {
+   "id": "2dfd4f648525da79",
+   "title": "SEC Proposes Amendments to Modernize Investment Adviser Recordkeeping Rule and Address Off-Channel Communications by Investment Advisers, Broker-Dealers, and Other Registrants",
+   "url": "https://www.sec.gov/newsroom/press-releases/2026-127-sec-proposes-amendments-modernize-investment-adviser-recordkeeping-rule-address-channel",
+   "source": "SEC press releases",
+   "published": "2026-12-10T14:57:00Z",
+   "category": "regulation"
+  },
+  {
+   "id": "2985d3a1b581102d",
+   "title": "Frank Elderson: Interview with Milano Finanza",
+   "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261209~58445ec832.en.html",
+   "source": "ECB press",
+   "published": "2026-12-10T07:00:00Z",
+   "category": "central bank"
+  },
+  {
+   "id": "df5e436ca74d4a86",
+   "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
+   "source": "Federal Reserve press releases",
+   "published": "2026-12-09T19:00:00Z",
+   "category": "central bank"
+  },
+  {
+   "id": "7d236629684d16d9",
+   "title": "Federal Reserve issues FOMC statement",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+   "source": "Federal Reserve press releases",
+   "published": "2026-12-09T19:00:00Z",
+   "category": "central bank"
+  },
+  {
+   "id": "a25bec53a994f492",
+   "title": "Frank Elderson: Bank resilience in the age of AI and emerging risks to cryptography",
+   "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261209~e64049f200.en.html",
+   "source": "ECB press",
+   "published": "2026-12-09T17:30:00Z",
+   "category": "central bank"
+  },
+  {
+   "id": "eb73433af6acc707",
+   "title": "SEC Proposes Amendments to Broker-Dealer Financial Responsibility Requirements for Crypto Assets",
+   "url": "https://www.sec.gov/newsroom/press-releases/2026-126-sec-proposes-amendments-broker-dealer-financial-responsibility-requirements-crypto-assets",
+   "source": "SEC press releases",
+   "published": "2026-12-08T14:06:33Z",
+   "category": "regulation"
+  },
+  {
+   "id": "b75bee7d6af1ec1f",
+   "title": "SEC Charges 26 Individuals and 8 Foreign and U.S.-based Entities in Ongoing Cross-Border Effort to Protect American Investors and Markets",
+   "url": "https://www.sec.gov/newsroom/press-releases/2026-125-sec-charges-26-individuals-8-foreign-us-based-entities-ongoing-cross-border-effort-protect-american",
+   "source": "SEC press releases",
+   "published": "2026-12-08T12:10:05Z",
+   "category": "regulation"
+  },
+  {
+   "id": "635da17e85752d24",
+   "title": "Philip R. Lane: Interview with Le Monde",
+   "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261208~e1478da05e.en.html",
+   "source": "ECB press",
+   "published": "2026-12-08T07:30:00Z",
+   "category": "central bank"
+  },
+  {
+   "id": "dfee031c8b38dc24",
+   "title": "SEC Charges Recently Extradited Russian National in $40 Million Fake CD Investment Scheme",
+   "url": "https://www.sec.gov/newsroom/press-releases/2026-124-sec-charges-recently-extradited-russian-national-40-million-fake-cd-investment-scheme",
+   "source": "SEC press releases",
+   "published": "2026-12-07T17:58:00Z",
+   "category": "regulation"
+  },
+  {
+   "id": "0d9496c758b29f0e",
+   "title": "SEC Charges Co-Founders, Former CFO, and Tennessee-Based Whiskey Company Uncle Nearest for Fraudulently Inflating Millions of Dollars of Revenue to Attract Private Investors",
+   "url": "https://www.sec.gov/newsroom/press-releases/2026-123-sec-charges-co-founders-former-cfo-tennessee-based-whiskey-company-uncle-nearest-fraudulently",
+   "source": "SEC press releases",
+   "published": "2026-12-07T17:09:00Z",
+   "category": "regulation"
+  },
+  {
+   "id": "5c685d9e5389a86e",
+   "title": "Federal Reserve Board announces approval of application by First Bancorp",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm",
+   "source": "Federal Reserve press releases",
+   "published": "2026-12-04T21:30:00Z",
+   "category": "central bank"
+  },
+  {
+   "id": "af8357d81de8bbd0",
+   "title": "SEC Charges Nasdaq for Failure to Comply With Listing Rule in Its Review of Microcap IPO Applications",
+   "url": "https://www.sec.gov/newsroom/press-releases/2026-122-sec-charges-nasdaq-failure-comply-listing-rule-its-review-microcap-ipo-applications",
+   "source": "SEC press releases",
+   "published": "2026-12-04T13:55:00Z",
+   "category": "regulation"
+  },
+  {
+   "id": "107afbc3ab7a37f1",
+   "title": "Philip R. Lane: The next decade of the EU’s economic governance framework: the role of independent fiscal institutions (IFIs)",
+   "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204_1~02a5cfc894.en.pdf",
+   "source": "ECB press",
+   "published": "2026-12-04T13:00:00Z",
+   "category": "central bank"
+  },
+  {
+   "id": "9db9eafff63dc9b1",
+   "title": "SEC Charges Freedom Holding Corp. and CEO Timur Turlov with Fraud",
+   "url": "https://www.sec.gov/newsroom/press-releases/2026-121-sec-charges-freedom-holding-corp-ceo-timur-turlov-fraud",
+   "source": "SEC press releases",
+   "published": "2026-12-04T11:47:02Z",
+   "category": "regulation"
+  },
+  {
+   "id": "056bd101c536d665",
+   "title": "Boris Vujčić: The AI opportunity for the euro area and the ECB",
+   "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204~b7cc128979.en.html",
+   "source": "ECB press",
+   "published": "2026-12-04T08:15:00Z",
+   "category": "central bank"
+  },
+  {
+   "id": "295fb5e790c5644c",
+   "title": "SEC Publishes Guidance Regarding Proxy Voting Responsibilities for Investment Advisers",
+   "url": "https://www.sec.gov/newsroom/press-releases/2026-120-sec-publishes-guidance-regarding-proxy-voting-responsibilities-investment-advisers",
+   "source": "SEC press releases",
+   "published": "2026-12-02T18:15:00Z",
+   "category": "regulation"
+  },
+  {
+   "id": "26242aca09391d85",
+   "title": "Boris Vujčić: Effective macroprudential policy in an uncertain world",
+   "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202_2~0eb24b6429.en.html",
+   "source": "ECB press",
+   "published": "2026-12-02T17:30:00Z",
+   "category": "central bank"
+  },
+  {
+   "id": "1b80a6c8cbaeeb00",
+   "title": "Philip R. Lane: Interview with Die Zeit",
+   "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261202~515cd68caf.en.html",
+   "source": "ECB press",
+   "published": "2026-12-02T16:00:00Z",
+   "category": "central bank"
+  },
+  {
+   "id": "a8235a0b31c0ddc4",
+   "title": "Philip R. Lane: The euro yield curve: 2026 versus 2019",
+   "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202_1~29936d0754.en.html",
+   "source": "ECB press",
+   "published": "2026-12-02T15:00:00Z",
+   "category": "central bank"
+  },
+  {
+   "id": "c4b83845f5f4d772",
+   "title": "ECB publishes new digital euro progress report",
+   "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261202~8d3afd2a05.en.html",
+   "source": "ECB press",
+   "published": "2026-12-02T09:00:00Z",
+   "category": "central bank"
+  },
+  {
+   "id": "2c2ab2c4f1e0926b",
+   "title": "Christine Lagarde: Why financial literacy matters for Europe’s future",
+   "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202~325cf9f695.en.html",
+   "source": "ECB press",
+   "published": "2026-12-02T08:40:00Z",
+   "category": "central bank"
+  },
+  {
+   "id": "c13e3cc7aeff6c42",
+   "title": "SEC Charges Morgan Stanley Entities with Security-Based Swap Reporting Violations",
+   "url": "https://www.sec.gov/newsroom/press-releases/2026-119-sec-charges-morgan-stanley-entities-security-based-swap-reporting-violations",
+   "source": "SEC press releases",
+   "published": "2026-12-01T21:00:52Z",
+   "category": "regulation"
+  },
+  {
+   "id": "cbcaa1ffd1177ac5",
+   "title": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
+   "source": "Federal Reserve press releases",
+   "published": "2026-12-01T21:00:00Z",
+   "category": "central bank"
+  },
+  {
+   "id": "d8e25340424e7ada",
+   "title": "Piero Cipollone: Interview with The Banker",
+   "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261201~8bea2e3164.en.html",
+   "source": "ECB press",
+   "published": "2026-12-01T08:00:00Z",
+   "category": "central bank"
+  },
+  {
+   "id": "cab1d3303d1671d8",
+   "title": "Christine Lagarde: Hearing of the Committee on Economic and Monetary Affairs of the European Parliament",
+   "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261130~d2ee564cfe.en.html",
+   "source": "ECB press",
+   "published": "2026-11-30T14:30:00Z",
+   "category": "central bank"
+  },
+  {
+   "id": "2bbfa26bc9b5bd69",
+   "title": "Piero Cipollone: Interview with The Asian Banker",
+   "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261130~cc79fb101a.en.html",
+   "source": "ECB press",
+   "published": "2026-11-30T10:00:00Z",
+   "category": "central bank"
+  },
+  {
+   "id": "f0784a636c3b35c0",
+   "title": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm",
+   "source": "Federal Reserve press releases",
+   "published": "2026-11-25T20:00:00Z",
+   "category": "central bank"
+  },
+  {
+   "id": "7486b0f51365d676",
+   "title": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm",
+   "source": "Federal Reserve press releases",
+   "published": "2026-11-25T20:00:00Z",
+   "category": "central bank"
+  },
+  {
+   "id": "d7ab0029cc21de16",
+   "title": "SEC Investor Advisory Committee to Host Dec. 3 Virtual Meeting",
+   "url": "https://www.sec.gov/newsroom/press-releases/2026-118-sec-investor-advisory-committee-host-dec-3-virtual-meeting",
+   "source": "SEC press releases",
+   "published": "2026-11-25T14:10:24Z",
+   "category": "regulation"
+  },
+  {
+   "id": "04af64fc022b2902",
+   "title": "Minutes of the Board's discount rate meetings on October 19 and October 28, 2026",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261124a.htm",
+   "source": "Federal Reserve press releases",
+   "published": "2026-11-24T19:00:00Z",
+   "category": "central bank"
+  },
+  {
+   "id": "137217fbade893d4",
+   "title": "Federal Reserve announces College Fed Challenge winners",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261120b.htm",
+   "source": "Federal Reserve press releases",
+   "published": "2026-11-20T21:15:00Z",
+   "category": "central bank"
+  },
+  {
+   "id": "31dfa678a4d112a5",
+   "title": "SEC Issues Proposal to Restructure the Consolidated Audit Trail",
+   "url": "https://www.sec.gov/newsroom/press-releases/2026-117-sec-issues-proposal-restructure-consolidated-audit-trail",
+   "source": "SEC press releases",
+   "published": "2026-11-20T18:03:24Z",
+   "category": "regulation"
+  },
+  {
+   "id": "62496b2db1339ced",
+   "title": "Federal Reserve Board releases results from survey of senior financial officers at banks about their strategies and practices for managing reserve balances",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261120a.htm",
+   "source": "Federal Reserve press releases",
+   "published": "2026-11-20T15:00:00Z",
+   "category": "central bank"
+  },
+  {
+   "id": "8cf63b9f3cc16148",
+   "title": "SEC Charges Indianapolis-Based Backward Hat Capital and Its Co-Founders With $560 Million Dollar Offering Fraud and Obtains Emergency Relief",
+   "url": "https://www.sec.gov/newsroom/press-releases/2026-116-sec-charges-indianapolis-based-backward-hat-capital-its-co-founders-560-million-dollar-offering",
+   "source": "SEC press releases",
+   "published": "2026-11-20T14:28:28Z",
+   "category": "regulation"
+  },
+  {
+   "id": "241d9c35f2a8e1cf",
+   "title": "Federal Reserve Board issues enforcement action with former employee of First Security Bancorp",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261119a.htm",
+   "source": "Federal Reserve press releases",
+   "published": "2026-11-19T16:00:00Z",
+   "category": "central bank"
+  },
+  {
+   "id": "3a68823c8daed0c3",
+   "title": "SEC: Eight Entities Used Fake Crypto Asset Trading Platforms to Steal More Than $37 Million From U.S. Investors",
+   "url": "https://www.sec.gov/newsroom/press-releases/2026-115-sec-eight-entities-used-fake-crypto-asset-trading-platforms-steal-more-37-million-us-investors",
+   "source": "SEC press releases",
+   "published": "2026-11-19T14:39:02Z",
+   "category": "regulation"
+  },
+  {
+   "id": "dbea10a75a84833c",
+   "title": "Minutes of the Federal Open Market Committee, October 27-28, 2026",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261118a.htm",
+   "source": "Federal Reserve press releases",
+   "published": "2026-11-18T19:00:00Z",
+   "category": "central bank"
+  },
+  {
+   "id": "4532bcae0da2463f",
+   "title": "Agencies extend comment period for proposed third-party risk management guidance",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261113a.htm",
+   "source": "Federal Reserve press releases",
+   "published": "2026-11-13T21:15:00Z",
+   "category": "central bank"
+  },
+  {
+   "id": "864d97a81cf5e736",
+   "title": "SEC Proposes Executive and Director Compensation Disclosure Reforms",
+   "url": "https://www.sec.gov/newsroom/press-releases/2026-114-sec-proposes-executive-director-compensation-disclosure-reforms",
+   "source": "SEC press releases",
+   "published": "2026-11-13T16:57:00Z",
+   "category": "regulation"
+  },
+  {
+   "id": "82ba770a292c7512",
+   "title": "Federal Reserve Board announces pricing, effective January 1, 2027, for payment services the Federal Reserve Banks provide to banks and credit unions, and changes to streamline and adjust their check services",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261112a.htm",
+   "source": "Federal Reserve press releases",
+   "published": "2026-11-12T18:30:00Z",
+   "category": "central bank"
+  },
+  {
+   "id": "b8182560b02548a6",
+   "title": "Federal Reserve announces revised tentative schedule of Federal Open Market Committee meetings in 2027",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261112a.htm",
+   "source": "Federal Reserve press releases",
+   "published": "2026-11-12T17:45:00Z",
+   "category": "central bank"
+  },
+  {
+   "id": "6baae670e70b3489",
+   "title": "Federal Reserve Board issues enforcement action with former employee of United Community Bank",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261112a.htm",
+   "source": "Federal Reserve press releases",
+   "published": "2026-11-12T16:00:00Z",
+   "category": "central bank"
+  },
+  {
+   "id": "0587802de2991fe6",
+   "title": "SEC Announces Enforcement Annual Results for Fiscal Year 2026",
+   "url": "https://www.sec.gov/newsroom/press-releases/2026-113-sec-announces-enforcement-annual-results-fiscal-year-2026",
+   "source": "SEC press releases",
+   "published": "2026-11-10T16:15:35Z",
+   "category": "regulation"
+  },
+  {
+   "id": "6e4cb5ab08bc01e5",
+   "title": "Federal Reserve Board announces approval of two applications by Mutual Federal Bancorp, MHC, and MFB Bancorp, Inc.",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261109a.htm",
+   "source": "Federal Reserve press releases",
+   "published": "2026-11-09T21:00:00Z",
+   "category": "central bank"
+  },
+  {
+   "id": "0224349908e0b1c1",
+   "title": "Federal Reserve Board announces termination of enforcement action with Allegiant United Holdings, LLC, Nano Financial Holdings, Inc., and Nano Banc",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261105a.htm",
+   "source": "Federal Reserve press releases",
+   "published": "2026-11-05T16:00:00Z",
+   "category": "central bank"
+  },
+  {
+   "id": "fbf83c3d91598e19",
+   "title": "SEC Adopts Amendments to Update Definitions of Small Entity for Investment Companies and Investment Advisers",
+   "url": "https://www.sec.gov/newsroom/press-releases/2026-112-sec-adopts-amendments-update-definitions-small-entity-investment-companies-investment-advisers",
+   "source": "SEC press releases",
+   "published": "2026-11-04T16:28:00Z",
+   "category": "regulation"
+  },
+  {
+   "id": "64d7e687de2f7414",
+   "title": "SEC Issues Exemptive Relief from Treasury Clearing Requirements for Certain Inter-Affiliate and Non-U.S. Repo Transactions",
+   "url": "https://www.sec.gov/newsroom/press-releases/2026-111-sec-issues-exemptive-relief-treasury-clearing-requirements-certain-inter-affiliate-non-us-repo",
+   "source": "SEC press releases",
+   "published": "2026-10-30T19:30:00Z",
+   "category": "regulation"
+  },
+  {
+   "id": "d5f01f9dd738c00b",
+   "title": "Federal Reserve Board announces approval of application by The Bank of Nova Scotia",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261029a.htm",
+   "source": "Federal Reserve press releases",
+   "published": "2026-10-29T20:30:00Z",
+   "category": "central bank"
+  },
+  {
+   "id": "63ade08e1b4d9054",
+   "title": "Two Entities Charged in $130 Million Fraud Scheme That Used False SEC Filings to Boost Investor Confidence",
+   "url": "https://www.sec.gov/newsroom/press-releases/2026-110-two-entities-charged-130-million-fraud-scheme-used-false-sec-filings-boost-investor-confidence",
+   "source": "SEC press releases",
+   "published": "2026-10-29T16:42:37Z",
+   "category": "regulation"
+  }
+ ]
+}
