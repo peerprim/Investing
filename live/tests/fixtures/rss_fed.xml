@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <channel>
+    <title>Federal Reserve Board - Press Releases</title>
+    <link>https://www.federalreserve.gov/</link>
+    <description>Press releases</description>
+    <item>
+      <title>Federal Reserve issues FOMC statement</title>
+      <link>https://www.federalreserve.gov/newsevents/pressreleases/monetary20261216a.htm</link>
+      <pubDate>Wed, 16 Dec 2026 19:00:00 GMT</pubDate>
+      <description>&lt;p&gt;Long article text that must never be stored.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Board announces &amp; publishes stress test results</title>
+      <link>https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm?utm_source=rss</link>
+      <pubDate>Thu, 10 Dec 2026 14:00:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>Item without a date</title>
+      <link>https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm</link>
+    </item>
+  </channel>
+</rss>

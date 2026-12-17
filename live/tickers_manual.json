@@ -1,0 +1,10 @@
+{
+  "_note": "Your own watchlist. Add a line like {\"ticker\": \"AAPL\", \"note\": \"why I watch it\"}. Only broad ETFs are seeded so the screen is never empty; no stock picks are made for you. Tickers mentioned by the YouTube analysts are added automatically from data/mentioned_tickers.json.",
+  "tickers": [
+    {"ticker": "SPY", "note": "S&P 500 ETF"},
+    {"ticker": "QQQ", "note": "Nasdaq-100 ETF"},
+    {"ticker": "IWM", "note": "Russell 2000 small caps ETF"},
+    {"ticker": "GLD", "note": "Gold ETF"},
+    {"ticker": "TLT", "note": "20+ year US Treasury ETF"}
+  ]
+}

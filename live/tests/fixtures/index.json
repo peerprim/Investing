@@ -1,0 +1,22 @@
+[
+  {"match": "id=SP500", "file": "fred_SP500.csv"},
+  {"match": "id=DGS10", "file": "fred_DGS10.csv"},
+  {"match": "id=FEDFUNDS", "file": "fred_FEDFUNDS.csv"},
+  {"match": "id=UNRATE", "file": "fred_UNRATE.csv"},
+  {"match": "id=CPIAUCNS", "file": "fred_CPIAUCNS.csv"},
+  {"match": "id=VIXCLS", "file": "fred_VIXCLS.csv"},
+  {"match": "id=T10Y2Y", "file": "fred_T10Y2Y.csv"},
+  {"match": "federalreserve.gov/feeds", "file": "rss_fed.xml"},
+  {"match": "cnbc.com", "file": "rss_cnbc.xml"},
+  {"match": "sec.gov/news", "file": "atom_sec.xml"},
+  {"match": "bls.gov", "error": "HTTP Error 403: Forbidden (simulated)"},
+  {"match": "dowjones.io", "error": "timed out (simulated)"},
+  {"match": "finance.yahoo.com/news", "error": "simulated failure"},
+  {"match": "ecb.europa.eu", "error": "simulated failure"},
+  {"match": "chart/IWM", "error": "HTTP Error 429 (simulated)"},
+  {"match": "chart/GLD", "error": "HTTP Error 429 (simulated)"},
+  {"match": "s=gld.us", "error": "simulated stooq failure"},
+  {"match": "s=iwm.us", "file": "stooq_IWM.csv"},
+  {"match": "range=1y", "file": "yahoo_SPY_1y.json"},
+  {"match": "range=10y", "file": "yahoo_SPY_10y.json"}
+]

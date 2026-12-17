@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>SEC Press Releases</title>
+  <updated>2026-12-15T12:00:00Z</updated>
+  <entry>
+    <title type="html">SEC Charges Firm in &lt;b&gt;Offering&lt;/b&gt; Fraud</title>
+    <link rel="self" href="https://www.sec.gov/feed/self/1"/>
+    <link rel="alternate" href="https://www.sec.gov/newsroom/press-releases/2026-120"/>
+    <updated>2026-12-15T12:00:00Z</updated>
+    <summary>Never stored.</summary>
+  </entry>
+  <entry>
+    <title>SEC Announces Agenda for Roundtable</title>
+    <link href="https://www.sec.gov/newsroom/press-releases/2026-119"/>
+    <published>2026-12-12T09:30:00-05:00</published>
+  </entry>
+</feed>

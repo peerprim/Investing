@@ -1,0 +1,39 @@
+{
+ "as_of": "2026-12-17",
+ "note": "test",
+ "stocks": [
+  {
+   "ticker": "AAA",
+   "price": 2.0,
+   "price_date": "2026-12-17",
+   "week52_low": 1.5,
+   "week52_high": 6.0,
+   "pct_from_52w_high": -66.67,
+   "mentioned_by": [
+    "Demo Channel A"
+   ],
+   "source": "yahoo"
+  },
+  {
+   "ticker": "BBB",
+   "price": 50.0,
+   "price_date": "2026-12-17",
+   "week52_low": 40.0,
+   "week52_high": 60.0,
+   "pct_from_52w_high": -16.67,
+   "mentioned_by": [],
+   "source": "yahoo"
+  },
+  {
+   "ticker": "CCC",
+   "price": 9.0,
+   "price_date": "2026-12-10",
+   "week52_low": 8.0,
+   "week52_high": 30.0,
+   "pct_from_52w_high": -70.0,
+   "mentioned_by": [],
+   "stale": true,
+   "source": "stooq"
+  }
+ ]
+}

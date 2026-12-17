@@ -1,0 +1,37 @@
+{
+ "updated_at": "2026-12-18T10:00:00Z",
+ "items": [
+  {
+   "id": "a",
+   "title": "Fed holds rates",
+   "url": "https://example.org/a",
+   "source": "Fed",
+   "published": "2026-12-17T09:00:00Z",
+   "category": "central bank"
+  },
+  {
+   "id": "b",
+   "title": "Stocks mixed",
+   "url": "https://example.org/b",
+   "source": "Wire",
+   "published": "2026-12-16T09:00:00Z",
+   "category": "markets"
+  },
+  {
+   "id": "c",
+   "title": "Jobs report",
+   "url": "https://example.org/c",
+   "source": "BLS",
+   "published": "2026-12-05T09:00:00Z",
+   "category": "macro"
+  },
+  {
+   "id": "d",
+   "title": "Old markets item",
+   "url": "https://example.org/d",
+   "source": "Wire",
+   "published": "2026-12-01T09:00:00Z",
+   "category": "markets"
+  }
+ ]
+}

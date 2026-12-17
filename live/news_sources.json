@@ -1,0 +1,12 @@
+{
+  "_note": "Edit 'enabled' to true/false, or add a source (any RSS or Atom feed URL). Only headline + link + date are stored, never article text. A feed that fails is skipped and logged in data/live.json 'errors'. 'verified' = false means the URL was not confirmed to be a working feed from the build sandbox (no internet there); check the errors list after the first run.",
+  "sources": [
+    {"name": "Federal Reserve press releases", "url": "https://www.federalreserve.gov/feeds/press_all.xml", "category": "central bank", "enabled": true, "verified": false},
+    {"name": "BLS latest numbers", "url": "https://www.bls.gov/feed/bls_latest.rss", "category": "macro data", "enabled": true, "verified": false},
+    {"name": "SEC press releases", "url": "https://www.sec.gov/news/pressreleases.rss", "category": "regulation", "enabled": true, "verified": false},
+    {"name": "CNBC top news", "url": "https://www.cnbc.com/id/100003114/device/rss/rss.html", "category": "markets", "enabled": true, "verified": false},
+    {"name": "MarketWatch top stories", "url": "https://feeds.content.dowjones.io/public/rss/mw_topstories", "category": "markets", "enabled": true, "verified": false},
+    {"name": "Yahoo Finance news", "url": "https://finance.yahoo.com/news/rssindex", "category": "markets", "enabled": true, "verified": false},
+    {"name": "ECB press", "url": "https://www.ecb.europa.eu/rss/press.html", "category": "central bank", "enabled": true, "verified": false}
+  ]
+}

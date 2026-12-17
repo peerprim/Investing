@@ -1,0 +1,276 @@
+{
+ "generated_at": "2026-12-17T03:30:00Z",
+ "data_as_of": "2026-12-16",
+ "headline": "Inflation and long-term interest rates are both higher than a year ago while the S&P 500 is only slightly up, and the lenses split between caution and calm.",
+ "regime_read": {
+  "summary": "Inflation is 3.7% (November) and the 10-year yield is 4.84%, both up from the end of 2025, while the Fed funds rate of 3.88% sits only 0.18 points above inflation. The S&P 500 is up 3.03% this year after a worst drop of 11.6%, which is an ordinary-sized dip next to history. The three past years that looked most like today (2024, 2005, 2007) were followed by years of +17.88%, +15.79% and -37.0%, so history gives a wide spread, not a direction. Live prices, news and the watchlist were not available for this run, and no creator videos have been analysed yet.",
+  "confidence": "low"
+ },
+ "lenses": [
+  {
+   "figure": "Ray Dalio",
+   "stance": "cautious",
+   "reading": "Through this lens the key fact is that inflation and the 10-year yield rose together this year: inflation up 1.0 point and the yield up 0.66 points versus the end of 2025. This framework treats rising inflation plus rising rates as the environment where stocks and bonds can fall at the same time, as in 2022. The Fed funds rate is only 0.18 points above inflation, so this framework would ask whether policy is tight enough or whether it leans toward the inflationary way of easing debt burdens. Growth for 2026 is not available yet, so the growth half of the growth-and-inflation picture is missing.",
+   "flags": [
+    {
+     "indicator": "Inflation change vs end of 2025",
+     "value": "+1.0 points (to 3.7%)",
+     "why": "Inflation rising versus the prior year is one half of the regime this framework sorts years by."
+    },
+    {
+     "indicator": "10-year yield change vs end of 2025",
+     "value": "+0.66 points (to 4.84%)",
+     "why": "A rising long rate alongside rising inflation is the mix this framework links to stocks and bonds falling together."
+    },
+    {
+     "indicator": "Fed funds minus inflation",
+     "value": "0.18 points",
+     "why": "A thin gap suggests policy is not strongly restrictive, which matters for how debt burdens get eased."
+    }
+   ],
+   "would_ask": [
+    "Which of the four growth and inflation environments does this year resemble, and is it a surprise versus expectations?",
+    "Are debt and debt service rising faster than income, and what do rates and inflation imply for that?",
+    "Is the policy response leaning deflationary (tighten) or inflationary (ease)?",
+    "Is the crowd positioned for the same regime that just ended?"
+   ],
+   "blind_spots": "Big-cycle ideas give no timing, and the yearly table is too coarse to test regime calls; the app also has no debt or debt-service data, which this lens relies on."
+  },
+  {
+   "figure": "Howard Marks",
+   "stance": "neutral",
+   "reading": "This framework starts by taking the market's temperature, and the app cannot fully do that yet: there is no VIX reading and no creator sentiment in this run. What the data does show is a modest year, with the S&P 500 up 3.03%, after back-to-back strong years and a worst dip of 11.6%. In 15 of the 32 years with drawdown data the worst drop was deeper than this year's, so the dip looks ordinary rather than panicky. This lens would also note the rate regime: a 10-year yield of 4.84% is higher than in all but 11 of 36 complete years, which changes what returns are plausible for everything else.",
+   "flags": [
+    {
+     "indicator": "S&P 500 total return so far in 2026",
+     "value": "3.03%",
+     "why": "A middling year after strong ones says little about euphoria or despair on its own."
+    },
+    {
+     "indicator": "Worst drop so far this year",
+     "value": "-11.6% (15 of 32 years had a deeper one)",
+     "why": "Size of the dip is a rough gauge of fear in the pendulum picture."
+    },
+    {
+     "indicator": "10-year yield",
+     "value": "4.84% (11 of 36 years higher)",
+     "why": "This framework treats a shift in the rate regime as changing the baseline for returns."
+    }
+   ],
+   "would_ask": [
+    "Where is the market's temperature: is optimism or fear the dominant mood?",
+    "Are credit and rates making money easy or hard to get?",
+    "What is the range of outcomes, and what is the worst realistic one?",
+    "In past years with this combination, what happened next?"
+   ],
+   "blind_spots": "Cycle position is judgement, not measurement, and the app has no valuation (P/E) data; without VIX and sentiment this lens's main gauge is empty."
+  },
+  {
+   "figure": "Nassim Nicholas Taleb",
+   "stance": "cautious",
+   "reading": "This lens looks at the worst cases, not the averages. Among the three closest past years, one was followed by a -37.0% year, so the average of -1.11% hides a very wide range. The deepest single drop in the history table is -47.6% (2008), and only 36 complete years exist, so a worse event outside the sample cannot be ruled out. This framework would ask whether any holder could survive a drop of that size without being forced out, and would treat calm stretches as no proof of safety.",
+   "flags": [
+    {
+     "indicator": "Worst following-year return among the 3 analog years",
+     "value": "-37.0%",
+     "why": "The tail outcome matters more here than the average."
+    },
+    {
+     "indicator": "Deepest in-year drop in the table",
+     "value": "-47.6% (2008)",
+     "why": "Evidence that the history has fat tails."
+    },
+    {
+     "indicator": "Complete years of history",
+     "value": "36",
+     "why": "A short sample cannot rule out a worse year than any seen."
+    }
+   ],
+   "would_ask": [
+    "What is the worst year in this data, and could a worse one happen outside the sample?",
+    "Where is the system fragile: leverage, concentration, reliance on one regime?",
+    "Can the holder survive a 40-50% drawdown without being forced out of the position?",
+    "Are forecast-based claims being treated as facts?"
+   ],
+   "blind_spots": "This lens gives no way to say when taking risk is reasonable and can justify permanent defensiveness; the yearly data is far too short to estimate tail odds."
+  },
+  {
+   "figure": "Warren Buffett and Charlie Munger",
+   "stance": "neutral",
+   "reading": "This framework separates price moves from business value, and the app has no earnings, debt or valuation data, so it cannot say whether stocks are cheap or dear. It treats macro forecasts as nearly worthless, so the analog years are context, not a signal. The one yardstick it would note is the cost of money: a 10-year yield of 4.84% and a Fed funds rate of 3.88% set the bar that every business is compared against. The worst drop this year of 11.6% would count, through this lens, as Mr. Market's mood rather than a change in what businesses are worth.",
+   "flags": [
+    {
+     "indicator": "10-year yield (the yardstick for safe alternatives)",
+     "value": "4.84%",
+     "why": "The cost of money is the bar every business is measured against in this framework."
+    },
+    {
+     "indicator": "Fed funds minus inflation",
+     "value": "0.18 points",
+     "why": "This lens asks what the real rate implies about the price of safe alternatives."
+    },
+    {
+     "indicator": "Worst drop so far this year",
+     "value": "-11.6%",
+     "why": "A price decline, not by itself a decline in business value."
+    }
+   ],
+   "would_ask": [
+    "Is this decline in price or in the underlying business?",
+    "What does the real rate (Fed funds minus CPI) imply about the price of safe alternatives?",
+    "Which headlines rely on forecasts nobody can make?",
+    "What could permanently impair a business (debt, disruption), not just move its price?"
+   ],
+   "blind_spots": "The method depends on judging business quality and price paid, which price-only data cannot show; it has also been criticised for missing large technology winners."
+  },
+  {
+   "figure": "George Soros",
+   "stance": "neutral",
+   "reading": "This framework looks for a self-reinforcing loop between prices, credit and the story people believe. The app shows rising yields (4.84%) alongside a modest S&P 500 gain of 3.03%, which does not look like prices running far ahead of the economy. The yearly curve proxy is normal, with the 10-year yield 0.96 points above Fed funds, so funding conditions do not show the inverted pattern this lens watches for. Without sentiment counts, credit data or a 2026 growth figure, this framework would describe several possible scenarios rather than one story.",
+   "flags": [
+    {
+     "indicator": "10-year yield minus Fed funds (yearly proxy)",
+     "value": "0.96 points, normal",
+     "why": "Inversion plus high yields would signal tightening funding conditions; that is not present in this proxy."
+    },
+    {
+     "indicator": "S&P 500 total return so far in 2026",
+     "value": "3.03%",
+     "why": "No sign in this number alone of prices racing ahead of the economy."
+    },
+    {
+     "indicator": "Creator videos analysed",
+     "value": "0",
+     "why": "The prevailing narrative cannot be read from the app yet."
+    }
+   ],
+   "would_ask": [
+    "What is the dominant story, and does the price action reinforce it?",
+    "Is credit or policy easing or tightening in the yearly data?",
+    "What evidence would show the story is wrong?",
+    "What scenarios (not one forecast) are consistent with the data?"
+   ],
+   "blind_spots": "The theory is hard to turn into a testable rule, and the app lacks the credit, positioning and leverage data this lens depends on."
+  },
+  {
+   "figure": "Peter Lynch",
+   "stance": "constructive",
+   "reading": "This framework spends little time on macro and reminds that corrections are routine. The data agrees: in 18 of 32 years the worst drop was 10% or more, so this year's dip of 11.6% is normal by that measure. The one macro input this lens has cited, a normal yield curve, is normal in the yearly proxy (10-year yield 0.96 points above Fed funds). Its real work is company by company, and the watchlist is not available in this run, so it can only list what is missing: earnings, debt and the category of each business.",
+   "flags": [
+    {
+     "indicator": "Years with a 10%-or-worse drop",
+     "value": "18 of 32",
+     "why": "Supports this framework's view that corrections are routine."
+    },
+    {
+     "indicator": "Worst drop so far this year",
+     "value": "-11.6%",
+     "why": "A correction-sized dip, not unusual by the table's history."
+    },
+    {
+     "indicator": "Yearly curve proxy",
+     "value": "normal (10y above Fed funds by 0.96 points)",
+     "why": "This framework has pointed to a normal curve as reassurance in a past interview."
+    }
+   ],
+   "would_ask": [
+    "Does the drop look like a normal correction or a business problem?",
+    "Is a drop in the index being confused with a drop in a company?",
+    "Is earnings growth supporting the price, or is only the price moving?",
+    "Which category does each watched company fit, and why?"
+   ],
+   "blind_spots": "The method relies on knowing each business and its filings, which price data cannot reproduce; beaten-down stocks often fail, and the app has no earnings data."
+  },
+  {
+   "figure": "Dan Koe",
+   "stance": "neutral",
+   "reading": "This lens is an extrapolation from Dan Koe's writing on focus, attention and leverage; he is not an investor and has said almost nothing about markets. Applied here, it asks whether a decision rests on durable numbers or on hype, and the app currently has 0 analysed creator videos, so there is no hype signal to check either way. It would separate real leverage (ownership, cash flow) from borrowed leverage (debt, a hot narrative), and note that the history behind each regime note is a small sample. It would also ask how each investing creator earns money and whether a take states its time horizon and downside before treating it as research.",
+   "flags": [
+    {
+     "indicator": "Creator channels listed vs channels with analysed videos",
+     "value": "9 listed, 0 analysed",
+     "why": "No attention or hype data yet, so this lens cannot judge the information environment."
+    },
+    {
+     "indicator": "Lessons in the macro brain",
+     "value": "0",
+     "why": "Decisions here would rest on history notes only, not on tested lessons."
+    }
+   ],
+   "would_ask": [
+    "Is this a durable asset or a hit/hype spike?",
+    "Is attention (novelty) driving price more than fundamentals?",
+    "Where is leverage real (cash flow, ownership) vs borrowed (hype)?",
+    "Does conviction survive a long horizon?"
+   ],
+   "blind_spots": "Dan Koe is not a financial authority and his market remarks are passing; this lens adds questions about decisions and attention, never evidence about any asset."
+  }
+ ],
+ "agreement": {
+  "agree": [
+   "Most lenses see this year's dip of 11.6% as ordinary by the table's history, not as a panic.",
+   "All lenses say key inputs are missing in this run (live prices, VIX, news, watchlist, creator sentiment, 2026 growth) and that the analog years are a small sample."
+  ],
+  "disagree": [
+   "Ray Dalio and Nassim Nicholas Taleb lenses read the mix of rising inflation, rising yields and a wide analog range as a reason for caution.",
+   "The Peter Lynch lens reads the same data as constructive, because corrections are routine and the yearly curve proxy is normal.",
+   "Howard Marks, Buffett and Munger, Soros and Dan Koe lenses stay neutral because their main inputs (sentiment, valuation, credit, attention) are not in the app yet."
+  ]
+ },
+ "evidence": [
+  {
+   "claim": "Inflation and the 10-year yield both rose versus the end of 2025.",
+   "source": "macro_yearly",
+   "detail": "macro.latest.cpi_yoy_pct = 3.7 (2026-11); macro.change_vs_prev.cpi_pts = 1.0; macro.latest.us10y_pct = 4.84 (2026-12-14); macro.change_vs_prev.us10y_pts = 0.66"
+  },
+  {
+   "claim": "The Fed funds rate is only slightly above inflation.",
+   "source": "macro_yearly",
+   "detail": "macro.latest.fed_funds_pct = 3.88 (2026-11); macro.latest.real_policy_rate_pts = 0.18"
+  },
+  {
+   "claim": "This year's market move and dip are ordinary by history.",
+   "source": "macro_yearly",
+   "detail": "macro.latest.sp500_return_ytd_pct = 3.03 (2026-12-16); macro.latest.max_drawdown_pct = -11.6 (2026-12-15); macro.drawdown.years_deeper_than_latest = 15 of 32; macro.drawdown.years_10pct_or_worse = 18"
+  },
+  {
+   "claim": "The closest past years were followed by a very wide range of outcomes.",
+   "source": "macro_yearly",
+   "detail": "macro.analog.years = 2024, 2005, 2007; following-year returns 17.88, 15.79, -37.0 (%); average -1.11; growth skipped because macro.latest.gdp_growth_pct is not available"
+  },
+  {
+   "claim": "The 10-year yield is in the brain's 'high 10-year yield' regime.",
+   "source": "brain",
+   "detail": "macro.latest.matches_high_10y = true; brain.regime.9.next_year_avg_pct = 12.4 with 11 of 14 following years positive (small sample, history only)"
+  },
+  {
+   "claim": "No creator sentiment exists yet.",
+   "source": "signals",
+   "detail": "signals.channels_listed = 9; signals.videos_analyzed = 0; signals.themes_count = 0"
+  },
+  {
+   "claim": "Live numbers were not used.",
+   "source": "live",
+   "detail": "data/live.json is missing, so no VIX, live yield curve or live S&P 500 was used and nothing was filled in."
+  },
+  {
+   "claim": "Headlines were not used.",
+   "source": "news",
+   "detail": "data/news.json is missing, so no headline counts were used."
+  },
+  {
+   "claim": "The watchlist was not used.",
+   "source": "watchlist",
+   "detail": "data/watchlist.json is missing, so no stock distances from highs were used."
+  }
+ ],
+ "what_would_change_this": [
+  "If the live yield curve (10-year minus 2-year) turns negative, the Dalio, Soros and Lynch readings of 'normal funding conditions' would change.",
+  "If inflation falls back toward the 2025 level while yields hold, the rising-inflation-and-rates concern weakens.",
+  "If the VIX and creator sentiment show one-sided optimism, the Marks, Soros and Taleb lenses would have the temperature reading they now lack.",
+  "If the 2026 GDP figure shows weak growth, the analog years would be recomputed with all five measures and could change.",
+  "If the watchlist fills in, the Lynch and Buffett and Munger lenses could list what each beaten-down name is missing."
+ ],
+ "disclaimer": "A reading of the app's data through paraphrased summaries of public frameworks. These are not their views on today's market, the Dan Koe lens is an extrapolation, and nothing here is financial advice.",
+ "_note": "worker sample"
+}

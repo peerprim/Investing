@@ -1,0 +1,1111 @@
+{
+ "generated_at": "2026-12-17T06:32:00Z",
+ "freshest_market_data_date": "2026-12-16",
+ "note": "Computed by analyst/facts.py from the app's data files. Missing inputs are listed, never filled in. Every number the Analyst writes in flags and evidence must come from this file.",
+ "inputs": [
+  {
+   "source": "macro_yearly",
+   "file": "data/macro_yearly.json",
+   "present": true,
+   "market_data_date": "2026-12-16",
+   "problem": null
+  },
+  {
+   "source": "live",
+   "file": "data/live.json",
+   "present": false,
+   "market_data_date": null,
+   "problem": "file missing"
+  },
+  {
+   "source": "news",
+   "file": "data/news.json",
+   "present": false,
+   "market_data_date": null,
+   "problem": "file missing"
+  },
+  {
+   "source": "watchlist",
+   "file": "data/watchlist.json",
+   "present": false,
+   "market_data_date": null,
+   "problem": "file missing"
+  },
+  {
+   "source": "signals",
+   "file": "data/signals.js",
+   "present": true,
+   "market_data_date": null,
+   "problem": null
+  },
+  {
+   "source": "brain",
+   "file": "data/brain.json",
+   "present": true,
+   "market_data_date": null,
+   "problem": null
+  }
+ ],
+ "facts": [
+  {
+   "id": "macro.latest.year",
+   "label": "Latest year in the history table (partial year)",
+   "value": 2026,
+   "unit": null,
+   "as_of": "2026-12-16",
+   "source_file": "data/macro_yearly.json"
+  },
+  {
+   "id": "macro.latest.sp500_close",
+   "label": "S&P 500 latest close in the history table",
+   "value": 6974.08,
+   "unit": "index points",
+   "as_of": "2026-12-16",
+   "source_file": "data/macro_yearly.json"
+  },
+  {
+   "id": "macro.latest.sp500_return_ytd_pct",
+   "label": "S&P 500 total return so far this year",
+   "value": 3.03,
+   "unit": "%",
+   "as_of": "2026-12-16",
+   "source_file": "data/macro_yearly.json"
+  },
+  {
+   "id": "macro.latest.max_drawdown_pct",
+   "label": "Worst drop within the year so far",
+   "value": -11.6,
+   "unit": "%",
+   "as_of": "2026-12-15",
+   "source_file": "data/macro_yearly.json"
+  },
+  {
+   "id": "macro.latest.fed_funds_pct",
+   "label": "Fed funds rate (latest month in table)",
+   "value": 3.88,
+   "unit": "%",
+   "as_of": "2026-11",
+   "source_file": "data/macro_yearly.json"
+  },
+  {
+   "id": "macro.latest.cpi_yoy_pct",
+   "label": "Inflation, CPI year over year (latest in table)",
+   "value": 3.7,
+   "unit": "%",
+   "as_of": "2026-11",
+   "source_file": "data/macro_yearly.json"
+  },
+  {
+   "id": "macro.latest.unemployment_pct",
+   "label": "Unemployment rate (latest in table)",
+   "value": 4.0,
+   "unit": "%",
+   "as_of": "2026-11",
+   "source_file": "data/macro_yearly.json"
+  },
+  {
+   "id": "macro.latest.us10y_pct",
+   "label": "10-year Treasury yield (latest in table)",
+   "value": 4.84,
+   "unit": "%",
+   "as_of": "2026-12-14",
+   "source_file": "data/macro_yearly.json"
+  },
+  {
+   "id": "macro.latest.gdp_growth_pct",
+   "label": "Real GDP growth for the year (NOT AVAILABLE, not estimated)",
+   "value": null,
+   "unit": "%",
+   "as_of": "2026-12-16",
+   "source_file": "data/macro_yearly.json",
+   "note": "Annual not yet available; quarterly annualized: Q1 2.5, Q2 2.2, Q3 4.3"
+  },
+  {
+   "id": "macro.latest.recession_flag",
+   "label": "Official (NBER) recession month in the latest year",
+   "value": false,
+   "unit": null,
+   "as_of": "2026-12-16",
+   "source_file": "data/macro_yearly.json"
+  },
+  {
+   "id": "macro.prev.sp500_total_return_pct",
+   "label": "2025 full year: sp500_total_return_pct",
+   "value": 17.88,
+   "unit": "%",
+   "as_of": "2025",
+   "source_file": "data/macro_yearly.json"
+  },
+  {
+   "id": "macro.prev.max_drawdown_pct",
+   "label": "2025 full year: max_drawdown_pct_in_year",
+   "value": -18.8,
+   "unit": "%",
+   "as_of": "2025",
+   "source_file": "data/macro_yearly.json"
+  },
+  {
+   "id": "macro.prev.fed_funds_pct",
+   "label": "2025 full year: fed_funds_rate_year_end_pct",
+   "value": 3.72,
+   "unit": "%",
+   "as_of": "2025",
+   "source_file": "data/macro_yearly.json"
+  },
+  {
+   "id": "macro.prev.cpi_yoy_pct",
+   "label": "2025 full year: us_cpi_inflation_yoy_pct",
+   "value": 2.7,
+   "unit": "%",
+   "as_of": "2025",
+   "source_file": "data/macro_yearly.json"
+  },
+  {
+   "id": "macro.prev.unemployment_pct",
+   "label": "2025 full year: unemployment_rate_year_end_pct",
+   "value": 4.4,
+   "unit": "%",
+   "as_of": "2025",
+   "source_file": "data/macro_yearly.json"
+  },
+  {
+   "id": "macro.prev.us10y_pct",
+   "label": "2025 full year: us_10y_yield_year_end_pct",
+   "value": 4.18,
+   "unit": "%",
+   "as_of": "2025",
+   "source_file": "data/macro_yearly.json"
+  },
+  {
+   "id": "macro.prev.gdp_growth_pct",
+   "label": "2025 full year: us_real_gdp_growth_pct",
+   "value": 2.3,
+   "unit": "%",
+   "as_of": "2025",
+   "source_file": "data/macro_yearly.json"
+  },
+  {
+   "id": "macro.change_vs_prev.fed_funds_pts",
+   "label": "Change in Fed funds rate, latest vs 2025 year-end",
+   "value": 0.16,
+   "unit": "percentage points",
+   "as_of": "2026-12-16",
+   "source_file": "data/macro_yearly.json"
+  },
+  {
+   "id": "macro.change_vs_prev.cpi_pts",
+   "label": "Change in inflation (CPI), latest vs 2025 year-end",
+   "value": 1.0,
+   "unit": "percentage points",
+   "as_of": "2026-12-16",
+   "source_file": "data/macro_yearly.json"
+  },
+  {
+   "id": "macro.change_vs_prev.unemployment_pts",
+   "label": "Change in unemployment, latest vs 2025 year-end",
+   "value": -0.4,
+   "unit": "percentage points",
+   "as_of": "2026-12-16",
+   "source_file": "data/macro_yearly.json"
+  },
+  {
+   "id": "macro.change_vs_prev.us10y_pts",
+   "label": "Change in 10-year yield, latest vs 2025 year-end",
+   "value": 0.66,
+   "unit": "percentage points",
+   "as_of": "2026-12-16",
+   "source_file": "data/macro_yearly.json"
+  },
+  {
+   "id": "macro.latest.real_policy_rate_pts",
+   "label": "Fed funds minus inflation (a rough 'real' policy rate)",
+   "value": 0.18,
+   "unit": "percentage points",
+   "as_of": "2026-12-16",
+   "source_file": "data/macro_yearly.json"
+  },
+  {
+   "id": "macro.latest.us10y_minus_fed_funds_pts",
+   "label": "10-year yield minus Fed funds (yearly-table curve proxy; negative = short rate above long yield)",
+   "value": 0.96,
+   "unit": "percentage points",
+   "as_of": "2026-12-16",
+   "source_file": "data/macro_yearly.json"
+  },
+  {
+   "id": "macro.latest.curve_proxy_sign",
+   "label": "Yearly-table curve proxy sign",
+   "value": "normal (10y above Fed funds)",
+   "unit": null,
+   "as_of": "2026-12-16",
+   "source_file": "data/macro_yearly.json"
+  },
+  {
+   "id": "macro.rank.cpi_years_higher",
+   "label": "Complete years 1990-2025 with a higher inflation (CPI) than the latest value",
+   "value": 4,
+   "unit": "years",
+   "as_of": "2026-12-16",
+   "source_file": "data/macro_yearly.json",
+   "note": "out of 36 complete years"
+  },
+  {
+   "id": "macro.rank.us10y_years_higher",
+   "label": "Complete years 1990-2025 with a higher 10-year yield than the latest value",
+   "value": 11,
+   "unit": "years",
+   "as_of": "2026-12-16",
+   "source_file": "data/macro_yearly.json",
+   "note": "out of 36 complete years"
+  },
+  {
+   "id": "macro.rank.fed_funds_years_higher",
+   "label": "Complete years 1990-2025 with a higher Fed funds rate than the latest value",
+   "value": 15,
+   "unit": "years",
+   "as_of": "2026-12-16",
+   "source_file": "data/macro_yearly.json",
+   "note": "out of 36 complete years"
+  },
+  {
+   "id": "macro.rank.unemployment_years_higher",
+   "label": "Complete years 1990-2025 with a higher unemployment than the latest value",
+   "value": 29,
+   "unit": "years",
+   "as_of": "2026-12-16",
+   "source_file": "data/macro_yearly.json",
+   "note": "out of 36 complete years"
+  },
+  {
+   "id": "macro.history.complete_years",
+   "label": "Number of complete years in the history table",
+   "value": 36,
+   "unit": "years",
+   "as_of": "2025",
+   "source_file": "data/macro_yearly.json"
+  },
+  {
+   "id": "macro.history.first_year",
+   "label": "First year in the history table",
+   "value": 1990,
+   "unit": null,
+   "as_of": "1990",
+   "source_file": "data/macro_yearly.json"
+  },
+  {
+   "id": "macro.sp500.avg_total_return_pct",
+   "label": "Average yearly S&P 500 total return, complete years",
+   "value": 12.27,
+   "unit": "%",
+   "as_of": "2025",
+   "source_file": "data/macro_yearly.json",
+   "note": "36 years"
+  },
+  {
+   "id": "macro.sp500.down_years",
+   "label": "Complete years with a negative S&P 500 total return",
+   "value": 7,
+   "unit": "years",
+   "as_of": "2025",
+   "source_file": "data/macro_yearly.json"
+  },
+  {
+   "id": "macro.sp500.worst_year",
+   "label": "Worst complete year (year)",
+   "value": 2008,
+   "unit": null,
+   "as_of": "2008",
+   "source_file": "data/macro_yearly.json"
+  },
+  {
+   "id": "macro.sp500.worst_year_return_pct",
+   "label": "Worst complete year total return",
+   "value": -37.0,
+   "unit": "%",
+   "as_of": "2008",
+   "source_file": "data/macro_yearly.json"
+  },
+  {
+   "id": "macro.sp500.best_year",
+   "label": "Best complete year (year)",
+   "value": 1995,
+   "unit": null,
+   "as_of": "1995",
+   "source_file": "data/macro_yearly.json"
+  },
+  {
+   "id": "macro.sp500.best_year_return_pct",
+   "label": "Best complete year total return",
+   "value": 37.58,
+   "unit": "%",
+   "as_of": "1995",
+   "source_file": "data/macro_yearly.json"
+  },
+  {
+   "id": "macro.recession.years",
+   "label": "Recession years (NBER flag): matching years",
+   "value": [
+    1990,
+    1991,
+    2001,
+    2008,
+    2009,
+    2020
+   ],
+   "unit": null,
+   "as_of": "2025",
+   "source_file": "data/macro_yearly.json"
+  },
+  {
+   "id": "macro.recession.count",
+   "label": "Recession years (NBER flag): number of matching years",
+   "value": 6,
+   "unit": "years",
+   "as_of": "2025",
+   "source_file": "data/macro_yearly.json"
+  },
+  {
+   "id": "macro.recession.next_year_returns_pct",
+   "label": "Recession years (NBER flag): S&P 500 total return in the following year, same order as next_year_of",
+   "value": [
+    30.47,
+    7.62,
+    -22.1,
+    26.46,
+    15.06,
+    28.71
+   ],
+   "unit": "%",
+   "as_of": "2025",
+   "source_file": "data/macro_yearly.json"
+  },
+  {
+   "id": "macro.recession.next_year_of",
+   "label": "Recession years (NBER flag): the years those following-year returns belong to",
+   "value": [
+    1991,
+    1992,
+    2002,
+    2009,
+    2010,
+    2021
+   ],
+   "unit": null,
+   "as_of": "2025",
+   "source_file": "data/macro_yearly.json"
+  },
+  {
+   "id": "macro.recession.next_year_avg_pct",
+   "label": "Recession years (NBER flag): average following-year S&P 500 return",
+   "value": 14.37,
+   "unit": "%",
+   "as_of": "2025",
+   "source_file": "data/macro_yearly.json",
+   "note": "6 complete following years"
+  },
+  {
+   "id": "macro.recession.next_year_min_pct",
+   "label": "Recession years (NBER flag): lowest following-year return",
+   "value": -22.1,
+   "unit": "%",
+   "as_of": "2025",
+   "source_file": "data/macro_yearly.json"
+  },
+  {
+   "id": "macro.recession.next_year_max_pct",
+   "label": "Recession years (NBER flag): highest following-year return",
+   "value": 30.47,
+   "unit": "%",
+   "as_of": "2025",
+   "source_file": "data/macro_yearly.json"
+  },
+  {
+   "id": "macro.recession.next_year_positive",
+   "label": "Recession years (NBER flag): following years with a positive return",
+   "value": 5,
+   "unit": "years",
+   "as_of": "2025",
+   "source_file": "data/macro_yearly.json"
+  },
+  {
+   "id": "macro.cpi_above_4.years",
+   "label": "Years with CPI inflation above 4%: matching years",
+   "value": [
+    1990,
+    2007,
+    2021,
+    2022
+   ],
+   "unit": null,
+   "as_of": "2025",
+   "source_file": "data/macro_yearly.json"
+  },
+  {
+   "id": "macro.cpi_above_4.count",
+   "label": "Years with CPI inflation above 4%: number of matching years",
+   "value": 4,
+   "unit": "years",
+   "as_of": "2025",
+   "source_file": "data/macro_yearly.json"
+  },
+  {
+   "id": "macro.cpi_above_4.next_year_returns_pct",
+   "label": "Years with CPI inflation above 4%: S&P 500 total return in the following year, same order as next_year_of",
+   "value": [
+    30.47,
+    -37.0,
+    -18.11,
+    26.29
+   ],
+   "unit": "%",
+   "as_of": "2025",
+   "source_file": "data/macro_yearly.json"
+  },
+  {
+   "id": "macro.cpi_above_4.next_year_of",
+   "label": "Years with CPI inflation above 4%: the years those following-year returns belong to",
+   "value": [
+    1991,
+    2008,
+    2022,
+    2023
+   ],
+   "unit": null,
+   "as_of": "2025",
+   "source_file": "data/macro_yearly.json"
+  },
+  {
+   "id": "macro.cpi_above_4.next_year_avg_pct",
+   "label": "Years with CPI inflation above 4%: average following-year S&P 500 return",
+   "value": 0.41,
+   "unit": "%",
+   "as_of": "2025",
+   "source_file": "data/macro_yearly.json",
+   "note": "4 complete following years"
+  },
+  {
+   "id": "macro.cpi_above_4.next_year_min_pct",
+   "label": "Years with CPI inflation above 4%: lowest following-year return",
+   "value": -37.0,
+   "unit": "%",
+   "as_of": "2025",
+   "source_file": "data/macro_yearly.json"
+  },
+  {
+   "id": "macro.cpi_above_4.next_year_max_pct",
+   "label": "Years with CPI inflation above 4%: highest following-year return",
+   "value": 30.47,
+   "unit": "%",
+   "as_of": "2025",
+   "source_file": "data/macro_yearly.json"
+  },
+  {
+   "id": "macro.cpi_above_4.next_year_positive",
+   "label": "Years with CPI inflation above 4%: following years with a positive return",
+   "value": 2,
+   "unit": "years",
+   "as_of": "2025",
+   "source_file": "data/macro_yearly.json"
+  },
+  {
+   "id": "macro.drawdown.years_with_data",
+   "label": "Complete years with drawdown data (1994-2025)",
+   "value": 32,
+   "unit": "years",
+   "as_of": "1994-2025",
+   "source_file": "data/macro_yearly.json"
+  },
+  {
+   "id": "macro.drawdown.median_pct",
+   "label": "Median worst in-year drop, 1994-2025",
+   "value": -10.75,
+   "unit": "%",
+   "as_of": "1994-2025",
+   "source_file": "data/macro_yearly.json"
+  },
+  {
+   "id": "macro.drawdown.avg_pct",
+   "label": "Average worst in-year drop, 1994-2025",
+   "value": -14.62,
+   "unit": "%",
+   "as_of": "1994-2025",
+   "source_file": "data/macro_yearly.json"
+  },
+  {
+   "id": "macro.drawdown.worst_year",
+   "label": "Year with the deepest in-year drop",
+   "value": 2008,
+   "unit": null,
+   "as_of": "2008",
+   "source_file": "data/macro_yearly.json"
+  },
+  {
+   "id": "macro.drawdown.worst_pct",
+   "label": "Deepest in-year drop",
+   "value": -47.6,
+   "unit": "%",
+   "as_of": "2008",
+   "source_file": "data/macro_yearly.json"
+  },
+  {
+   "id": "macro.drawdown.years_10pct_or_worse",
+   "label": "Years whose worst drop was 10% or more, 1994-2025",
+   "value": 18,
+   "unit": "years",
+   "as_of": "1994-2025",
+   "source_file": "data/macro_yearly.json"
+  },
+  {
+   "id": "macro.drawdown.years_20pct_or_worse",
+   "label": "Years whose worst drop was 20% or more, 1994-2025",
+   "value": 6,
+   "unit": "years",
+   "as_of": "1994-2025",
+   "source_file": "data/macro_yearly.json"
+  },
+  {
+   "id": "macro.drawdown.years_deeper_than_latest",
+   "label": "Complete years (1994-2025) whose worst drop was deeper than this year's so far",
+   "value": 15,
+   "unit": "years",
+   "as_of": "1994-2025",
+   "source_file": "data/macro_yearly.json"
+  },
+  {
+   "id": "macro.analog.k",
+   "label": "Number of nearest analog years used",
+   "value": 3,
+   "unit": "years",
+   "as_of": "2026-12-16",
+   "source_file": "data/macro_yearly.json"
+  },
+  {
+   "id": "macro.analog.features_used",
+   "label": "Measures compared for analog years",
+   "value": [
+    "inflation (CPI)",
+    "10-year yield",
+    "Fed funds rate",
+    "unemployment"
+   ],
+   "unit": null,
+   "as_of": "2026-12-16",
+   "source_file": "data/macro_yearly.json",
+   "note": "skipped because missing for the latest year: real GDP growth"
+  },
+  {
+   "id": "macro.analog.years",
+   "label": "Nearest analog years to the latest year (most similar first)",
+   "value": [
+    2024,
+    2005,
+    2007
+   ],
+   "unit": null,
+   "as_of": "2026-12-16",
+   "source_file": "data/macro_yearly.json"
+  },
+  {
+   "id": "macro.analog.distances",
+   "label": "Distance of each analog year (lower = more similar, z-score units)",
+   "value": [
+    0.32,
+    0.33,
+    0.41
+   ],
+   "unit": null,
+   "as_of": "2026-12-16",
+   "source_file": "data/macro_yearly.json"
+  },
+  {
+   "id": "macro.analog.next_year_returns_pct",
+   "label": "S&P 500 total return in the year after each analog year (same order)",
+   "value": [
+    17.88,
+    15.79,
+    -37.0
+   ],
+   "unit": "%",
+   "as_of": "2026-12-16",
+   "source_file": "data/macro_yearly.json"
+  },
+  {
+   "id": "macro.analog.next_year_of",
+   "label": "The years those returns belong to",
+   "value": [
+    2025,
+    2006,
+    2008
+   ],
+   "unit": null,
+   "as_of": "2026-12-16",
+   "source_file": "data/macro_yearly.json"
+  },
+  {
+   "id": "macro.analog.next_year_avg_pct",
+   "label": "Average of those following-year returns",
+   "value": -1.11,
+   "unit": "%",
+   "as_of": "2026-12-16",
+   "source_file": "data/macro_yearly.json",
+   "note": "only 3 years; a hint about spread, not a forecast"
+  },
+  {
+   "id": "macro.analog.next_year_min_pct",
+   "label": "Lowest of those following-year returns",
+   "value": -37.0,
+   "unit": "%",
+   "as_of": "2026-12-16",
+   "source_file": "data/macro_yearly.json"
+  },
+  {
+   "id": "macro.analog.next_year_max_pct",
+   "label": "Highest of those following-year returns",
+   "value": 17.88,
+   "unit": "%",
+   "as_of": "2026-12-16",
+   "source_file": "data/macro_yearly.json"
+  },
+  {
+   "id": "macro.analog.1.cpi_pct",
+   "label": "Analog year 1 (2024): inflation (CPI)",
+   "value": 2.9,
+   "unit": "%",
+   "as_of": "2024",
+   "source_file": "data/macro_yearly.json"
+  },
+  {
+   "id": "macro.analog.1.us10y_pct",
+   "label": "Analog year 1 (2024): 10-year yield",
+   "value": 4.58,
+   "unit": "%",
+   "as_of": "2024",
+   "source_file": "data/macro_yearly.json"
+  },
+  {
+   "id": "macro.analog.1.fed_funds_pct",
+   "label": "Analog year 1 (2024): Fed funds rate",
+   "value": 4.48,
+   "unit": "%",
+   "as_of": "2024",
+   "source_file": "data/macro_yearly.json"
+  },
+  {
+   "id": "macro.analog.1.unemployment_pct",
+   "label": "Analog year 1 (2024): unemployment",
+   "value": 4.1,
+   "unit": "%",
+   "as_of": "2024",
+   "source_file": "data/macro_yearly.json"
+  },
+  {
+   "id": "macro.analog.2.cpi_pct",
+   "label": "Analog year 2 (2005): inflation (CPI)",
+   "value": 3.4,
+   "unit": "%",
+   "as_of": "2005",
+   "source_file": "data/macro_yearly.json"
+  },
+  {
+   "id": "macro.analog.2.us10y_pct",
+   "label": "Analog year 2 (2005): 10-year yield",
+   "value": 4.39,
+   "unit": "%",
+   "as_of": "2005",
+   "source_file": "data/macro_yearly.json"
+  },
+  {
+   "id": "macro.analog.2.fed_funds_pct",
+   "label": "Analog year 2 (2005): Fed funds rate",
+   "value": 4.16,
+   "unit": "%",
+   "as_of": "2005",
+   "source_file": "data/macro_yearly.json"
+  },
+  {
+   "id": "macro.analog.2.unemployment_pct",
+   "label": "Analog year 2 (2005): unemployment",
+   "value": 4.9,
+   "unit": "%",
+   "as_of": "2005",
+   "source_file": "data/macro_yearly.json"
+  },
+  {
+   "id": "macro.analog.3.cpi_pct",
+   "label": "Analog year 3 (2007): inflation (CPI)",
+   "value": 4.1,
+   "unit": "%",
+   "as_of": "2007",
+   "source_file": "data/macro_yearly.json"
+  },
+  {
+   "id": "macro.analog.3.us10y_pct",
+   "label": "Analog year 3 (2007): 10-year yield",
+   "value": 4.04,
+   "unit": "%",
+   "as_of": "2007",
+   "source_file": "data/macro_yearly.json"
+  },
+  {
+   "id": "macro.analog.3.fed_funds_pct",
+   "label": "Analog year 3 (2007): Fed funds rate",
+   "value": 4.24,
+   "unit": "%",
+   "as_of": "2007",
+   "source_file": "data/macro_yearly.json"
+  },
+  {
+   "id": "macro.analog.3.unemployment_pct",
+   "label": "Analog year 3 (2007): unemployment",
+   "value": 5.0,
+   "unit": "%",
+   "as_of": "2007",
+   "source_file": "data/macro_yearly.json"
+  },
+  {
+   "id": "macro.latest.matches_high_inflation_high_yields",
+   "label": "Latest row: CPI > 5% and 10y > 7%",
+   "value": false,
+   "unit": null,
+   "as_of": "2026-12-16",
+   "source_file": "data/macro_yearly.json"
+  },
+  {
+   "id": "macro.latest.matches_zero_rate",
+   "label": "Latest row: Fed funds < 0.5%",
+   "value": false,
+   "unit": null,
+   "as_of": "2026-12-16",
+   "source_file": "data/macro_yearly.json"
+  },
+  {
+   "id": "macro.latest.matches_short_above_long",
+   "label": "Latest row: Fed funds above the 10y yield",
+   "value": false,
+   "unit": null,
+   "as_of": "2026-12-16",
+   "source_file": "data/macro_yearly.json"
+  },
+  {
+   "id": "macro.latest.matches_cool_inflation_low_unemployment",
+   "label": "Latest row: CPI < 2.5% and unemployment < 5%",
+   "value": false,
+   "unit": null,
+   "as_of": "2026-12-16",
+   "source_file": "data/macro_yearly.json"
+  },
+  {
+   "id": "macro.latest.matches_high_10y",
+   "label": "Latest row: 10y yield at or above 4.5%",
+   "value": true,
+   "unit": null,
+   "as_of": "2026-12-16",
+   "source_file": "data/macro_yearly.json"
+  },
+  {
+   "id": "macro.latest.matches_cpi_above_4",
+   "label": "Latest row: CPI above 4%",
+   "value": false,
+   "unit": null,
+   "as_of": "2026-12-16",
+   "source_file": "data/macro_yearly.json"
+  },
+  {
+   "id": "signals.channels_listed",
+   "label": "Creator channels listed",
+   "value": 9,
+   "unit": "channels",
+   "as_of": "2026-12-17",
+   "source_file": "data/signals.js"
+  },
+  {
+   "id": "signals.channels_with_videos",
+   "label": "Creator channels with at least one analyzed video",
+   "value": 0,
+   "unit": "channels",
+   "as_of": "2026-12-17",
+   "source_file": "data/signals.js"
+  },
+  {
+   "id": "signals.videos_analyzed",
+   "label": "Creator videos analyzed",
+   "value": 0,
+   "unit": "videos",
+   "as_of": "2026-12-17",
+   "source_file": "data/signals.js"
+  },
+  {
+   "id": "signals.themes_count",
+   "label": "Creator themes that passed the 2-channel rule",
+   "value": 0,
+   "unit": "themes",
+   "as_of": "2026-12-17",
+   "source_file": "data/signals.js"
+  },
+  {
+   "id": "signals.themes_bullish",
+   "label": "Themes whose majority of channels is bullish",
+   "value": 0,
+   "unit": "themes",
+   "as_of": "2026-12-17",
+   "source_file": "data/signals.js"
+  },
+  {
+   "id": "signals.themes_bearish",
+   "label": "Themes whose majority of channels is bearish",
+   "value": 0,
+   "unit": "themes",
+   "as_of": "2026-12-17",
+   "source_file": "data/signals.js"
+  },
+  {
+   "id": "signals.themes_crowded",
+   "label": "Themes marked crowded (bullish and 60%+ of channels agree)",
+   "value": 0,
+   "unit": "themes",
+   "as_of": "2026-12-17",
+   "source_file": "data/signals.js"
+  },
+  {
+   "id": "brain.lessons_count",
+   "label": "Lessons in the macro brain",
+   "value": 0,
+   "unit": null,
+   "as_of": "2026-12-17",
+   "source_file": "data/brain.json"
+  },
+  {
+   "id": "brain.regime_notes_count",
+   "label": "Regime notes in the macro brain",
+   "value": 9,
+   "unit": null,
+   "as_of": "2026-12-17",
+   "source_file": "data/brain.json"
+  },
+  {
+   "id": "brain.regime.1.next_year_avg_pct",
+   "label": "Brain note 'High inflation and high yields (CPI > 5% and 10y > 7%)': average next-year return",
+   "value": 30.5,
+   "unit": "%",
+   "as_of": "2026-12-17",
+   "source_file": "data/brain.json"
+  },
+  {
+   "id": "brain.regime.1.next_years_positive",
+   "label": "Brain note 'High inflation and high yields (CPI > 5% and 10y > 7%)': positive next years",
+   "value": 1,
+   "unit": "years",
+   "as_of": "2026-12-17",
+   "source_file": "data/brain.json",
+   "note": "out of 1"
+  },
+  {
+   "id": "brain.regime.1.next_years_total",
+   "label": "Brain note 'High inflation and high yields (CPI > 5% and 10y > 7%)': next years counted",
+   "value": 1,
+   "unit": "years",
+   "as_of": "2026-12-17",
+   "source_file": "data/brain.json"
+  },
+  {
+   "id": "brain.regime.2.next_year_avg_pct",
+   "label": "Brain note 'Recession years (recession_flag = true)': average next-year return",
+   "value": 14.4,
+   "unit": "%",
+   "as_of": "2026-12-17",
+   "source_file": "data/brain.json"
+  },
+  {
+   "id": "brain.regime.2.next_years_positive",
+   "label": "Brain note 'Recession years (recession_flag = true)': positive next years",
+   "value": 5,
+   "unit": "years",
+   "as_of": "2026-12-17",
+   "source_file": "data/brain.json",
+   "note": "out of 6"
+  },
+  {
+   "id": "brain.regime.2.next_years_total",
+   "label": "Brain note 'Recession years (recession_flag = true)': next years counted",
+   "value": 6,
+   "unit": "years",
+   "as_of": "2026-12-17",
+   "source_file": "data/brain.json"
+  },
+  {
+   "id": "brain.regime.3.next_year_avg_pct",
+   "label": "Brain note 'Zero-rate years (Fed funds year-end < 0.5%)': average next-year return",
+   "value": 13.0,
+   "unit": "%",
+   "as_of": "2026-12-17",
+   "source_file": "data/brain.json"
+  },
+  {
+   "id": "brain.regime.3.next_years_positive",
+   "label": "Brain note 'Zero-rate years (Fed funds year-end < 0.5%)': positive next years",
+   "value": 9,
+   "unit": "years",
+   "as_of": "2026-12-17",
+   "source_file": "data/brain.json",
+   "note": "out of 10"
+  },
+  {
+   "id": "brain.regime.3.next_years_total",
+   "label": "Brain note 'Zero-rate years (Fed funds year-end < 0.5%)': next years counted",
+   "value": 10,
+   "unit": "years",
+   "as_of": "2026-12-17",
+   "source_file": "data/brain.json"
+  },
+  {
+   "id": "brain.regime.4.next_year_avg_pct",
+   "label": "Brain note 'S&P 500 down years (total return < 0)': average next-year return",
+   "value": 15.6,
+   "unit": "%",
+   "as_of": "2026-12-17",
+   "source_file": "data/brain.json"
+  },
+  {
+   "id": "brain.regime.4.next_years_positive",
+   "label": "Brain note 'S&P 500 down years (total return < 0)': positive next years",
+   "value": 5,
+   "unit": "years",
+   "as_of": "2026-12-17",
+   "source_file": "data/brain.json",
+   "note": "out of 7"
+  },
+  {
+   "id": "brain.regime.4.next_years_total",
+   "label": "Brain note 'S&P 500 down years (total return < 0)': next years counted",
+   "value": 7,
+   "unit": "years",
+   "as_of": "2026-12-17",
+   "source_file": "data/brain.json"
+  },
+  {
+   "id": "brain.regime.5.next_year_avg_pct",
+   "label": "Brain note 'Deep in-year drawdown (worst drop 20% or more)': average next-year return",
+   "value": 17.2,
+   "unit": "%",
+   "as_of": "2026-12-17",
+   "source_file": "data/brain.json"
+  },
+  {
+   "id": "brain.regime.5.next_years_positive",
+   "label": "Brain note 'Deep in-year drawdown (worst drop 20% or more)': positive next years",
+   "value": 5,
+   "unit": "years",
+   "as_of": "2026-12-17",
+   "source_file": "data/brain.json",
+   "note": "out of 6"
+  },
+  {
+   "id": "brain.regime.5.next_years_total",
+   "label": "Brain note 'Deep in-year drawdown (worst drop 20% or more)': next years counted",
+   "value": 6,
+   "unit": "years",
+   "as_of": "2026-12-17",
+   "source_file": "data/brain.json"
+  },
+  {
+   "id": "brain.regime.6.next_year_avg_pct",
+   "label": "Brain note 'Short rate above long yield (Fed funds > 10y yield, inversion proxy)': average next-year return",
+   "value": 7.4,
+   "unit": "%",
+   "as_of": "2026-12-17",
+   "source_file": "data/brain.json"
+  },
+  {
+   "id": "brain.regime.6.next_years_positive",
+   "label": "Brain note 'Short rate above long yield (Fed funds > 10y yield, inversion proxy)': positive next years",
+   "value": 5,
+   "unit": "years",
+   "as_of": "2026-12-17",
+   "source_file": "data/brain.json",
+   "note": "out of 7"
+  },
+  {
+   "id": "brain.regime.6.next_years_total",
+   "label": "Brain note 'Short rate above long yield (Fed funds > 10y yield, inversion proxy)': next years counted",
+   "value": 7,
+   "unit": "years",
+   "as_of": "2026-12-17",
+   "source_file": "data/brain.json"
+  },
+  {
+   "id": "brain.regime.7.next_year_avg_pct",
+   "label": "Brain note 'Cool inflation and low unemployment (CPI < 2.5% and unemployment < 5%)': average next-year return",
+   "value": 19.5,
+   "unit": "%",
+   "as_of": "2026-12-17",
+   "source_file": "data/brain.json"
+  },
+  {
+   "id": "brain.regime.7.next_years_positive",
+   "label": "Brain note 'Cool inflation and low unemployment (CPI < 2.5% and unemployment < 5%)': positive next years",
+   "value": 5,
+   "unit": "years",
+   "as_of": "2026-12-17",
+   "source_file": "data/brain.json",
+   "note": "out of 6"
+  },
+  {
+   "id": "brain.regime.7.next_years_total",
+   "label": "Brain note 'Cool inflation and low unemployment (CPI < 2.5% and unemployment < 5%)': next years counted",
+   "value": 6,
+   "unit": "years",
+   "as_of": "2026-12-17",
+   "source_file": "data/brain.json"
+  },
+  {
+   "id": "brain.regime.8.next_year_avg_pct",
+   "label": "Brain note 'Very strong S&P 500 years (total return > 25%)': average next-year return",
+   "value": 14.8,
+   "unit": "%",
+   "as_of": "2026-12-17",
+   "source_file": "data/brain.json"
+  },
+  {
+   "id": "brain.regime.8.next_years_positive",
+   "label": "Brain note 'Very strong S&P 500 years (total return > 25%)': positive next years",
+   "value": 10,
+   "unit": "years",
+   "as_of": "2026-12-17",
+   "source_file": "data/brain.json",
+   "note": "out of 11"
+  },
+  {
+   "id": "brain.regime.8.next_years_total",
+   "label": "Brain note 'Very strong S&P 500 years (total return > 25%)': next years counted",
+   "value": 11,
+   "unit": "years",
+   "as_of": "2026-12-17",
+   "source_file": "data/brain.json"
+  },
+  {
+   "id": "brain.regime.9.next_year_avg_pct",
+   "label": "Brain note 'High 10-year yield (year-end >= 4.5%, 1990 onward)': average next-year return",
+   "value": 12.4,
+   "unit": "%",
+   "as_of": "2026-12-17",
+   "source_file": "data/brain.json"
+  },
+  {
+   "id": "brain.regime.9.next_years_positive",
+   "label": "Brain note 'High 10-year yield (year-end >= 4.5%, 1990 onward)': positive next years",
+   "value": 11,
+   "unit": "years",
+   "as_of": "2026-12-17",
+   "source_file": "data/brain.json",
+   "note": "out of 14"
+  },
+  {
+   "id": "brain.regime.9.next_years_total",
+   "label": "Brain note 'High 10-year yield (year-end >= 4.5%, 1990 onward)': next years counted",
+   "value": 14,
+   "unit": "years",
+   "as_of": "2026-12-17",
+   "source_file": "data/brain.json"
+  }
+ ]
+}
