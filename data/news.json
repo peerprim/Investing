@@ -1,12 +1,52 @@
 {
- "updated_at": "2026-12-18T16:17:04Z",
+ "updated_at": "2026-12-18T20:38:05Z",
  "items": [
   {
-   "id": "9cd5b2eed579a2cd",
-   "title": "My late mother promised me her $20,000 jewelry collection 10 years ago. Now my sister wants proof it’s mine.",
-   "url": "https://www.marketwatch.com/story/my-mother-left-me-her-jewelry-10-years-ago-my-sister-now-wants-proof-its-mine-how-can-i-fight-back-b8d83d04?mod=mw_rss_topstories",
-   "source": "MarketWatch top stories",
-   "published": "2026-12-18T16:03:00Z",
+   "id": "0351a447dec76855",
+   "title": "Micron offers year-end reassurance on AI buildout. But skepticism remains",
+   "url": "https://www.cnbc.com/2026/12/18/micron-closes-2026-on-reassuring-note-for-ai-buildout-skeptics-remain.html",
+   "source": "CNBC top news",
+   "published": "2026-12-18T20:27:28Z",
+   "category": "markets"
+  },
+  {
+   "id": "8de84418be7a5fc8",
+   "title": "Oil gains more than 5% this week as Iranian tanker attacks spread beyond Strait of Hormuz",
+   "url": "https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html",
+   "source": "CNBC top news",
+   "published": "2026-12-18T20:06:55Z",
+   "category": "markets"
+  },
+  {
+   "id": "2414218535d5e8c5",
+   "title": "Microsoft accelerates post-quantum cryptography readiness to 2027 after NSA warning",
+   "url": "https://www.cnbc.com/2026/12/18/microsoft-post-quantum-cryptography.html",
+   "source": "CNBC top news",
+   "published": "2026-12-18T19:58:58Z",
+   "category": "markets"
+  },
+  {
+   "id": "04b07362e56e078b",
+   "title": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
+   "url": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html",
+   "source": "CNBC top news",
+   "published": "2026-12-18T19:54:20Z",
+   "category": "markets"
+  },
+  {
+   "id": "dad5af343a196c77",
+   "title": "Another hot IPO is fast-tracked into the Nasdaq 100 — plus, Micron moves up the AI food chain",
+   "url": "https://www.cnbc.com/investingclub/2026/12/18/another-hot-ipo-fast-tracked-into-the-ndx-micron-moves-up-ai-food-chain.html",
+   "source": "CNBC top news",
+   "published": "2026-12-18T19:31:31Z",
+   "category": "markets"
+  },
+  {
+   "id": "ea35ae01875ed9e3",
+   "title": "Amazon signs deal with rival Zipline to boost drone deliveries",
+   "url": "https://www.cnbc.com/2026/12/18/amazon-signs-deal-with-rival-zipline-to-boost-drone-deliveries.html",
+   "source": "CNBC top news",
+   "published": "2026-12-18T19:25:48Z",
    "category": "markets"
   },
   {
@@ -14,7 +54,151 @@
    "title": "Google launches Gemini Helium AI model that can cut coding costs",
    "url": "https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html",
    "source": "CNBC top news",
-   "published": "2026-12-18T16:02:11Z",
+   "published": "2026-12-18T19:20:57Z",
+   "category": "markets"
+  },
+  {
+   "id": "c8d402093352a3bd",
+   "title": "Lawsuit seeks to undo Trump name change of Lake Ontario to 'Lake America'",
+   "url": "https://www.cnbc.com/2026/12/18/trump-lawsuit-lake-ontario-america-canada.html",
+   "source": "CNBC top news",
+   "published": "2026-12-18T19:01:45Z",
+   "category": "markets"
+  },
+  {
+   "id": "ef99be9b514702cc",
+   "title": "Commerce blacklists Megaspeed Indonesia, dozens more entities after Lutnick Senate hearing",
+   "url": "https://www.cnbc.com/2026/12/18/commerce-megaspeed-indonesia-lutnick-nvidia.html",
+   "source": "CNBC top news",
+   "published": "2026-12-18T18:38:32Z",
+   "category": "markets"
+  },
+  {
+   "id": "fb8392ef6d4e6f16",
+   "title": "Warren Buffett’s will is full of information — but is it too much information?",
+   "url": "https://www.marketwatch.com/story/warren-buffetts-will-radical-transparency-or-tmi-453164b0?mod=mw_rss_topstories",
+   "source": "MarketWatch top stories",
+   "published": "2026-12-18T18:37:00Z",
+   "category": "markets"
+  },
+  {
+   "id": "c7662c6f74b85979",
+   "title": "Chocolate, beer and auto parts once fueled this corner of the Rust Belt. Now comes Micron’s $100 billion AI chip bet",
+   "url": "https://www.cnbc.com/2026/12/18/microns-100-billion-ai-chip-bet-comes-for-new-yorks-rust-belt.html",
+   "source": "CNBC top news",
+   "published": "2026-12-18T18:25:00Z",
+   "category": "markets"
+  },
+  {
+   "id": "33da376b4b7f6428",
+   "title": "This app gives strangers a veto over your impulse buys. More than 1 million users have signed up.",
+   "url": "https://www.marketwatch.com/story/this-app-gives-strangers-a-veto-over-your-impulse-buys-more-than-1-million-users-have-signed-up-ae254ebe?mod=mw_rss_topstories",
+   "source": "MarketWatch top stories",
+   "published": "2026-12-18T18:25:00Z",
+   "category": "markets"
+  },
+  {
+   "id": "f02dea7cfad89e72",
+   "title": "My best friend paused paying off her $61,000 in student loans for years. Here’s what experts say she should do.",
+   "url": "https://www.marketwatch.com/story/my-best-friend-paused-paying-off-her-61-000-in-student-loans-for-years-heres-what-experts-say-she-should-do-86bbb067?mod=mw_rss_topstories",
+   "source": "MarketWatch top stories",
+   "published": "2026-12-18T18:24:00Z",
+   "category": "markets"
+  },
+  {
+   "id": "09806c3bbf611185",
+   "title": "Are you wealthy for your age? Here’s the net worth that puts you in the top 10% for your age group.",
+   "url": "https://www.marketwatch.com/story/are-you-wealthy-for-your-age-heres-the-net-worth-that-puts-you-in-the-top-10-for-your-age-group-f1526928?mod=mw_rss_topstories",
+   "source": "MarketWatch top stories",
+   "published": "2026-12-18T18:18:00Z",
+   "category": "markets"
+  },
+  {
+   "id": "efdd178828e75109",
+   "title": "Bank stocks appear to be pricing in a recession, setting up a potentially lucrative trade",
+   "url": "https://www.cnbc.com/2026/12/18/bank-stocks-appear-to-be-pricing-in-a-recession-setting-up-a-potentially-lucrative-trade.html",
+   "source": "CNBC top news",
+   "published": "2026-12-18T18:15:23Z",
+   "category": "markets"
+  },
+  {
+   "id": "f49b2b6b19a5f917",
+   "title": "We traveled to Italy on a Social Security budget — and saved hundreds using AI",
+   "url": "https://www.marketwatch.com/story/how-ai-helped-us-plan-a-trip-to-italy-on-our-social-security-budget-and-save-hundreds-of-dollars-e9d73e0d?mod=mw_rss_topstories",
+   "source": "MarketWatch top stories",
+   "published": "2026-12-18T18:14:00Z",
+   "category": "markets"
+  },
+  {
+   "id": "2031527f4f63beb8",
+   "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
+   "url": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
+   "source": "MarketWatch top stories",
+   "published": "2026-12-18T18:00:00Z",
+   "category": "markets"
+  },
+  {
+   "id": "83b8b2ac7caec561",
+   "title": "Why the classic 60/40 portfolio is still doing its job, even when the market gets messy",
+   "url": "https://www.marketwatch.com/story/why-the-classic-60-40-portfolio-is-still-doing-its-job-even-when-the-market-gets-messy-56fd1517?mod=mw_rss_topstories",
+   "source": "MarketWatch top stories",
+   "published": "2026-12-18T17:51:00Z",
+   "category": "markets"
+  },
+  {
+   "id": "739554a912b180f9",
+   "title": "Critics panned ‘Avengers: Doomsday.’ The real test comes after opening weekend",
+   "url": "https://www.cnbc.com/2026/12/18/avengers-doomsday-reviews-opening-weekend-box-office.html",
+   "source": "CNBC top news",
+   "published": "2026-12-18T17:50:23Z",
+   "category": "markets"
+  },
+  {
+   "id": "12af098c26163efe",
+   "title": "Here’s the setup for tech stocks to rally through the end of the year",
+   "url": "https://www.marketwatch.com/story/heres-the-setup-for-tech-stocks-to-rally-through-the-end-of-the-year-910e2cf6?mod=mw_rss_topstories",
+   "source": "MarketWatch top stories",
+   "published": "2026-12-18T17:44:00Z",
+   "category": "markets"
+  },
+  {
+   "id": "018842a5450169e4",
+   "title": "‘My wife thinks I’d be foolish to give him money’: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?",
+   "url": "https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5?mod=mw_rss_topstories",
+   "source": "MarketWatch top stories",
+   "published": "2026-12-18T17:15:00Z",
+   "category": "markets"
+  },
+  {
+   "id": "21b5efdd529090ee",
+   "title": "The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?",
+   "url": "https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html",
+   "source": "CNBC top news",
+   "published": "2026-12-18T17:11:02Z",
+   "category": "markets"
+  },
+  {
+   "id": "6ac7d9aba091a381",
+   "title": "We're buying again in a market still oversold even after Thursday's incredible rally",
+   "url": "https://www.cnbc.com/investingclub/2026/12/18/were-buying-again-in-a-market-still-oversold-after-thursdays-big-rally.html",
+   "source": "CNBC top news",
+   "published": "2026-12-18T16:59:15Z",
+   "category": "markets"
+  },
+  {
+   "id": "b5613691af47b5a3",
+   "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+   "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+   "source": "MarketWatch top stories",
+   "published": "2026-12-18T16:56:00Z",
+   "category": "markets"
+  },
+  {
+   "id": "9cd5b2eed579a2cd",
+   "title": "My late mother promised me her $20,000 jewelry collection 10 years ago. Now my sister wants proof it’s mine.",
+   "url": "https://www.marketwatch.com/story/my-mother-left-me-her-jewelry-10-years-ago-my-sister-now-wants-proof-its-mine-how-can-i-fight-back-b8d83d04?mod=mw_rss_topstories",
+   "source": "MarketWatch top stories",
+   "published": "2026-12-18T16:03:00Z",
    "category": "markets"
   },
   {
@@ -90,14 +274,6 @@
    "category": "markets"
   },
   {
-   "id": "21b5efdd529090ee",
-   "title": "The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?",
-   "url": "https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html",
-   "source": "CNBC top news",
-   "published": "2026-12-18T15:02:49Z",
-   "category": "markets"
-  },
-  {
    "id": "653c84fd3ba4afa4",
    "title": "Major Economic Indicators Latest Numbers",
    "url": "https://www.bls.gov/bls/",
@@ -106,35 +282,19 @@
    "category": "macro data"
   },
   {
+   "id": "be972d9d23e96473",
+   "title": "Anthropic is set to join the Nasdaq-100. The shares should be in demand",
+   "url": "https://www.cnbc.com/2026/12/18/anthropic-is-set-to-join-the-nasdaq-100-the-shares-should-be-in-demand-next-week.html",
+   "source": "CNBC top news",
+   "published": "2026-12-18T15:00:53Z",
+   "category": "markets"
+  },
+  {
    "id": "425dcdc67da9e022",
    "title": "If I retire right before Christmas at age 75, do I have to take my RMD immediately?",
    "url": "https://www.marketwatch.com/story/if-i-retire-right-before-christmas-at-age-75-do-i-have-to-take-my-rmd-immediately-6cc70d07?mod=mw_rss_topstories",
    "source": "MarketWatch top stories",
    "published": "2026-12-18T15:00:00Z",
-   "category": "markets"
-  },
-  {
-   "id": "2031527f4f63beb8",
-   "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
-   "url": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
-   "source": "MarketWatch top stories",
-   "published": "2026-12-18T15:00:00Z",
-   "category": "markets"
-  },
-  {
-   "id": "04b07362e56e078b",
-   "title": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
-   "url": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html",
-   "source": "CNBC top news",
-   "published": "2026-12-18T14:48:16Z",
-   "category": "markets"
-  },
-  {
-   "id": "0351a447dec76855",
-   "title": "Micron offers year-end reassurance on AI buildout. But skepticism remains",
-   "url": "https://www.cnbc.com/2026/12/18/micron-closes-2026-on-reassuring-note-for-ai-buildout-skeptics-remain.html",
-   "source": "CNBC top news",
-   "published": "2026-12-18T14:43:00Z",
    "category": "markets"
   },
   {
@@ -151,30 +311,6 @@
    "url": "https://www.marketwatch.com/story/microns-days-of-blowout-earnings-forecasts-may-be-in-the-past-and-its-stock-is-feeling-the-pressure-b0bd523f?mod=mw_rss_topstories",
    "source": "MarketWatch top stories",
    "published": "2026-12-18T14:32:00Z",
-   "category": "markets"
-  },
-  {
-   "id": "018842a5450169e4",
-   "title": "‘My wife thinks I’d be foolish to give him money’: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?",
-   "url": "https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5?mod=mw_rss_topstories",
-   "source": "MarketWatch top stories",
-   "published": "2026-12-18T14:15:00Z",
-   "category": "markets"
-  },
-  {
-   "id": "8de84418be7a5fc8",
-   "title": "Brent oil holds near $90 as Iranian tanker attacks spread beyond Strait of Hormuz",
-   "url": "https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html",
-   "source": "CNBC top news",
-   "published": "2026-12-18T14:05:45Z",
-   "category": "markets"
-  },
-  {
-   "id": "b5613691af47b5a3",
-   "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
-   "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-   "source": "MarketWatch top stories",
-   "published": "2026-12-18T14:04:00Z",
    "category": "markets"
   },
   {
@@ -215,14 +351,6 @@
    "url": "https://www.cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html",
    "source": "CNBC top news",
    "published": "2026-12-18T13:49:13Z",
-   "category": "markets"
-  },
-  {
-   "id": "c7662c6f74b85979",
-   "title": "Chocolate, beer and auto parts once fueled this corner of the Rust Belt. Now comes Micron’s $100 billion AI chip bet",
-   "url": "https://www.cnbc.com/2026/12/18/microns-100-billion-ai-chip-bet-comes-for-new-yorks-rust-belt.html",
-   "source": "CNBC top news",
-   "published": "2026-12-18T13:33:23Z",
    "category": "markets"
   },
   {
@@ -551,14 +679,6 @@
    "url": "https://www.cnbc.com/2026/12/17/dunesday-disney-vs-warner-bros-opening-weekend.html",
    "source": "CNBC top news",
    "published": "2026-12-17T19:03:51Z",
-   "category": "markets"
-  },
-  {
-   "id": "f49b2b6b19a5f917",
-   "title": "We used AI to plan a trip to Italy on our Social Security budget — and saved hundreds of dollars",
-   "url": "https://www.marketwatch.com/story/how-ai-helped-us-plan-a-trip-to-italy-on-our-social-security-budget-and-save-hundreds-of-dollars-e9d73e0d?mod=mw_rss_topstories",
-   "source": "MarketWatch top stories",
-   "published": "2026-12-17T18:26:00Z",
    "category": "markets"
   },
   {
@@ -1080,126 +1200,6 @@
    "source": "CNBC top news",
    "published": "2026-12-16T18:19:10Z",
    "category": "markets"
-  },
-  {
-   "id": "801df1e09ccd23ee",
-   "title": "United Airlines taps former American exec Raja to run lucrative loyalty program",
-   "url": "https://www.cnbc.com/2026/12/16/united-airlines-vasu-raja-mileageplus.html",
-   "source": "CNBC top news",
-   "published": "2026-12-16T17:57:28Z",
-   "category": "markets"
-  },
-  {
-   "id": "c7aeeb00af0583b8",
-   "title": "Google launches its most powerful cyber AI model as rival labs weigh hacking risks",
-   "url": "https://www.cnbc.com/2026/12/16/google-gemini-titanium-cybersecurity-ai-wiz.html",
-   "source": "CNBC top news",
-   "published": "2026-12-16T16:39:42Z",
-   "category": "markets"
-  },
-  {
-   "id": "0b23b8f4ae015cad",
-   "title": "Homebuilders warn frozen housing market could impact 2027 economy, as sentiment drops to 15-year low",
-   "url": "https://www.cnbc.com/2026/12/16/homebuilders-warn-frozen-housing-market-could-impact-2027-economy.html",
-   "source": "CNBC top news",
-   "published": "2026-12-16T15:27:07Z",
-   "category": "markets"
-  },
-  {
-   "id": "5576d54b5e25b8ab",
-   "title": "SEC Charges Investment Adviser RTW with Repeat Beneficial Ownership Reporting Violations During Contested Director Election",
-   "url": "https://www.sec.gov/newsroom/press-releases/2026-134-sec-charges-investment-adviser-rtw-repeat-beneficial-ownership-reporting-violations-during-contested",
-   "source": "SEC press releases",
-   "published": "2026-12-16T14:30:24Z",
-   "category": "regulation"
-  },
-  {
-   "id": "eff0c2501ec269a3",
-   "title": "Nvidia’s Huang admitted to affairs with more foreign nationals, sources say",
-   "url": "https://www.cnbc.com/2026/12/15/nvidia-jensen-huang-affairs-foreign-nationals-congress.html",
-   "source": "CNBC top news",
-   "published": "2026-12-16T12:55:28Z",
-   "category": "markets"
-  },
-  {
-   "id": "b18c5060bc18481a",
-   "title": "SEC Hosts Examinations Summit With CFTC, FINRA and NFA",
-   "url": "https://www.sec.gov/newsroom/press-releases/2026-133-sec-hosts-examinations-summit-cftc-finra-nfa",
-   "source": "SEC press releases",
-   "published": "2026-12-15T18:00:14Z",
-   "category": "regulation"
-  },
-  {
-   "id": "2d2a14fdf71b0287",
-   "title": "SEC Approves 2027 PCAOB Budget and Accounting Support Fee",
-   "url": "https://www.sec.gov/newsroom/press-releases/2026-132-sec-approves-2027-pcaob-budget-accounting-support-fee",
-   "source": "SEC press releases",
-   "published": "2026-12-14T16:45:00Z",
-   "category": "regulation"
-  },
-  {
-   "id": "21526084bf38a806",
-   "title": "ECB selects design for new euro banknotes",
-   "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214~b573aaf2f2.en.html",
-   "source": "ECB press",
-   "published": "2026-12-14T16:40:00Z",
-   "category": "central bank"
-  },
-  {
-   "id": "670f12dcc938f4d3",
-   "title": "ECB adopts opinions on appointment of its future President and two Executive Board members",
-   "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214_1~0cab69b29f.en.html",
-   "source": "ECB press",
-   "published": "2026-12-14T15:00:00Z",
-   "category": "central bank"
-  },
-  {
-   "id": "642ff535958a34c4",
-   "title": "SEC Proposes Amendments to Reduce Burdens and Streamline Reporting of Securities Loans, Short Positions",
-   "url": "https://www.sec.gov/newsroom/press-releases/2026-131-sec-proposes-amendments-reduce-burdens-streamline-reporting-securities-loans-short-positions",
-   "source": "SEC press releases",
-   "published": "2026-12-11T19:00:00Z",
-   "category": "regulation"
-  },
-  {
-   "id": "9c4c224a3a14c3c3",
-   "title": "SEC Seeks Candidates for Membership on the Investor Advisory Committee",
-   "url": "https://www.sec.gov/newsroom/press-releases/2026-130-sec-seeks-candidates-membership-investor-advisory-committee",
-   "source": "SEC press releases",
-   "published": "2026-12-11T17:39:07Z",
-   "category": "regulation"
-  },
-  {
-   "id": "945176581ec88896",
-   "title": "SEC Appoints Steven D. Laughton to Second Term on PCAOB",
-   "url": "https://www.sec.gov/newsroom/press-releases/2026-129-sec-appoints-steven-d-laughton-second-term-pcaob",
-   "source": "SEC press releases",
-   "published": "2026-12-11T16:18:00Z",
-   "category": "regulation"
-  },
-  {
-   "id": "d0d0930caf4f908a",
-   "title": "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank",
-   "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261211a.htm",
-   "source": "Federal Reserve press releases",
-   "published": "2026-12-11T16:00:00Z",
-   "category": "central bank"
-  },
-  {
-   "id": "7541aff91f9ba412",
-   "title": "SEC Publishes Staff Report on Capital-Raising Dynamics",
-   "url": "https://www.sec.gov/newsroom/press-releases/2026-128-sec-publishes-staff-report-capital-raising-dynamics",
-   "source": "SEC press releases",
-   "published": "2026-12-11T15:20:46Z",
-   "category": "regulation"
-  },
-  {
-   "id": "9e93363e538c4985",
-   "title": "Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system",
-   "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm",
-   "source": "Federal Reserve press releases",
-   "published": "2026-12-10T16:45:00Z",
-   "category": "central bank"
   }
  ]
 }
