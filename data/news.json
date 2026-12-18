@@ -1,12 +1,76 @@
 {
- "updated_at": "2026-12-18T01:30:21Z",
+ "updated_at": "2026-12-18T08:21:13Z",
  "items": [
   {
+   "id": "693105ae3154164e",
+   "title": "CD sales are surging — here's why Gen Z are driving a physical music revival",
+   "url": "https://www.cnbc.com/2026/12/18/cd-sales-us-physical-music-revival.html",
+   "source": "CNBC top news",
+   "published": "2026-12-18T07:24:26Z",
+   "category": "markets"
+  },
+  {
+   "id": "0c8b2b674ed53856",
+   "title": "Why South Korea’s central bank is staring at a potential strike for the first time in 76 years",
+   "url": "https://www.cnbc.com/2026/12/18/bok-south-korea-central-bank-strike.html",
+   "source": "CNBC top news",
+   "published": "2026-12-18T06:19:28Z",
+   "category": "markets"
+  },
+  {
+   "id": "b5d4e5a140e09976",
+   "title": "How managers can coach their teams as AI changes the job",
+   "url": "https://www.cnbc.com/2026/12/18/manager-coaching-teams-ai-adoption.html",
+   "source": "CNBC top news",
+   "published": "2026-12-18T05:01:01Z",
+   "category": "markets"
+  },
+  {
+   "id": "d0b80d2dc06e42c5",
+   "title": "Schwab begins restoring Thinkorswim access after two-day outage, but cause remains unclear",
+   "url": "https://www.cnbc.com/2026/12/17/schwab-says-thinkorswim-outage-is-due-to-suspicious-activity-found-during-cybersecurity-review.html",
+   "source": "CNBC top news",
+   "published": "2026-12-18T05:00:52Z",
+   "category": "markets"
+  },
+  {
+   "id": "dcd6a6f306e60bd9",
+   "title": "Japan raises rates to fresh 31-year high as core inflation surges to highest in a year",
+   "url": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
+   "source": "CNBC top news",
+   "published": "2026-12-18T03:58:03Z",
+   "category": "markets"
+  },
+  {
    "id": "c74017536a03dd9c",
-   "title": "Nike’s earnings test Wall Street’s patience with a turnaround that’s taking years to manifest",
+   "title": "Nike tests Wall Street’s patience with a turnaround that’s taking years to manifest",
    "url": "https://www.marketwatch.com/story/nikes-earnings-test-wall-streets-patience-with-a-turnaround-thats-taking-years-to-manifest-3f13347a?mod=mw_rss_topstories",
    "source": "MarketWatch top stories",
-   "published": "2026-12-18T01:08:00Z",
+   "published": "2026-12-18T02:46:00Z",
+   "category": "markets"
+  },
+  {
+   "id": "28d937ba02b4ce49",
+   "title": "ExxonMobil invests $14.5 billion in Papua New Guinea as the country eyes Asian energy market",
+   "url": "https://www.cnbc.com/2026/12/17/exxonmobil-papua-new-guinea-lng-asia.html",
+   "source": "CNBC top news",
+   "published": "2026-12-18T02:24:58Z",
+   "category": "markets"
+  },
+  {
+   "id": "414fb1ab3e43bdbe",
+   "title": "Micron's beat-and-raise wasn't enough. What's hitting the stock and how we feel about it",
+   "url": "https://www.cnbc.com/investingclub/2026/12/17/micron-earnings-q1-2027-stock-reaction.html",
+   "source": "CNBC top news",
+   "published": "2026-12-18T01:48:52Z",
+   "category": "markets"
+  },
+  {
+   "id": "2031527f4f63beb8",
+   "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
+   "url": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
+   "source": "MarketWatch top stories",
+   "published": "2026-12-18T01:45:00Z",
    "category": "markets"
   },
   {
@@ -15,14 +79,6 @@
    "url": "https://www.marketwatch.com/story/microns-days-of-blowout-earnings-forecasts-may-be-in-the-past-and-its-stock-is-feeling-the-pressure-b0bd523f?mod=mw_rss_topstories",
    "source": "MarketWatch top stories",
    "published": "2026-12-18T01:07:00Z",
-   "category": "markets"
-  },
-  {
-   "id": "dcd6a6f306e60bd9",
-   "title": "Japan core inflation surges to highest in a year as markets brace for BOJ decision",
-   "url": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
-   "source": "CNBC top news",
-   "published": "2026-12-18T00:00:10Z",
    "category": "markets"
   },
   {
@@ -39,14 +95,6 @@
    "url": "https://www.cnbc.com/2026/12/17/musk-spacexsi-gambling-suicide-lawsuit.html",
    "source": "CNBC top news",
    "published": "2026-12-17T23:33:36Z",
-   "category": "markets"
-  },
-  {
-   "id": "2031527f4f63beb8",
-   "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
-   "url": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
-   "source": "MarketWatch top stories",
-   "published": "2026-12-17T23:30:00Z",
    "category": "markets"
   },
   {
@@ -178,14 +226,6 @@
    "category": "markets"
   },
   {
-   "id": "d0b80d2dc06e42c5",
-   "title": "Charles Schwab says Thinkorswim outage caused by suspicious activity found during cybersecurity review",
-   "url": "https://www.cnbc.com/2026/12/17/schwab-says-thinkorswim-outage-is-due-to-suspicious-activity-found-during-cybersecurity-review.html",
-   "source": "CNBC top news",
-   "published": "2026-12-17T21:10:37Z",
-   "category": "markets"
-  },
-  {
    "id": "81c23a70bb9b5987",
    "title": "Anthropic's Daniela Amodei becomes the richest self-made woman in America",
    "url": "https://www.cnbc.com/2026/12/17/anthropics-daniela-amodei-becomes-richest-self-made-woman-in-america.html",
@@ -215,6 +255,14 @@
    "url": "https://www.marketwatch.com/story/lutnick-defends-his-handling-of-nvidias-advanced-chips-at-senate-hearing-touting-his-much-much-stronger-rules-dfeff4d5?mod=mw_rss_topstories",
    "source": "MarketWatch top stories",
    "published": "2026-12-17T20:06:00Z",
+   "category": "markets"
+  },
+  {
+   "id": "f21be80d1aebcb7f",
+   "title": "Congress passes bill banning Chinese vehicles in U.S., sends to Trump",
+   "url": "https://www.cnbc.com/2026/12/17/connected-vehicle-security-act-china-us-car-restrictions.html",
+   "source": "CNBC top news",
+   "published": "2026-12-17T19:58:18Z",
    "category": "markets"
   },
   {
@@ -575,14 +623,6 @@
    "url": "https://www.cnbc.com/2026/12/17/us-india-eu-trade-deal-modi.html",
    "source": "CNBC top news",
    "published": "2026-12-17T08:56:23Z",
-   "category": "markets"
-  },
-  {
-   "id": "28d937ba02b4ce49",
-   "title": "ExxonMobil invests $14.5 billion in Papua New Guinea as the country eyes Asian energy market",
-   "url": "https://www.cnbc.com/2026/12/17/exxonmobil-papua-new-guinea-lng-asia.html",
-   "source": "CNBC top news",
-   "published": "2026-12-17T08:01:06Z",
    "category": "markets"
   },
   {
@@ -1159,46 +1199,6 @@
    "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261130~d2ee564cfe.en.html",
    "source": "ECB press",
    "published": "2026-11-30T14:30:00Z",
-   "category": "central bank"
-  },
-  {
-   "id": "2bbfa26bc9b5bd69",
-   "title": "Piero Cipollone: Interview with The Asian Banker",
-   "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261130~cc79fb101a.en.html",
-   "source": "ECB press",
-   "published": "2026-11-30T10:00:00Z",
-   "category": "central bank"
-  },
-  {
-   "id": "f0784a636c3b35c0",
-   "title": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
-   "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm",
-   "source": "Federal Reserve press releases",
-   "published": "2026-11-25T20:00:00Z",
-   "category": "central bank"
-  },
-  {
-   "id": "7486b0f51365d676",
-   "title": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
-   "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm",
-   "source": "Federal Reserve press releases",
-   "published": "2026-11-25T20:00:00Z",
-   "category": "central bank"
-  },
-  {
-   "id": "d7ab0029cc21de16",
-   "title": "SEC Investor Advisory Committee to Host Dec. 3 Virtual Meeting",
-   "url": "https://www.sec.gov/newsroom/press-releases/2026-118-sec-investor-advisory-committee-host-dec-3-virtual-meeting",
-   "source": "SEC press releases",
-   "published": "2026-11-25T14:10:24Z",
-   "category": "regulation"
-  },
-  {
-   "id": "04af64fc022b2902",
-   "title": "Minutes of the Board's discount rate meetings on October 19 and October 28, 2026",
-   "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261124a.htm",
-   "source": "Federal Reserve press releases",
-   "published": "2026-11-24T19:00:00Z",
    "category": "central bank"
   }
  ]
