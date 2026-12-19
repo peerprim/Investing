@@ -1,12 +1,140 @@
 {
- "updated_at": "2026-12-19T01:21:25Z",
+ "updated_at": "2026-12-19T15:13:05Z",
  "items": [
+  {
+   "id": "bc611a35c4420a51",
+   "title": "Buy-now-pay-later is a ‘slippery slope’ for teens learning to use money",
+   "url": "https://www.marketwatch.com/story/buy-now-pay-later-is-a-slippery-slope-for-teens-learning-to-use-money-f8f56c24?mod=mw_rss_topstories",
+   "source": "MarketWatch top stories",
+   "published": "2026-12-19T15:00:00Z",
+   "category": "markets"
+  },
+  {
+   "id": "3f52678ee10dc655",
+   "title": "‘I’m so stressed’: My wife wants to buy a $450,000 home, but we have three children and only $80,000 in cash. Who’s right?",
+   "url": "https://www.marketwatch.com/story/im-so-stressed-my-wife-wants-to-buy-a-450-000-home-but-we-have-three-children-and-only-80-000-in-cash-whos-right-1efa0ef6?mod=mw_rss_topstories",
+   "source": "MarketWatch top stories",
+   "published": "2026-12-19T15:00:00Z",
+   "category": "markets"
+  },
   {
    "id": "2031527f4f63beb8",
    "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
    "url": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
    "source": "MarketWatch top stories",
-   "published": "2026-12-19T00:15:00Z",
+   "published": "2026-12-19T15:00:00Z",
+   "category": "markets"
+  },
+  {
+   "id": "cebcd543758a1dcd",
+   "title": "How a bootleg console-only version of GTA VI got running on PCs, thanks in part to AI",
+   "url": "https://www.cnbc.com/2026/12/19/gta-6-ai-pc-builds.html",
+   "source": "CNBC top news",
+   "published": "2026-12-19T14:59:19Z",
+   "category": "markets"
+  },
+  {
+   "id": "7b0a5bf4cf0c904d",
+   "title": "Congress could take another crack at improving the U.S. retirement savings system via 'Secure 3.0.' Here’s what may be on the table",
+   "url": "https://www.cnbc.com/2026/12/19/secure-3-retirement-congress-2027.html",
+   "source": "CNBC top news",
+   "published": "2026-12-19T14:30:01Z",
+   "category": "markets"
+  },
+  {
+   "id": "b5613691af47b5a3",
+   "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+   "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+   "source": "MarketWatch top stories",
+   "published": "2026-12-19T14:30:00Z",
+   "category": "markets"
+  },
+  {
+   "id": "4b91197efa3ce5a8",
+   "title": "The economy is beset by high inflation and an AI backlash. Will the new year be better?",
+   "url": "https://www.marketwatch.com/story/the-economy-is-beset-by-high-inflation-and-an-ai-backlash-will-the-new-year-be-better-43672276?mod=mw_rss_topstories",
+   "source": "MarketWatch top stories",
+   "published": "2026-12-19T14:00:00Z",
+   "category": "markets"
+  },
+  {
+   "id": "fb09a53da4ab951d",
+   "title": "Why this bond-market indicator suggests the stock market’s selloff has further to go",
+   "url": "https://www.marketwatch.com/story/why-this-bond-market-indicator-suggests-the-stock-markets-selloff-has-further-to-go-bf9eb022?mod=mw_rss_topstories",
+   "source": "MarketWatch top stories",
+   "published": "2026-12-19T13:31:00Z",
+   "category": "markets"
+  },
+  {
+   "id": "3cdf78042b9f275e",
+   "title": "Wall Street’s new ‘chipdollar’ theory — that AI is fueling the dollar — has one fatal flaw",
+   "url": "https://www.marketwatch.com/story/wall-streets-new-chipdollar-theory-that-ai-is-fueling-the-dollar-has-one-fatal-flaw-c0def744?mod=mw_rss_topstories",
+   "source": "MarketWatch top stories",
+   "published": "2026-12-19T13:20:00Z",
+   "category": "markets"
+  },
+  {
+   "id": "146c98eb1850e047",
+   "title": "Gen Zers nearing 30 feel ready to grow up. Will the world let them?",
+   "url": "https://www.cnbc.com/make-it/2026/12/19/oldest-gen-zers-turning-30.html",
+   "source": "CNBC top news",
+   "published": "2026-12-19T13:10:02Z",
+   "category": "markets"
+  },
+  {
+   "id": "c88bc980dd469e6e",
+   "title": "The mail carrier earning $44K a year who wants to be a TikTok star: 'If I have a shot at creating a fulfilling life, then I want to give it my all'",
+   "url": "https://www.cnbc.com/make-it/2026/12/19/the-mail-carrier-earning-44k-a-year-who-wants-to-be-a-tiktok-star.html",
+   "source": "CNBC top news",
+   "published": "2026-12-19T13:00:01Z",
+   "category": "markets"
+  },
+  {
+   "id": "5bb7ffc060845cb8",
+   "title": "Democrats disagree on how urgently to pursue key issues like Medicare for All, CNBC survey finds",
+   "url": "https://www.cnbc.com/2026/12/19/democrats-medicare-for-all-priorities-cnbc-survey.html",
+   "source": "CNBC top news",
+   "published": "2026-12-19T13:00:01Z",
+   "category": "markets"
+  },
+  {
+   "id": "cd576ba723ac5d67",
+   "title": "Ready to retire? Answer these 5 questions to make sure your life after work is a happy one.",
+   "url": "https://www.marketwatch.com/story/ready-to-retire-answer-these-5-questions-to-make-sure-your-life-after-work-is-a-happy-one-ad372f87?mod=mw_rss_topstories",
+   "source": "MarketWatch top stories",
+   "published": "2026-12-19T13:00:00Z",
+   "category": "markets"
+  },
+  {
+   "id": "4228eada3062d876",
+   "title": "Democrats will soon take control of Congress. Here are 3 stocks that could benefit.",
+   "url": "https://www.marketwatch.com/story/democrats-will-soon-take-control-of-congress-here-are-3-stocks-that-could-benefit-f4363692?mod=mw_rss_topstories",
+   "source": "MarketWatch top stories",
+   "published": "2026-12-19T12:30:00Z",
+   "category": "markets"
+  },
+  {
+   "id": "63fd4f17ae0c2ad9",
+   "title": "'Avengers: Doomsday' puts CEO Josh D'Amaro's 'One Disney' strategy in focus",
+   "url": "https://www.cnbc.com/2026/12/19/avengers-doomsday-disney-plus-josh-damaro.html",
+   "source": "CNBC top news",
+   "published": "2026-12-19T12:00:01Z",
+   "category": "markets"
+  },
+  {
+   "id": "4385865ddb047c68",
+   "title": "Countries are racing to build small nuclear reactors. They disagree on who should pay",
+   "url": "https://www.cnbc.com/2026/12/19/small-modular-reactor-nuclear-funding-smr-rolls-royce-sge.html",
+   "source": "CNBC top news",
+   "published": "2026-12-19T06:00:01Z",
+   "category": "markets"
+  },
+  {
+   "id": "65afb7f0bacb902d",
+   "title": "U.S. soldier convicted of wire fraud in Polymarket bets case over Maduro raid",
+   "url": "https://www.cnbc.com/2026/12/18/polymarket-maduro-raid-gannon-van-dyke-wire-fraud-verdict.html",
+   "source": "CNBC top news",
+   "published": "2026-12-19T04:28:46Z",
    "category": "markets"
   },
   {
@@ -15,22 +143,6 @@
    "url": "https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5?mod=mw_rss_topstories",
    "source": "MarketWatch top stories",
    "published": "2026-12-18T23:45:00Z",
-   "category": "markets"
-  },
-  {
-   "id": "65afb7f0bacb902d",
-   "title": "U.S. soldier convicted of wire fraud in Polymarket bets case over Maduro raid",
-   "url": "https://www.cnbc.com/2026/12/18/polymarket-maduro-raid-gannon-van-dyke-wire-fraud-verdict.html",
-   "source": "CNBC top news",
-   "published": "2026-12-18T23:35:23Z",
-   "category": "markets"
-  },
-  {
-   "id": "b5613691af47b5a3",
-   "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
-   "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-   "source": "MarketWatch top stories",
-   "published": "2026-12-18T23:32:00Z",
    "category": "markets"
   },
   {
@@ -319,14 +431,6 @@
    "url": "https://www.cnbc.com/2026/12/18/airlines-premium-seats-coach-cabins.html",
    "source": "CNBC top news",
    "published": "2026-12-18T15:21:21Z",
-   "category": "markets"
-  },
-  {
-   "id": "3f52678ee10dc655",
-   "title": "‘I’m so stressed’: My wife wants to buy a $450,000 home, but we have three children and only $80,000 in cash. Who’s right?",
-   "url": "https://www.marketwatch.com/story/im-so-stressed-my-wife-wants-to-buy-a-450-000-home-but-we-have-three-children-and-only-80-000-in-cash-whos-right-1efa0ef6?mod=mw_rss_topstories",
-   "source": "MarketWatch top stories",
-   "published": "2026-12-18T15:18:00Z",
    "category": "markets"
   },
   {
@@ -1095,110 +1199,6 @@
    "url": "https://www.marketwatch.com/story/my-wife-and-i-bought-a-beach-house-in-orange-county-15-years-ago-heres-why-i-regret-it-71f6c4c1?mod=mw_rss_topstories",
    "source": "MarketWatch top stories",
    "published": "2026-12-17T01:16:00Z",
-   "category": "markets"
-  },
-  {
-   "id": "adc3188a25df79e4",
-   "title": "Inside India newsletter: Trump wants a Boeing boom in India. Its airlines may not be ready",
-   "url": "https://www.cnbc.com/2026/12/17/trump-boeing-airbus-india-aviation-.html",
-   "source": "CNBC top news",
-   "published": "2026-12-17T01:14:18Z",
-   "category": "markets"
-  },
-  {
-   "id": "ee3c01f30cd3ada1",
-   "title": "Europe’s major central banks poised to follow the Fed with year-end rate hikes",
-   "url": "https://www.cnbc.com/2026/12/16/bank-of-england-ecb-interest-rate-decisions-december-2026.html",
-   "source": "CNBC top news",
-   "published": "2026-12-17T00:01:01Z",
-   "category": "markets"
-  },
-  {
-   "id": "5955826445c228b2",
-   "title": "Pirro slams JPMorgan Chase, Capital One for debanking Trump but says no laws were broken",
-   "url": "https://www.cnbc.com/2026/12/16/jeanine-pirro-jpmorgan-chase-capital-one-debanking-trump.html",
-   "source": "CNBC top news",
-   "published": "2026-12-16T23:48:39Z",
-   "category": "markets"
-  },
-  {
-   "id": "37fab7548510cf34",
-   "title": "‘We were basically flying blind’ — Schwab customers bristle as popular Thinkorswim desktop platform hit with outage",
-   "url": "https://www.marketwatch.com/story/we-were-basically-flying-blind-schwab-customers-bristle-as-popular-thinkorswim-desktop-platform-hit-with-outage-ee7b726a?mod=mw_rss_topstories",
-   "source": "MarketWatch top stories",
-   "published": "2026-12-16T23:27:00Z",
-   "category": "markets"
-  },
-  {
-   "id": "9a75d795021f1f23",
-   "title": "Gov. Abbott looks to cement his legacy with TSMC’s $22 billion Texas buildout plan",
-   "url": "https://www.cnbc.com/2026/12/16/abbott-cements-legacy-with-tsmcs-22-billion-texas-expansion-plan.html",
-   "source": "CNBC top news",
-   "published": "2026-12-16T23:18:14Z",
-   "category": "markets"
-  },
-  {
-   "id": "47c1b247c73d2bc2",
-   "title": "Jim Cramer explains why Wall Street needs some bad news — but not too much of it",
-   "url": "https://www.cnbc.com/2026/12/16/cramer-why-wall-street-needs-some-bad-news-but-not-too-much-of-it.html",
-   "source": "CNBC top news",
-   "published": "2026-12-16T23:14:02Z",
-   "category": "markets"
-  },
-  {
-   "id": "d3376d7163b3080a",
-   "title": "$200 million worth of Nvidia chips found in stolen tractor-trailers in California",
-   "url": "https://www.cnbc.com/2026/12/16/nvidia-chips-stolen-tractor-trailers.html",
-   "source": "CNBC top news",
-   "published": "2026-12-16T23:11:24Z",
-   "category": "markets"
-  },
-  {
-   "id": "c5af6ba6d6ea9736",
-   "title": "Salesforce’s stock could trail its rivals as AI worries turn into financial reality, analyst warns",
-   "url": "https://www.marketwatch.com/story/salesforces-stock-could-trail-its-rivals-as-ai-worries-turn-into-financial-reality-analyst-warns-f7a1cb55?mod=mw_rss_topstories",
-   "source": "MarketWatch top stories",
-   "published": "2026-12-16T22:48:00Z",
-   "category": "markets"
-  },
-  {
-   "id": "4b5bd53c9e5754fe",
-   "title": "Nvidia’s stock edges higher, but the company’s challenges are mounting",
-   "url": "https://www.marketwatch.com/story/nvidias-stock-rallies-but-the-companys-challenges-are-mounting-872c87f7?mod=mw_rss_topstories",
-   "source": "MarketWatch top stories",
-   "published": "2026-12-16T22:46:00Z",
-   "category": "markets"
-  },
-  {
-   "id": "834ad6600672c0aa",
-   "title": "Uber snaps record losing streak as robotaxi pressure drags on the stock",
-   "url": "https://www.cnbc.com/2026/12/16/uber-stock-robotaxi-pressures.html",
-   "source": "CNBC top news",
-   "published": "2026-12-16T22:45:46Z",
-   "category": "markets"
-  },
-  {
-   "id": "69be25697e0ddc3a",
-   "title": "Charles Schwab's Thinkorswim trading platform experiencing outage",
-   "url": "https://www.cnbc.com/2026/12/16/charles-schwab-thinkorswim-trading-platform-issue.html",
-   "source": "CNBC top news",
-   "published": "2026-12-16T22:11:21Z",
-   "category": "markets"
-  },
-  {
-   "id": "86815d8946778696",
-   "title": "Micron’s earnings report is expected to show major growth — but Wall Street is jittery",
-   "url": "https://www.marketwatch.com/story/microns-earnings-report-is-expected-to-show-major-growth-but-wall-street-is-jittery-beea1707?mod=mw_rss_topstories",
-   "source": "MarketWatch top stories",
-   "published": "2026-12-16T21:54:00Z",
-   "category": "markets"
-  },
-  {
-   "id": "f2d0fa691a6f14ec",
-   "title": "For the first time since 1941, the S&P 500 is on pace to book losses in each of the final four months of a year",
-   "url": "https://www.marketwatch.com/story/for-the-first-time-since-1941-the-s-p-500-is-on-pace-to-book-losses-in-each-of-the-final-four-months-of-a-year-55e93c38?mod=mw_rss_topstories",
-   "source": "MarketWatch top stories",
-   "published": "2026-12-16T21:41:00Z",
    "category": "markets"
   }
  ]
