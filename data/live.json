@@ -1,36 +1,43 @@
 {
- "updated_at": "2026-12-18T16:17:04Z",
+ "updated_at": "2026-12-19T01:21:25Z",
  "kpis": {
   "sp500": {
    "value": 7196.6,
    "date": "2026-12-17",
    "ytd_pct": 5.13,
    "ytd_label": "price return since last year-end close",
-   "prev_close": 6974.08
+   "prev_close": 6974.08,
+   "stale": true
   },
   "dgs10": {
    "value": 4.9,
-   "date": "2026-12-16"
+   "date": "2026-12-16",
+   "stale": true
   },
   "fedfunds": {
    "value": 3.88,
-   "date": "2026-11-01"
+   "date": "2026-11-01",
+   "stale": true
   },
   "unrate": {
    "value": 4.0,
-   "date": "2026-11-01"
+   "date": "2026-11-01",
+   "stale": true
   },
   "vix": {
    "value": 20.38,
-   "date": "2026-12-17"
+   "date": "2026-12-17",
+   "stale": true
   },
   "curve_10y2y": {
    "value": 0.18,
-   "date": "2026-12-17"
+   "date": "2026-12-17",
+   "stale": true
   },
   "cpi_yoy": {
    "value": 3.68,
-   "date": "2026-11-01"
+   "date": "2026-11-01",
+   "stale": true
   }
  },
  "series": {
@@ -4242,6 +4249,13 @@
   }
  ],
  "errors": [
+  "fred:CPIAUCNS: HTTPError: HTTP Error 403: Forbidden",
+  "fred:DGS10: HTTPError: HTTP Error 403: Forbidden",
+  "fred:FEDFUNDS: HTTPError: HTTP Error 403: Forbidden",
+  "fred:SP500: HTTPError: HTTP Error 403: Forbidden",
+  "fred:T10Y2Y: HTTPError: HTTP Error 403: Forbidden",
+  "fred:UNRATE: HTTPError: HTTP Error 403: Forbidden",
+  "fred:VIXCLS: HTTPError: HTTP Error 403: Forbidden",
   "news:Yahoo Finance news: HTTPError: HTTP Error 404: Not Found"
  ]
 }
