@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-19",
+ "as_of": "2026-12-20",
  "note": "Delayed end-of-day style prices from free sources, not live quotes. pct_from_52w_high is negative below the high. 5y/10y ranges from monthly or daily data. Rows marked stale could not be refreshed this run. Not investment advice.",
  "stocks": [
   {
@@ -18,8 +18,7 @@
    "mentioned_by": [],
    "note": "US large cap",
    "group": "us",
-   "source": "yahoo",
-   "stale": true
+   "source": "yahoo"
   },
   {
    "ticker": "ABBV",
@@ -37,8 +36,7 @@
    "mentioned_by": [],
    "note": "US large cap",
    "group": "us",
-   "source": "yahoo",
-   "stale": true
+   "source": "yahoo"
   },
   {
    "ticker": "ABT",
@@ -56,8 +54,7 @@
    "mentioned_by": [],
    "note": "US large cap",
    "group": "us",
-   "source": "yahoo",
-   "stale": true
+   "source": "yahoo"
   },
   {
    "ticker": "ADBE",
@@ -75,8 +72,7 @@
    "mentioned_by": [],
    "note": "US large cap",
    "group": "us",
-   "source": "yahoo",
-   "stale": true
+   "source": "yahoo"
   },
   {
    "ticker": "AMAT",
@@ -84,7 +80,7 @@
    "price": 328.26,
    "currency": "USD",
    "price_date": "2026-12-18",
-   "week52_low": 253.58,
+   "week52_low": 255.96,
    "week52_high": 739.67,
    "pct_from_52w_high": -55.62,
    "high_5y": 739.67,
@@ -94,8 +90,7 @@
    "mentioned_by": [],
    "note": "US large cap",
    "group": "us",
-   "source": "yahoo",
-   "stale": true
+   "source": "yahoo"
   },
   {
    "ticker": "AMD",
@@ -113,8 +108,7 @@
    "mentioned_by": [],
    "note": "US large cap",
    "group": "us",
-   "source": "yahoo",
-   "stale": true
+   "source": "yahoo"
   },
   {
    "ticker": "AMGN",
@@ -132,8 +126,7 @@
    "mentioned_by": [],
    "note": "US large cap",
    "group": "us",
-   "source": "yahoo",
-   "stale": true
+   "source": "yahoo"
   },
   {
    "ticker": "AMZN",
@@ -151,8 +144,7 @@
    "mentioned_by": [],
    "note": "US large cap",
    "group": "us",
-   "source": "yahoo",
-   "stale": true
+   "source": "yahoo"
   },
   {
    "ticker": "ATCO-A.ST",
@@ -170,8 +162,7 @@
    "mentioned_by": [],
    "note": "Nordic large cap",
    "group": "nordic",
-   "source": "yahoo",
-   "stale": true
+   "source": "yahoo"
   },
   {
    "ticker": "AVGO",
@@ -189,8 +180,7 @@
    "mentioned_by": [],
    "note": "US large cap",
    "group": "us",
-   "source": "yahoo",
-   "stale": true
+   "source": "yahoo"
   },
   {
    "ticker": "AXP",
@@ -208,8 +198,7 @@
    "mentioned_by": [],
    "note": "US large cap",
    "group": "us",
-   "source": "yahoo",
-   "stale": true
+   "source": "yahoo"
   },
   {
    "ticker": "BA",
@@ -227,8 +216,7 @@
    "mentioned_by": [],
    "note": "US large cap",
    "group": "us",
-   "source": "yahoo",
-   "stale": true
+   "source": "yahoo"
   },
   {
    "ticker": "BAC",
@@ -246,8 +234,7 @@
    "mentioned_by": [],
    "note": "US large cap",
    "group": "us",
-   "source": "yahoo",
-   "stale": true
+   "source": "yahoo"
   },
   {
    "ticker": "BLK",
@@ -265,8 +252,7 @@
    "mentioned_by": [],
    "note": "US large cap",
    "group": "us",
-   "source": "yahoo",
-   "stale": true
+   "source": "yahoo"
   },
   {
    "ticker": "BRK-B",
@@ -284,8 +270,7 @@
    "mentioned_by": [],
    "note": "US large cap",
    "group": "us",
-   "source": "yahoo",
-   "stale": true
+   "source": "yahoo"
   },
   {
    "ticker": "C",
@@ -303,8 +288,7 @@
    "mentioned_by": [],
    "note": "US large cap",
    "group": "us",
-   "source": "yahoo",
-   "stale": true
+   "source": "yahoo"
   },
   {
    "ticker": "CARL-B.CO",
@@ -322,8 +306,7 @@
    "mentioned_by": [],
    "note": "Nordic large cap",
    "group": "nordic",
-   "source": "yahoo",
-   "stale": true
+   "source": "yahoo"
   },
   {
    "ticker": "CAT",
@@ -341,8 +324,7 @@
    "mentioned_by": [],
    "note": "US large cap",
    "group": "us",
-   "source": "yahoo",
-   "stale": true
+   "source": "yahoo"
   },
   {
    "ticker": "CMCSA",
@@ -360,8 +342,7 @@
    "mentioned_by": [],
    "note": "US large cap",
    "group": "us",
-   "source": "yahoo",
-   "stale": true
+   "source": "yahoo"
   },
   {
    "ticker": "COP",
@@ -379,8 +360,7 @@
    "mentioned_by": [],
    "note": "US large cap",
    "group": "us",
-   "source": "yahoo",
-   "stale": true
+   "source": "yahoo"
   },
   {
    "ticker": "COST",
@@ -398,8 +378,7 @@
    "mentioned_by": [],
    "note": "US large cap",
    "group": "us",
-   "source": "yahoo",
-   "stale": true
+   "source": "yahoo"
   },
   {
    "ticker": "CRM",
@@ -417,8 +396,7 @@
    "mentioned_by": [],
    "note": "US large cap",
    "group": "us",
-   "source": "yahoo",
-   "stale": true
+   "source": "yahoo"
   },
   {
    "ticker": "CSCO",
@@ -436,8 +414,7 @@
    "mentioned_by": [],
    "note": "US large cap",
    "group": "us",
-   "source": "yahoo",
-   "stale": true
+   "source": "yahoo"
   },
   {
    "ticker": "CSPX.L",
@@ -455,8 +432,7 @@
    "mentioned_by": [],
    "note": "UCITS ETF, UNVERIFIED symbol. S&P 500 | fallback SXR8.DE (EUR)",
    "group": "ucits",
-   "source": "yahoo",
-   "stale": true
+   "source": "yahoo"
   },
   {
    "ticker": "CVX",
@@ -464,7 +440,7 @@
    "price": 200.57,
    "currency": "USD",
    "price_date": "2026-12-18",
-   "week52_low": 147.19,
+   "week52_low": 148.7,
    "week52_high": 236.48,
    "pct_from_52w_high": -15.19,
    "high_5y": 236.48,
@@ -474,8 +450,7 @@
    "mentioned_by": [],
    "note": "US large cap",
    "group": "us",
-   "source": "yahoo",
-   "stale": true
+   "source": "yahoo"
   },
   {
    "ticker": "DE",
@@ -493,8 +468,7 @@
    "mentioned_by": [],
    "note": "US large cap",
    "group": "us",
-   "source": "yahoo",
-   "stale": true
+   "source": "yahoo"
   },
   {
    "ticker": "DIS",
@@ -512,8 +486,7 @@
    "mentioned_by": [],
    "note": "US large cap",
    "group": "us",
-   "source": "yahoo",
-   "stale": true
+   "source": "yahoo"
   },
   {
    "ticker": "DNB.OL",
@@ -531,8 +504,7 @@
    "mentioned_by": [],
    "note": "Nordic large cap",
    "group": "nordic",
-   "source": "yahoo",
-   "stale": true
+   "source": "yahoo"
   },
   {
    "ticker": "DSV.CO",
@@ -550,8 +522,7 @@
    "mentioned_by": [],
    "note": "Nordic large cap",
    "group": "nordic",
-   "source": "yahoo",
-   "stale": true
+   "source": "yahoo"
   },
   {
    "ticker": "EEM",
@@ -559,7 +530,7 @@
    "price": 57.05,
    "currency": "USD",
    "price_date": "2026-12-18",
-   "week52_low": 53.5,
+   "week52_low": 53.65,
    "week52_high": 71.57,
    "pct_from_52w_high": -20.29,
    "high_5y": 71.57,
@@ -569,8 +540,7 @@
    "mentioned_by": [],
    "note": "ETF: MSCI Emerging Markets ETF",
    "group": "etf",
-   "source": "yahoo",
-   "stale": true
+   "source": "yahoo"
   },
   {
    "ticker": "EIMI.L",
@@ -578,7 +548,7 @@
    "price": 47.75,
    "currency": "USD",
    "price_date": "2026-12-18",
-   "week52_low": 43.81,
+   "week52_low": 44.31,
    "week52_high": 60.55,
    "pct_from_52w_high": -21.14,
    "high_5y": 60.55,
@@ -588,8 +558,7 @@
    "mentioned_by": [],
    "note": "UCITS ETF, UNVERIFIED symbol. Emerging markets | fallback IS3N.DE",
    "group": "ucits",
-   "source": "yahoo",
-   "stale": true
+   "source": "yahoo"
   },
   {
    "ticker": "EQNR.OL",
@@ -607,8 +576,7 @@
    "mentioned_by": [],
    "note": "Nordic large cap",
    "group": "nordic",
-   "source": "yahoo",
-   "stale": true
+   "source": "yahoo"
   },
   {
    "ticker": "ERIC-B.ST",
@@ -626,8 +594,7 @@
    "mentioned_by": [],
    "note": "Nordic large cap",
    "group": "nordic",
-   "source": "yahoo",
-   "stale": true
+   "source": "yahoo"
   },
   {
    "ticker": "EUNH.DE",
@@ -645,8 +612,7 @@
    "mentioned_by": [],
    "note": "UCITS ETF, UNVERIFIED symbol. Euro government bonds | fallback IEGA.L",
    "group": "ucits",
-   "source": "yahoo",
-   "stale": true
+   "source": "yahoo"
   },
   {
    "ticker": "EXS1.DE",
@@ -664,8 +630,7 @@
    "mentioned_by": [],
    "note": "UCITS ETF, UNVERIFIED symbol. German large caps | fallback DAXX.DE",
    "group": "ucits",
-   "source": "yahoo",
-   "stale": true
+   "source": "yahoo"
   },
   {
    "ticker": "EXSA.DE",
@@ -683,8 +648,7 @@
    "mentioned_by": [],
    "note": "UCITS ETF, UNVERIFIED symbol. Europe | fallback MEUD.PA",
    "group": "ucits",
-   "source": "yahoo",
-   "stale": true
+   "source": "yahoo"
   },
   {
    "ticker": "GE",
@@ -702,8 +666,7 @@
    "mentioned_by": [],
    "note": "US large cap",
    "group": "us",
-   "source": "yahoo",
-   "stale": true
+   "source": "yahoo"
   },
   {
    "ticker": "GILD",
@@ -721,8 +684,7 @@
    "mentioned_by": [],
    "note": "US large cap",
    "group": "us",
-   "source": "yahoo",
-   "stale": true
+   "source": "yahoo"
   },
   {
    "ticker": "GLD",
@@ -740,8 +702,7 @@
    "mentioned_by": [],
    "note": "Gold ETF",
    "group": "etf",
-   "source": "yahoo",
-   "stale": true
+   "source": "yahoo"
   },
   {
    "ticker": "GOOGL",
@@ -759,8 +720,7 @@
    "mentioned_by": [],
    "note": "US large cap",
    "group": "us",
-   "source": "yahoo",
-   "stale": true
+   "source": "yahoo"
   },
   {
    "ticker": "GS",
@@ -778,8 +738,7 @@
    "mentioned_by": [],
    "note": "US large cap",
    "group": "us",
-   "source": "yahoo",
-   "stale": true
+   "source": "yahoo"
   },
   {
    "ticker": "HD",
@@ -797,8 +756,7 @@
    "mentioned_by": [],
    "note": "US large cap",
    "group": "us",
-   "source": "yahoo",
-   "stale": true
+   "source": "yahoo"
   },
   {
    "ticker": "HM-B.ST",
@@ -816,8 +774,7 @@
    "mentioned_by": [],
    "note": "Nordic large cap",
    "group": "nordic",
-   "source": "yahoo",
-   "stale": true
+   "source": "yahoo"
   },
   {
    "ticker": "HON",
@@ -835,8 +792,7 @@
    "mentioned_by": [],
    "note": "US large cap",
    "group": "us",
-   "source": "yahoo",
-   "stale": true
+   "source": "yahoo"
   },
   {
    "ticker": "IBM",
@@ -854,8 +810,7 @@
    "mentioned_by": [],
    "note": "US large cap",
    "group": "us",
-   "source": "yahoo",
-   "stale": true
+   "source": "yahoo"
   },
   {
    "ticker": "IGLN.L",
@@ -1008,7 +963,7 @@
    "price": 494.15,
    "currency": "USD",
    "price_date": "2026-12-18",
-   "week52_low": 417.19,
+   "week52_low": 420.53,
    "week52_high": 548.2,
    "pct_from_52w_high": -9.86,
    "high_5y": 548.2,
@@ -1044,7 +999,7 @@
    "price": 601.16,
    "currency": "USD",
    "price_date": "2026-12-18",
-   "week52_low": 464.88,
+   "week52_low": 474.96,
    "week52_high": 692.0,
    "pct_from_52w_high": -13.13,
    "high_5y": 692.0,
@@ -1170,7 +1125,7 @@
    "price": 136.02,
    "currency": "USD",
    "price_date": "2026-12-18",
-   "week52_low": 100.11,
+   "week52_low": 100.4,
    "week52_high": 156.92,
    "pct_from_52w_high": -13.32,
    "high_5y": 156.92,
@@ -1224,7 +1179,7 @@
    "price": 806.37,
    "currency": "USD",
    "price_date": "2026-12-18",
-   "week52_low": 251.75,
+   "week52_low": 268.29,
    "week52_high": 1255.0,
    "pct_from_52w_high": -35.75,
    "high_5y": 1255.0,
@@ -1378,8 +1333,7 @@
    "mentioned_by": [],
    "note": "Nordic large cap",
    "group": "nordic",
-   "source": "yahoo",
-   "stale": true
+   "source": "yahoo"
   },
   {
    "ticker": "PEP",
@@ -1397,8 +1351,7 @@
    "mentioned_by": [],
    "note": "US large cap",
    "group": "us",
-   "source": "yahoo",
-   "stale": true
+   "source": "yahoo"
   },
   {
    "ticker": "PFE",
@@ -1416,8 +1369,7 @@
    "mentioned_by": [],
    "note": "US large cap",
    "group": "us",
-   "source": "yahoo",
-   "stale": true
+   "source": "yahoo"
   },
   {
    "ticker": "PG",
@@ -1435,8 +1387,7 @@
    "mentioned_by": [],
    "note": "US large cap",
    "group": "us",
-   "source": "yahoo",
-   "stale": true
+   "source": "yahoo"
   },
   {
    "ticker": "PLTR",
@@ -1455,8 +1406,7 @@
    "note": "US large cap",
    "group": "us",
    "limited_history": true,
-   "source": "yahoo",
-   "stale": true
+   "source": "yahoo"
   },
   {
    "ticker": "PYPL",
@@ -1474,8 +1424,7 @@
    "mentioned_by": [],
    "note": "US large cap",
    "group": "us",
-   "source": "yahoo",
-   "stale": true
+   "source": "yahoo"
   },
   {
    "ticker": "QCOM",
@@ -1493,8 +1442,7 @@
    "mentioned_by": [],
    "note": "US large cap",
    "group": "us",
-   "source": "yahoo",
-   "stale": true
+   "source": "yahoo"
   },
   {
    "ticker": "QQQ",
@@ -1512,8 +1460,7 @@
    "mentioned_by": [],
    "note": "Nasdaq-100 ETF",
    "group": "etf",
-   "source": "yahoo",
-   "stale": true
+   "source": "yahoo"
   },
   {
    "ticker": "RTX",
@@ -1531,8 +1478,7 @@
    "mentioned_by": [],
    "note": "US large cap",
    "group": "us",
-   "source": "yahoo",
-   "stale": true
+   "source": "yahoo"
   },
   {
    "ticker": "SBUX",
@@ -1550,8 +1496,7 @@
    "mentioned_by": [],
    "note": "US large cap",
    "group": "us",
-   "source": "yahoo",
-   "stale": true
+   "source": "yahoo"
   },
   {
    "ticker": "SLV",
@@ -1569,8 +1514,7 @@
    "mentioned_by": [],
    "note": "ETF: Silver ETF",
    "group": "etf",
-   "source": "yahoo",
-   "stale": true
+   "source": "yahoo"
   },
   {
    "ticker": "SPY",
@@ -1588,8 +1532,7 @@
    "mentioned_by": [],
    "note": "S&P 500 ETF",
    "group": "etf",
-   "source": "yahoo",
-   "stale": true
+   "source": "yahoo"
   },
   {
    "ticker": "SXRV.DE",
@@ -1607,8 +1550,7 @@
    "mentioned_by": [],
    "note": "UCITS ETF, UNVERIFIED symbol. Nasdaq-100 | fallback EQQQ.L",
    "group": "ucits",
-   "source": "yahoo",
-   "stale": true
+   "source": "yahoo"
   },
   {
    "ticker": "TLT",
@@ -1626,8 +1568,7 @@
    "mentioned_by": [],
    "note": "20+ year US Treasury ETF",
    "group": "etf",
-   "source": "yahoo",
-   "stale": true
+   "source": "yahoo"
   },
   {
    "ticker": "TMO",
@@ -1645,8 +1586,7 @@
    "mentioned_by": [],
    "note": "US large cap",
    "group": "us",
-   "source": "yahoo",
-   "stale": true
+   "source": "yahoo"
   },
   {
    "ticker": "TSLA",
@@ -1781,7 +1721,7 @@
    "price": 64.67,
    "currency": "USD",
    "price_date": "2026-12-18",
-   "week52_low": 61.67,
+   "week52_low": 61.68,
    "week52_high": 74.04,
    "pct_from_52w_high": -12.66,
    "high_5y": 74.04,
@@ -2069,7 +2009,7 @@
    "price": 154.31,
    "currency": "USD",
    "price_date": "2026-12-18",
-   "week52_low": 115.96,
+   "week52_low": 117.34,
    "week52_high": 188.5,
    "pct_from_52w_high": -18.14,
    "high_5y": 188.5,
