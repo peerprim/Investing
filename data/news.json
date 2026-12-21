@@ -1,6 +1,110 @@
 {
- "updated_at": "2026-12-20T15:27:33Z",
+ "updated_at": "2026-12-21T05:45:09Z",
  "items": [
+  {
+   "id": "4946bfb8fb3f80d6",
+   "title": "Rubio confirms U.S. is not close to resolving Iran war as attacks in Hormuz continue",
+   "url": "https://www.cnbc.com/2026/12/21/us-iran-war-trump-hormuz-rubio.html",
+   "source": "CNBC top news",
+   "published": "2026-12-21T05:04:04Z",
+   "category": "markets"
+  },
+  {
+   "id": "b5613691af47b5a3",
+   "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+   "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+   "source": "MarketWatch top stories",
+   "published": "2026-12-21T04:30:00Z",
+   "category": "markets"
+  },
+  {
+   "id": "4718b098506672bb",
+   "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
+   "url": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
+   "source": "MarketWatch top stories",
+   "published": "2026-12-21T04:15:00Z",
+   "category": "markets"
+  },
+  {
+   "id": "fe9a1a9022395204",
+   "title": "OpenAI agents go rogue in bizarre incident that raises the question: What if AI puts its goals ahead of ours?",
+   "url": "https://www.marketwatch.com/story/openai-agents-go-rogue-in-bizarre-incident-that-raises-the-question-what-if-ai-puts-its-goals-ahead-of-ours-e0546bdc?mod=mw_rss_topstories",
+   "source": "MarketWatch top stories",
+   "published": "2026-12-21T04:11:00Z",
+   "category": "markets"
+  },
+  {
+   "id": "80bfa62f07a1b0d8",
+   "title": "Nvidia customer Megaspeed could face further action in Singapore",
+   "url": "https://www.cnbc.com/2026/12/21/nvidia-megaspeed-action-singapore.html",
+   "source": "CNBC top news",
+   "published": "2026-12-21T03:38:01Z",
+   "category": "markets"
+  },
+  {
+   "id": "8e1136a2b6489800",
+   "title": "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding",
+   "url": "https://www.cnbc.com/2026/12/21/openai-shuts-agents-daughter-wedding.html",
+   "source": "CNBC top news",
+   "published": "2026-12-21T01:35:58Z",
+   "category": "markets"
+  },
+  {
+   "id": "3b229f6c73841efc",
+   "title": "Ignore death crosses and other nonsense — signs of market resilience are everywhere",
+   "url": "https://www.cnbc.com/investingclub/2026/12/20/cramer-ignore-death-crosses-other-nonsense-for-signs-of-market-grit.html",
+   "source": "CNBC top news",
+   "published": "2026-12-20T23:45:53Z",
+   "category": "markets"
+  },
+  {
+   "id": "9de37dbeb2189529",
+   "title": "SpaceX aborts Starship test flight due to fuel leak",
+   "url": "https://www.cnbc.com/2026/12/20/spacex-elon-musk-starship-test-flight.html",
+   "source": "CNBC top news",
+   "published": "2026-12-20T22:39:30Z",
+   "category": "markets"
+  },
+  {
+   "id": "4c2dbfcacf0b45b9",
+   "title": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
+   "url": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
+   "source": "CNBC top news",
+   "published": "2026-12-20T20:06:14Z",
+   "category": "markets"
+  },
+  {
+   "id": "eeec5d9c85561149",
+   "title": "Anthropic to block Claude from being used to pretrain new AI models",
+   "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+   "source": "CNBC top news",
+   "published": "2026-12-20T19:30:58Z",
+   "category": "markets"
+  },
+  {
+   "id": "2d9a1920e183d9aa",
+   "title": "3 big things we're watching in the holiday-shortened trading week ahead",
+   "url": "https://www.cnbc.com/investingclub/2026/12/20/3-big-things-were-watching-in-the-holiday-shortened-trading-week-ahead.html",
+   "source": "CNBC top news",
+   "published": "2026-12-20T18:18:35Z",
+   "category": "markets"
+  },
+  {
+   "id": "060f879c6ad7a91e",
+   "title": "'Dunesday' shattered domestic box office records but didn't live up to analysts' lofty expectations",
+   "url": "https://www.cnbc.com/2026/12/20/dunesday-shatters-box-office-records-best-weekend-ever.html",
+   "source": "CNBC top news",
+   "published": "2026-12-20T18:18:29Z",
+   "category": "markets"
+  },
+  {
+   "id": "42e8b23bae4eac33",
+   "title": "I retired at 40 and felt like I lost my identity—the cure was returning to what I loved at 16",
+   "url": "https://www.cnbc.com/make-it/2026/12/20/early-retirement-40-rediscovering-teenage-passions.html",
+   "source": "CNBC top news",
+   "published": "2026-12-20T16:30:02Z",
+   "category": "markets"
+  },
   {
    "id": "c6550a3729ec0bd6",
    "title": "How Micron morphed into one of America’s biggest moneymakers — in three charts",
@@ -42,14 +146,6 @@
    "category": "markets"
   },
   {
-   "id": "b5613691af47b5a3",
-   "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
-   "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-   "source": "MarketWatch top stories",
-   "published": "2026-12-20T13:30:00Z",
-   "category": "markets"
-  },
-  {
    "id": "637404de12c4f565",
    "title": "Iran-backed Houthis strike Jeddah gas company, Saudi-led coalition says",
    "url": "https://www.cnbc.com/2026/12/20/houthis-strike-saudi-gas-company.html",
@@ -87,14 +183,6 @@
    "url": "https://www.cnbc.com/make-it/2026/12/20/ai-toys-kids-child-development.html",
    "source": "CNBC top news",
    "published": "2026-12-20T13:00:01Z",
-   "category": "markets"
-  },
-  {
-   "id": "4718b098506672bb",
-   "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
-   "url": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
-   "source": "MarketWatch top stories",
-   "published": "2026-12-20T13:00:00Z",
    "category": "markets"
   },
   {
@@ -1111,94 +1199,6 @@
    "url": "https://www.marketwatch.com/story/rand-pauls-new-proposal-no-social-security-for-the-children-of-rich-people-a6220556?mod=mw_rss_topstories",
    "source": "MarketWatch top stories",
    "published": "2026-12-17T14:43:00Z",
-   "category": "markets"
-  },
-  {
-   "id": "e746b0bcc7e97648",
-   "title": "The soup aisle is getting a makeover thanks to America’s unyielding quest for protein",
-   "url": "https://www.marketwatch.com/story/the-soup-aisle-is-getting-a-makeover-thanks-to-americas-unyielding-quest-for-protein-0d2a4f1a?mod=mw_rss_topstories",
-   "source": "MarketWatch top stories",
-   "published": "2026-12-17T14:31:00Z",
-   "category": "markets"
-  },
-  {
-   "id": "92f448c477cdf2fd",
-   "title": "JPMorgan's bankers for the ultra rich are getting a small army of AI agents",
-   "url": "https://www.cnbc.com/2026/12/17/jpmorgan-wealth-management-ai-agents.html",
-   "source": "CNBC top news",
-   "published": "2026-12-17T14:30:01Z",
-   "category": "markets"
-  },
-  {
-   "id": "d38a4fe15d031820",
-   "title": "Missed RMDs cost Americans over $1 billion a year. Here’s an easy fix.",
-   "url": "https://www.marketwatch.com/story/missed-rmds-cost-americans-over-1-billion-a-year-heres-an-easy-fix-9b3afca5?mod=mw_rss_topstories",
-   "source": "MarketWatch top stories",
-   "published": "2026-12-17T14:27:00Z",
-   "category": "markets"
-  },
-  {
-   "id": "a3052a68e10acef2",
-   "title": "SpaceX shares could reach Trump Accounts Tuesday, Musk says",
-   "url": "https://www.cnbc.com/2026/12/17/trump-accounts-spacex-shares.html",
-   "source": "CNBC top news",
-   "published": "2026-12-17T14:25:44Z",
-   "category": "markets"
-  },
-  {
-   "id": "61cfdccbcb60e681",
-   "title": "The VIP events topping the calendar for the ultra-wealthy in 2027",
-   "url": "https://www.cnbc.com/2026/12/17/the-vip-events-topping-the-calendar-for-the-ultra-wealthy-in-2027.html",
-   "source": "CNBC top news",
-   "published": "2026-12-17T14:11:33Z",
-   "category": "markets"
-  },
-  {
-   "id": "339103b8e61d167e",
-   "title": "The two months that could shape Jensen Huang’s future at Nvidia. Here’s why Lutnick’s testimony matters.",
-   "url": "https://www.marketwatch.com/story/the-two-months-that-could-shape-jensen-huangs-future-at-nvidia-heres-why-lutnicks-testimony-matters-edbdfa92?mod=mw_rss_topstories",
-   "source": "MarketWatch top stories",
-   "published": "2026-12-17T14:09:00Z",
-   "category": "markets"
-  },
-  {
-   "id": "1eafbef02426453c",
-   "title": "Proptech funding falls in 2026, but construction is a clear winner",
-   "url": "https://www.cnbc.com/2026/12/17/proptech-funding-falls-in-2026-but-construction-is-a-clear-winner.html",
-   "source": "CNBC top news",
-   "published": "2026-12-17T14:04:29Z",
-   "category": "markets"
-  },
-  {
-   "id": "1a70ad778fbcd54a",
-   "title": "Jim Cramer's top 10 things to watch in the stock market Thursday",
-   "url": "https://www.cnbc.com/investingclub/2026/12/17/jim-cramers-top-10-things-to-watch-in-the-stock-market-thursday.html",
-   "source": "CNBC top news",
-   "published": "2026-12-17T14:04:01Z",
-   "category": "markets"
-  },
-  {
-   "id": "0e2da7c805986b43",
-   "title": "Christine Lagarde, Boris Vujčić: Monetary policy statement (with Q&A)",
-   "url": "https://www.ecb.europa.eu//press/press_conference/monetary-policy-statement/2026/html/ecb.is261217~6ec8abb070.en.html",
-   "source": "ECB press",
-   "published": "2026-12-17T14:00:00Z",
-   "category": "central bank"
-  },
-  {
-   "id": "da3c8056a7cf3465",
-   "title": "Up-and-coming cybersecurity companies may get edge in battle against AI-driven cyberattacks. Here's why",
-   "url": "https://www.cnbc.com/2026/12/17/ai-cyberattacks-up-and-coming-cybersecurity-firms-may-help-win-fight.html",
-   "source": "CNBC top news",
-   "published": "2026-12-17T13:51:23Z",
-   "category": "markets"
-  },
-  {
-   "id": "7d8e6263ba28bd39",
-   "title": "Senate passes bill banning Chinese automakers in U.S. until at least 2042",
-   "url": "https://www.cnbc.com/2026/12/16/connected-vehicle-security-act-china-cars.html",
-   "source": "CNBC top news",
-   "published": "2026-12-17T13:22:18Z",
    "category": "markets"
   }
  ]

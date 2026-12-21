@@ -1,6 +1,13 @@
 {
- "updated_at": "2026-12-20T15:27:33Z",
+ "updated_at": "2026-12-21T05:45:09Z",
  "snapshots": [
+  {
+   "date": "2026-12-21",
+   "file": "data/archive/2026-12-21.json",
+   "sp500": 7196.6,
+   "dgs10": 4.99,
+   "news_count": 150
+  },
   {
    "date": "2026-12-20",
    "file": "data/archive/2026-12-20.json",
