@@ -1,48 +1,40 @@
 {
- "updated_at": "2026-12-21T15:30:28Z",
+ "updated_at": "2026-12-21T23:03:24Z",
  "kpis": {
   "sp500": {
-   "value": 7196.6,
-   "date": "2026-12-17",
-   "ytd_pct": 5.13,
+   "value": 7301.33,
+   "date": "2026-12-18",
+   "ytd_pct": 6.66,
    "ytd_label": "price return since last year-end close",
-   "prev_close": 6974.08,
-   "stale": true
+   "prev_close": 7196.6
   },
   "dgs10": {
-   "value": 4.99,
-   "date": "2026-12-17"
+   "value": 4.98,
+   "date": "2026-12-18"
   },
   "fedfunds": {
    "value": 3.88,
-   "date": "2026-11-01",
-   "stale": true
+   "date": "2026-11-01"
   },
   "unrate": {
    "value": 4.0,
-   "date": "2026-11-01",
-   "stale": true
+   "date": "2026-11-01"
   },
   "vix": {
    "value": 17.39,
    "date": "2026-12-18"
   },
   "curve_10y2y": {
-   "value": 0.17,
-   "date": "2026-12-18"
+   "value": 0.16,
+   "date": "2026-12-21"
   },
   "cpi_yoy": {
    "value": 3.68,
-   "date": "2026-11-01",
-   "stale": true
+   "date": "2026-11-01"
   }
  },
  "series": {
   "sp500": [
-   [
-    "2025-12-05",
-    6870.4
-   ],
    [
     "2025-12-08",
     6846.51
@@ -1078,13 +1070,13 @@
    [
     "2026-12-17",
     7196.6
+   ],
+   [
+    "2026-12-18",
+    7301.33
    ]
   ],
   "dgs10": [
-   [
-    "2025-12-04",
-    4.11
-   ],
    [
     "2025-12-05",
     4.14
@@ -2120,6 +2112,10 @@
    [
     "2026-12-17",
     4.99
+   ],
+   [
+    "2026-12-18",
+    4.98
    ]
   ],
   "vix": [
@@ -3166,10 +3162,6 @@
   ],
   "curve_10y2y": [
    [
-    "2025-12-05",
-    0.58
-   ],
-   [
     "2025-12-08",
     0.6
    ],
@@ -4204,6 +4196,10 @@
    [
     "2026-12-18",
     0.17
+   ],
+   [
+    "2026-12-21",
+    0.16
    ]
   ]
  },
@@ -4246,10 +4242,6 @@
   }
  ],
  "errors": [
-  "fred:CPIAUCNS: HTTPError: HTTP Error 403: Forbidden",
-  "fred:FEDFUNDS: HTTPError: HTTP Error 403: Forbidden",
-  "fred:SP500: HTTPError: HTTP Error 403: Forbidden",
-  "fred:UNRATE: HTTPError: HTTP Error 403: Forbidden",
   "news:Yahoo Finance news: HTTPError: HTTP Error 404: Not Found"
  ]
 }
