@@ -1,12 +1,20 @@
 {
- "updated_at": "2026-12-22T15:54:52Z",
+ "updated_at": "2026-12-22T21:29:43Z",
  "items": [
   {
-   "id": "cdf16b51bf20d1fe",
-   "title": "Chip stocks fall after House passes bill tightening AI export controls",
-   "url": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
+   "id": "b7762d739a0ed4b1",
+   "title": "Israel's Eisenkot lands in Florida for first meeting with Trump",
+   "url": "https://www.cnbc.com/2026/12/22/israel-eisenkot-trump.html",
    "source": "CNBC top news",
-   "published": "2026-12-22T15:51:46Z",
+   "published": "2026-12-22T21:22:48Z",
+   "category": "markets"
+  },
+  {
+   "id": "3751954a4430b8c7",
+   "title": "SpaceX recovers Starship’s booster and spacecraft for the first time in test flight",
+   "url": "https://www.cnbc.com/2026/12/22/spacex-wraps-starship-test-flight-with-recovery-of-booster-and-rocket.html",
+   "source": "CNBC top news",
+   "published": "2026-12-22T21:20:44Z",
    "category": "markets"
   },
   {
@@ -14,7 +22,23 @@
    "title": "Comcast co-CEO Brian Roberts to sell Versant stake to investor Len Blavatnik",
    "url": "https://www.cnbc.com/2026/12/22/comcast-brian-roberts-versant-stake-len-blavatnik.html",
    "source": "CNBC top news",
-   "published": "2026-12-22T15:46:19Z",
+   "published": "2026-12-22T21:19:22Z",
+   "category": "markets"
+  },
+  {
+   "id": "fdc10084248147db",
+   "title": "What happens if Jensen Huang gets ‘hit by a bus’? Nvidia now has a partial answer on succession.",
+   "url": "https://www.marketwatch.com/story/what-happens-if-jensen-huang-gets-hit-by-a-bus-nvidia-now-has-a-partial-answer-on-succession-0938d70b?mod=mw_rss_topstories",
+   "source": "MarketWatch top stories",
+   "published": "2026-12-22T21:18:00Z",
+   "category": "markets"
+  },
+  {
+   "id": "a92018f0008738a1",
+   "title": "Nvidia credit rating cut by S&P on potential export violations and lack of executive oversight",
+   "url": "https://www.cnbc.com/2026/12/22/nvidia-nvda-downgrade.html",
+   "source": "CNBC top news",
+   "published": "2026-12-22T21:06:10Z",
    "category": "markets"
   },
   {
@@ -22,15 +46,183 @@
    "title": "10-year yield remains above 5% as investors look ahead to a key inflation gauge",
    "url": "https://www.cnbc.com/2026/12/22/us-treasury-yields-investors-key-inflation-gauge.html",
    "source": "CNBC top news",
-   "published": "2026-12-22T15:37:27Z",
+   "published": "2026-12-22T21:02:42Z",
+   "category": "markets"
+  },
+  {
+   "id": "f0c5592b8e9c1fcd",
+   "title": "My friend of 35 years is obsessed with other people’s mortgages and homes. Should I end the friendship?",
+   "url": "https://www.marketwatch.com/story/my-friend-of-35-years-is-obsessed-with-other-peoples-mortgages-and-house-values-is-it-time-to-end-the-friendship-403157cf?mod=mw_rss_topstories",
+   "source": "MarketWatch top stories",
+   "published": "2026-12-22T21:00:00Z",
+   "category": "markets"
+  },
+  {
+   "id": "b5613691af47b5a3",
+   "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+   "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+   "source": "MarketWatch top stories",
+   "published": "2026-12-22T21:00:00Z",
+   "category": "markets"
+  },
+  {
+   "id": "aa10b7a82b7d3164",
+   "title": "SpaceX achieves its ‘holy grail’ — and Wall Street should pay attention",
+   "url": "https://www.marketwatch.com/story/spacex-achieves-its-holy-grail-and-wall-street-should-pay-attention-cdfa384f?mod=mw_rss_topstories",
+   "source": "MarketWatch top stories",
+   "published": "2026-12-22T21:00:00Z",
+   "category": "markets"
+  },
+  {
+   "id": "d532919df87334ef",
+   "title": "This Nvidia ETF is up about 40% in the quarter. Think twice before you hop in",
+   "url": "https://www.cnbc.com/2026/12/22/nvidia-inverse-etf-performance-and-risks.html",
+   "source": "CNBC top news",
+   "published": "2026-12-22T20:56:26Z",
    "category": "markets"
   },
   {
    "id": "eec545d8b845ed22",
-   "title": "‘She has no plans for marriage’: My daughter, 39, earns $115,000, lives rent-free — but only has $30,000 for retirement. What should she do?",
+   "title": "My daughter, 39, earns $115,000, lives rent-free — and has $30,000 for retirement. Is it too late to catch up?",
    "url": "https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories",
    "source": "MarketWatch top stories",
-   "published": "2026-12-22T15:31:00Z",
+   "published": "2026-12-22T20:45:00Z",
+   "category": "markets"
+  },
+  {
+   "id": "adce759a6afc6bb7",
+   "title": "Moderna is leading the S&P 500 this year. Here’s what next for its personalized cancer vaccine.",
+   "url": "https://www.marketwatch.com/story/moderna-is-this-years-top-stock-heres-what-next-for-its-personalized-cancer-vaccine-08fabd3c?mod=mw_rss_topstories",
+   "source": "MarketWatch top stories",
+   "published": "2026-12-22T20:19:00Z",
+   "category": "markets"
+  },
+  {
+   "id": "f31e30000357ef49",
+   "title": "The S&P 500's biggest winner this year isn't an AI name. How to trade it from here",
+   "url": "https://www.cnbc.com/2026/12/22/the-sp-500s-biggest-winner-this-year-isnt-an-ai-name-how-to-trade-it-from-here.html",
+   "source": "CNBC top news",
+   "published": "2026-12-22T20:17:23Z",
+   "category": "markets"
+  },
+  {
+   "id": "75411f0aaf5761c4",
+   "title": "Starbucks is once again betting on its social media buzz to draw consumers in",
+   "url": "https://www.cnbc.com/investingclub/2026/12/22/starbucks-viral-drinks-app-turnaround.html",
+   "source": "CNBC top news",
+   "published": "2026-12-22T20:15:02Z",
+   "category": "markets"
+  },
+  {
+   "id": "30ea12b7238be85f",
+   "title": "It’s a buyer’s market for condos in much of the U.S.—even in cities with housing shortages",
+   "url": "https://www.cnbc.com/make-it/2026/12/22/why-the-us-condo-market-favors-buyers.html",
+   "source": "CNBC top news",
+   "published": "2026-12-22T19:55:42Z",
+   "category": "markets"
+  },
+  {
+   "id": "d03fdc5c998cec2f",
+   "title": "‘The house feels hostile as we age’: We spent $35,000 making our ‘forever’ home safe for our retirement",
+   "url": "https://www.marketwatch.com/story/the-house-feels-hostile-as-we-age-we-spent-35-000-making-our-forever-home-safe-for-our-retirement-dc9fb13f?mod=mw_rss_topstories",
+   "source": "MarketWatch top stories",
+   "published": "2026-12-22T19:32:00Z",
+   "category": "markets"
+  },
+  {
+   "id": "b460ca1da0d525e1",
+   "title": "Op-ed: The AI chip exports bill threat most likely to trigger Chinese retaliation",
+   "url": "https://www.cnbc.com/2026/12/22/chip-export-controls-china.html",
+   "source": "CNBC top news",
+   "published": "2026-12-22T19:14:27Z",
+   "category": "markets"
+  },
+  {
+   "id": "fcc21ad306ef4e6d",
+   "title": "‘Jarring’ new forecast shows Social Security’s insolvency arriving even earlier in 2032, with deeper cuts",
+   "url": "https://www.marketwatch.com/story/social-security-could-run-out-of-money-sooner-than-expected-heres-how-much-your-monthly-check-could-get-cut-75aefee5?mod=mw_rss_topstories",
+   "source": "MarketWatch top stories",
+   "published": "2026-12-22T19:13:00Z",
+   "category": "markets"
+  },
+  {
+   "id": "761f9a4335bfcb9c",
+   "title": "Senate Democrat calls Hegseth to testify before Congress on Iran war",
+   "url": "https://www.cnbc.com/2026/12/22/senate-democrat-hegseth-testify-iran-war.html",
+   "source": "CNBC top news",
+   "published": "2026-12-22T18:44:50Z",
+   "category": "markets"
+  },
+  {
+   "id": "85b81e002e062205",
+   "title": "3 undervalued dividend stocks where mergers or spinoffs could pay off for investors",
+   "url": "https://www.marketwatch.com/story/3-undervalued-dividend-stocks-where-mergers-or-spinoffs-could-pay-off-for-investors-f77c7360?mod=mw_rss_topstories",
+   "source": "MarketWatch top stories",
+   "published": "2026-12-22T18:21:00Z",
+   "category": "markets"
+  },
+  {
+   "id": "d141bbc34ad43673",
+   "title": "IRS, Treasury limit tax credit refunds for some immigrants. Up to 700,000 filers could be affected",
+   "url": "https://www.cnbc.com/2026/12/22/irs-treasury-cuts-tax-credits-immigrants.html",
+   "source": "CNBC top news",
+   "published": "2026-12-22T18:18:48Z",
+   "category": "markets"
+  },
+  {
+   "id": "389c9d3140bb653f",
+   "title": "Nvidia and other chip stocks slide after the Match Act passes. China’s next move is the big question.",
+   "url": "https://www.marketwatch.com/story/nvidia-and-asml-stock-fall-after-congress-passes-the-match-act-why-beijing-may-hold-its-fire-e17ea024?mod=mw_rss_topstories",
+   "source": "MarketWatch top stories",
+   "published": "2026-12-22T18:10:00Z",
+   "category": "markets"
+  },
+  {
+   "id": "5e52510a4d420c9e",
+   "title": "Inside the Nordics’ ‘total defense’ model, as the rest of the world takes notice",
+   "url": "https://www.cnbc.com/2026/12/22/nordics-total-defense-cyberattacks-hybrid-warfare.html",
+   "source": "CNBC top news",
+   "published": "2026-12-22T17:22:19Z",
+   "category": "markets"
+  },
+  {
+   "id": "13702514411afd78",
+   "title": "Kevin Durant lawyer says Nike ‘will have to answer’ for terminating NBA star’s lifetime contract",
+   "url": "https://www.cnbc.com/2026/12/22/kevin-durant-lawyer-lifetime-contract-terminated.html",
+   "source": "CNBC top news",
+   "published": "2026-12-22T17:03:30Z",
+   "category": "markets"
+  },
+  {
+   "id": "0005ae7e395b156b",
+   "title": "30-year-old helped grow his father’s Mexican ice pop company into a $2 million-a-year business",
+   "url": "https://www.cnbc.com/make-it/2026/12/22/father-and-son-ice-pop-company-brings-in-over-2-million-annually.html",
+   "source": "CNBC top news",
+   "published": "2026-12-22T16:54:39Z",
+   "category": "markets"
+  },
+  {
+   "id": "0d16b0fff0122449",
+   "title": "Trump touts SpaceX stock gift. How Trump Accounts compare with 529s and custodial accounts",
+   "url": "https://www.cnbc.com/2026/12/22/trump-accounts-529-plans-custodial-accounts-year-end-gifts.html",
+   "source": "CNBC top news",
+   "published": "2026-12-22T16:46:50Z",
+   "category": "markets"
+  },
+  {
+   "id": "6fd435539b5cda51",
+   "title": "SAP looks to catch up in AI with Pigment deal. Source puts price at $3 billion",
+   "url": "https://www.cnbc.com/2026/12/22/sap-agrees-to-buy-ai-business-planning-startup-pigment.html",
+   "source": "CNBC top news",
+   "published": "2026-12-22T16:32:32Z",
+   "category": "markets"
+  },
+  {
+   "id": "cdf16b51bf20d1fe",
+   "title": "Chip stocks fall after House passes bill tightening AI export controls",
+   "url": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
+   "source": "CNBC top news",
+   "published": "2026-12-22T15:51:46Z",
    "category": "markets"
   },
   {
@@ -82,22 +274,6 @@
    "category": "markets"
   },
   {
-   "id": "f0c5592b8e9c1fcd",
-   "title": "My friend of 35 years is obsessed with other people’s mortgages and house prices. Should I end the friendship?",
-   "url": "https://www.marketwatch.com/story/my-friend-of-35-years-is-obsessed-with-other-peoples-mortgages-and-house-values-is-it-time-to-end-the-friendship-403157cf?mod=mw_rss_topstories",
-   "source": "MarketWatch top stories",
-   "published": "2026-12-22T14:45:00Z",
-   "category": "markets"
-  },
-  {
-   "id": "b5613691af47b5a3",
-   "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
-   "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-   "source": "MarketWatch top stories",
-   "published": "2026-12-22T14:45:00Z",
-   "category": "markets"
-  },
-  {
    "id": "5ee046d1d890d0b9",
    "title": "You could have over $400 in unused perks hiding in your subscriptions",
    "url": "https://www.marketwatch.com/story/you-could-have-over-400-in-unused-perks-hiding-in-your-subscriptions-0ad86fa0?mod=mw_rss_topstories",
@@ -119,14 +295,6 @@
    "url": "https://www.marketwatch.com/story/how-dells-stock-defied-the-doubters-to-become-one-of-the-s-p-500s-biggest-winners-this-year-aab24a51?mod=mw_rss_topstories",
    "source": "MarketWatch top stories",
    "published": "2026-12-22T14:00:00Z",
-   "category": "markets"
-  },
-  {
-   "id": "d03fdc5c998cec2f",
-   "title": "‘The house feels hostile as we age’: We spent $35,000 making our ‘forever’ home safe for our retirement",
-   "url": "https://www.marketwatch.com/story/the-house-feels-hostile-as-we-age-we-spent-35-000-making-our-forever-home-safe-for-our-retirement-dc9fb13f?mod=mw_rss_topstories",
-   "source": "MarketWatch top stories",
-   "published": "2026-12-22T13:55:00Z",
    "category": "markets"
   },
   {
@@ -159,22 +327,6 @@
    "url": "https://www.cnbc.com/2026/12/21/timothee-chalamet-snl-ai-guardrails-schumer-warren.html",
    "source": "CNBC top news",
    "published": "2026-12-22T12:36:52Z",
-   "category": "markets"
-  },
-  {
-   "id": "5e52510a4d420c9e",
-   "title": "Inside the Nordics’ ‘total defense’ model, as the rest of the world takes notice",
-   "url": "https://www.cnbc.com/2026/12/22/nordics-total-defense-cyberattacks-hybrid-warfare.html",
-   "source": "CNBC top news",
-   "published": "2026-12-22T09:23:27Z",
-   "category": "markets"
-  },
-  {
-   "id": "6fd435539b5cda51",
-   "title": "SAP looks to catch up in AI with Pigment deal. Source puts price at $3 billion",
-   "url": "https://www.cnbc.com/2026/12/22/sap-agrees-to-buy-ai-business-planning-startup-pigment.html",
-   "source": "CNBC top news",
-   "published": "2026-12-22T08:03:00Z",
    "category": "markets"
   },
   {
@@ -1047,158 +1199,6 @@
    "url": "https://www.marketwatch.com/story/are-you-wealthy-for-your-age-heres-the-net-worth-that-puts-you-in-the-top-10-for-your-age-group-f1526928?mod=mw_rss_topstories",
    "source": "MarketWatch top stories",
    "published": "2026-12-18T18:18:00Z",
-   "category": "markets"
-  },
-  {
-   "id": "efdd178828e75109",
-   "title": "Bank stocks appear to be pricing in a recession, setting up a potentially lucrative trade",
-   "url": "https://www.cnbc.com/2026/12/18/bank-stocks-appear-to-be-pricing-in-a-recession-setting-up-a-potentially-lucrative-trade.html",
-   "source": "CNBC top news",
-   "published": "2026-12-18T18:15:23Z",
-   "category": "markets"
-  },
-  {
-   "id": "f49b2b6b19a5f917",
-   "title": "We traveled to Italy on a Social Security budget — and saved hundreds using AI",
-   "url": "https://www.marketwatch.com/story/how-ai-helped-us-plan-a-trip-to-italy-on-our-social-security-budget-and-save-hundreds-of-dollars-e9d73e0d?mod=mw_rss_topstories",
-   "source": "MarketWatch top stories",
-   "published": "2026-12-18T18:14:00Z",
-   "category": "markets"
-  },
-  {
-   "id": "83b8b2ac7caec561",
-   "title": "Why the classic 60/40 portfolio is still doing its job, even when the market gets messy",
-   "url": "https://www.marketwatch.com/story/why-the-classic-60-40-portfolio-is-still-doing-its-job-even-when-the-market-gets-messy-56fd1517?mod=mw_rss_topstories",
-   "source": "MarketWatch top stories",
-   "published": "2026-12-18T17:51:00Z",
-   "category": "markets"
-  },
-  {
-   "id": "739554a912b180f9",
-   "title": "Critics panned ‘Avengers: Doomsday.’ The real test comes after opening weekend",
-   "url": "https://www.cnbc.com/2026/12/18/avengers-doomsday-reviews-opening-weekend-box-office.html",
-   "source": "CNBC top news",
-   "published": "2026-12-18T17:50:23Z",
-   "category": "markets"
-  },
-  {
-   "id": "12af098c26163efe",
-   "title": "Here’s the setup for tech stocks to rally through the end of the year",
-   "url": "https://www.marketwatch.com/story/heres-the-setup-for-tech-stocks-to-rally-through-the-end-of-the-year-910e2cf6?mod=mw_rss_topstories",
-   "source": "MarketWatch top stories",
-   "published": "2026-12-18T17:44:00Z",
-   "category": "markets"
-  },
-  {
-   "id": "21b5efdd529090ee",
-   "title": "The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?",
-   "url": "https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html",
-   "source": "CNBC top news",
-   "published": "2026-12-18T17:11:02Z",
-   "category": "markets"
-  },
-  {
-   "id": "6ac7d9aba091a381",
-   "title": "We're buying again in a market still oversold even after Thursday's incredible rally",
-   "url": "https://www.cnbc.com/investingclub/2026/12/18/were-buying-again-in-a-market-still-oversold-after-thursdays-big-rally.html",
-   "source": "CNBC top news",
-   "published": "2026-12-18T16:59:15Z",
-   "category": "markets"
-  },
-  {
-   "id": "736963399d96cc77",
-   "title": "Darden Restaurants stock rises on Uber Eats partnership, Olive Garden rebound",
-   "url": "https://www.cnbc.com/2026/12/18/darden-restaurants-dri-q2-2027-earnings.html",
-   "source": "CNBC top news",
-   "published": "2026-12-18T15:57:44Z",
-   "category": "markets"
-  },
-  {
-   "id": "d8dc0e9510f4456a",
-   "title": "Family offices butt heads as they try to boost headcount",
-   "url": "https://www.cnbc.com/2026/12/18/family-offices-to-boost-salaries-and-hiring-in-2027-amid-talent-war.html",
-   "source": "CNBC top news",
-   "published": "2026-12-18T15:54:28Z",
-   "category": "markets"
-  },
-  {
-   "id": "0cab2a485ffe4dd6",
-   "title": "Why Micron’s stock is sliding after earnings — and weighing down the broader AI trade",
-   "url": "https://www.marketwatch.com/story/why-microns-stock-is-dropping-after-earnings-and-weighing-down-the-broader-ai-trade-02995046?mod=mw_rss_topstories",
-   "source": "MarketWatch top stories",
-   "published": "2026-12-18T15:51:00Z",
-   "category": "markets"
-  },
-  {
-   "id": "f84802b8f9b5794c",
-   "title": "Inside the intensive training NFL players endure — for second careers in broadcasting",
-   "url": "https://www.cnbc.com/2026/12/18/inside-the-training-nfl-players-endure-for-careers-in-broadcasting.html",
-   "source": "CNBC top news",
-   "published": "2026-12-18T15:41:19Z",
-   "category": "markets"
-  },
-  {
-   "id": "2ac59edcc0d80ce9",
-   "title": "Gen Z and millennials are saving in their 401(k)s earlier than any generation before them. So why are they raiding them?",
-   "url": "https://www.marketwatch.com/story/gen-z-and-millennials-are-saving-in-their-401-k-s-earlier-than-any-generation-before-them-so-why-are-they-raiding-them-ab4a207e?mod=mw_rss_topstories",
-   "source": "MarketWatch top stories",
-   "published": "2026-12-18T15:17:00Z",
-   "category": "markets"
-  },
-  {
-   "id": "e42a25d80b1edf48",
-   "title": "An eerie similarity to 1929 emerges as markets head toward record-breaking options expiry",
-   "url": "https://www.cnbc.com/2026/12/18/an-eerie-similarity-to-1929-emerges-as-markets-head-toward-record-breaking-options-expiry.html",
-   "source": "CNBC top news",
-   "published": "2026-12-18T15:15:23Z",
-   "category": "markets"
-  },
-  {
-   "id": "48e1956086a110ef",
-   "title": "Congress passes bill to fix retirement rules, enhance taxpayer protections. Here's what to know",
-   "url": "https://www.cnbc.com/2026/12/17/secure-2-0-retirement-irs-taxpayer-service-bill.html",
-   "source": "CNBC top news",
-   "published": "2026-12-18T15:08:54Z",
-   "category": "markets"
-  },
-  {
-   "id": "653c84fd3ba4afa4",
-   "title": "Major Economic Indicators Latest Numbers",
-   "url": "https://www.bls.gov/bls/",
-   "source": "BLS latest numbers",
-   "published": "2026-12-18T15:02:04Z",
-   "category": "macro data"
-  },
-  {
-   "id": "be972d9d23e96473",
-   "title": "Anthropic is set to join the Nasdaq-100. The shares should be in demand",
-   "url": "https://www.cnbc.com/2026/12/18/anthropic-is-set-to-join-the-nasdaq-100-the-shares-should-be-in-demand-next-week.html",
-   "source": "CNBC top news",
-   "published": "2026-12-18T15:00:53Z",
-   "category": "markets"
-  },
-  {
-   "id": "425dcdc67da9e022",
-   "title": "If I retire right before Christmas at age 75, do I have to take my RMD immediately?",
-   "url": "https://www.marketwatch.com/story/if-i-retire-right-before-christmas-at-age-75-do-i-have-to-take-my-rmd-immediately-6cc70d07?mod=mw_rss_topstories",
-   "source": "MarketWatch top stories",
-   "published": "2026-12-18T15:00:00Z",
-   "category": "markets"
-  },
-  {
-   "id": "8ed40acd822c8422",
-   "title": "Copper price forecast for 2027: Can the metals market's fading AI trade rally?",
-   "url": "https://www.cnbc.com/2026/12/18/copper-price-forecast.html",
-   "source": "CNBC top news",
-   "published": "2026-12-18T14:32:46Z",
-   "category": "markets"
-  },
-  {
-   "id": "292c04c963953b2a",
-   "title": "Micron’s days of blowout earnings forecasts may be in the past",
-   "url": "https://www.marketwatch.com/story/microns-days-of-blowout-earnings-forecasts-may-be-in-the-past-and-its-stock-is-feeling-the-pressure-b0bd523f?mod=mw_rss_topstories",
-   "source": "MarketWatch top stories",
-   "published": "2026-12-18T14:32:00Z",
    "category": "markets"
   }
  ]
