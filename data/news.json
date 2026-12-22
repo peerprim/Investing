@@ -1,20 +1,108 @@
 {
- "updated_at": "2026-12-21T23:03:24Z",
+ "updated_at": "2026-12-22T06:47:08Z",
  "items": [
+  {
+   "id": "5e52510a4d420c9e",
+   "title": "Inside the Nordics’ ‘total defense’ model, as the rest of the world takes notice",
+   "url": "https://www.cnbc.com/2026/12/22/nordics-total-defense-cyberattacks-hybrid-warfare.html",
+   "source": "CNBC top news",
+   "published": "2026-12-22T06:00:01Z",
+   "category": "markets"
+  },
+  {
+   "id": "dfbd13412c748ad8",
+   "title": "The price of risk: Insurers' 2027 outlook amid hurricanes, war and El Niño",
+   "url": "https://www.cnbc.com/2026/12/22/insurers-outlook-hurricanes-war-el-nino.html",
+   "source": "CNBC top news",
+   "published": "2026-12-22T05:53:00Z",
+   "category": "markets"
+  },
+  {
+   "id": "4718b098506672bb",
+   "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
+   "url": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
+   "source": "MarketWatch top stories",
+   "published": "2026-12-22T05:35:00Z",
+   "category": "markets"
+  },
+  {
+   "id": "ac4a81b12381c9a8",
+   "title": "Trump says Democrats gave Iran a 'Hope Certificate' after Senate defense bill vote",
+   "url": "https://www.cnbc.com/2026/12/22/us-iran-war-trump-defense-bill-hormuz.html",
+   "source": "CNBC top news",
+   "published": "2026-12-22T04:04:18Z",
+   "category": "markets"
+  },
+  {
+   "id": "50fbc366eaa058f5",
+   "title": "Kevin Durant 'shocked and saddened' after Nike terminates lifetime deal",
+   "url": "https://www.cnbc.com/2026/12/21/nike-ends-lifetime-deal-with-kevin-durant-.html",
+   "source": "CNBC top news",
+   "published": "2026-12-22T03:10:35Z",
+   "category": "markets"
+  },
+  {
+   "id": "a0a60adf8ee44120",
+   "title": "Congress passes bill to ban prediction market event contracts on terrorism, death, war and military operations",
+   "url": "https://www.cnbc.com/2026/12/21/congress-passes-first-prediction-market-bill.html",
+   "source": "CNBC top news",
+   "published": "2026-12-22T02:53:49Z",
+   "category": "markets"
+  },
+  {
+   "id": "64960752b7738b31",
+   "title": "China's record-low bond yields are stoking worries of a Japan-style stagnation",
+   "url": "https://www.cnbc.com/2026/12/22/china-bonds-record-low-stagnation-japan.html",
+   "source": "CNBC top news",
+   "published": "2026-12-22T02:48:32Z",
+   "category": "markets"
+  },
+  {
+   "id": "6faff7b8cf3badb5",
+   "title": "Is it fair to ask a family member for a loan right before Christmas?",
+   "url": "https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories",
+   "source": "MarketWatch top stories",
+   "published": "2026-12-22T01:35:00Z",
+   "category": "markets"
+  },
+  {
+   "id": "dbf4e46564c30ba8",
+   "title": "Amazon strikes AI shopping deal with Instinct, ending ban on outside agents",
+   "url": "https://www.cnbc.com/2026/12/21/amazon-instinct-ai-agent.html",
+   "source": "CNBC top news",
+   "published": "2026-12-22T00:32:05Z",
+   "category": "markets"
+  },
+  {
+   "id": "437d1477ae41cd14",
+   "title": "I put $5,000 in a 529 plan for my nephew — his mother then adopted a $1,000 dog. Do I retaliate?",
+   "url": "https://www.marketwatch.com/story/i-almost-blew-a-gasket-i-put-5-000-in-a-529-for-my-nephew-his-mother-then-adopted-a-1-000-dog-do-i-retaliate-c0cb96fb?mod=mw_rss_topstories",
+   "source": "MarketWatch top stories",
+   "published": "2026-12-21T23:45:00Z",
+   "category": "markets"
+  },
+  {
+   "id": "5c24342650222ab2",
+   "title": "Jim Cramer breaks down the catalysts behind Wall Street’s remarkable turnaround",
+   "url": "https://www.cnbc.com/2026/12/21/cramer-breaks-down-catalysts-behind-wall-streets-shocking-turnaround.html",
+   "source": "CNBC top news",
+   "published": "2026-12-21T23:25:01Z",
+   "category": "markets"
+  },
+  {
+   "id": "5f654ea3e8619e48",
+   "title": "SpaceX shares are landing in ‘Trump accounts.’ This is the best way to use that investment.",
+   "url": "https://www.marketwatch.com/story/spacex-shares-are-landing-in-trump-accounts-this-is-the-best-way-to-use-that-investment-a6094c69?mod=mw_rss_topstories",
+   "source": "MarketWatch top stories",
+   "published": "2026-12-21T23:25:00Z",
+   "category": "markets"
+  },
   {
    "id": "bc611a35c4420a51",
    "title": "Buy-now-pay-later may push teens to overspend. Here’s how to prepare them.",
    "url": "https://www.marketwatch.com/story/buy-now-pay-later-is-a-slippery-slope-for-teens-learning-to-use-money-f8f56c24?mod=mw_rss_topstories",
    "source": "MarketWatch top stories",
    "published": "2026-12-21T22:47:00Z",
-   "category": "markets"
-  },
-  {
-   "id": "50fbc366eaa058f5",
-   "title": "Nike ends lifetime deal with Kevin Durant",
-   "url": "https://www.cnbc.com/2026/12/21/nike-ends-lifetime-deal-with-kevin-durant-.html",
-   "source": "CNBC top news",
-   "published": "2026-12-21T22:39:22Z",
    "category": "markets"
   },
   {
@@ -66,14 +154,6 @@
    "category": "markets"
   },
   {
-   "id": "a0a60adf8ee44120",
-   "title": "Congress passes bill to ban prediction market event contracts on terrorism, death, war & military operations",
-   "url": "https://www.cnbc.com/2026/12/21/congress-passes-first-prediction-market-bill.html",
-   "source": "CNBC top news",
-   "published": "2026-12-21T21:13:10Z",
-   "category": "markets"
-  },
-  {
    "id": "61edfb8c4c283d3b",
    "title": "10-year Treasury yield retakes 5%. Here’s why it’s rising before the holidays",
    "url": "https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html",
@@ -104,14 +184,6 @@
    "source": "Federal Reserve press releases",
    "published": "2026-12-21T21:00:00Z",
    "category": "central bank"
-  },
-  {
-   "id": "437d1477ae41cd14",
-   "title": "I put $5,000 in a 529 plan for my nephew — his mother then adopted a $1,000 dog. Do I retaliate?",
-   "url": "https://www.marketwatch.com/story/i-almost-blew-a-gasket-i-put-5-000-in-a-529-for-my-nephew-his-mother-then-adopted-a-1-000-dog-do-i-retaliate-c0cb96fb?mod=mw_rss_topstories",
-   "source": "MarketWatch top stories",
-   "published": "2026-12-21T20:15:00Z",
-   "category": "markets"
   },
   {
    "id": "146c98eb1850e047",
@@ -151,14 +223,6 @@
    "url": "https://www.cnbc.com/2026/12/21/shares-of-this-medical-device-maker-are-cheap-while-earnings-are-improving-how-to-trade-it.html",
    "source": "CNBC top news",
    "published": "2026-12-21T19:52:12Z",
-   "category": "markets"
-  },
-  {
-   "id": "4718b098506672bb",
-   "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
-   "url": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
-   "source": "MarketWatch top stories",
-   "published": "2026-12-21T19:30:00Z",
    "category": "markets"
   },
   {
@@ -215,22 +279,6 @@
    "url": "https://www.cnbc.com/2026/12/21/us-iran-war-trump-hormuz-rubio.html",
    "source": "CNBC top news",
    "published": "2026-12-21T16:02:38Z",
-   "category": "markets"
-  },
-  {
-   "id": "dbf4e46564c30ba8",
-   "title": "Amazon strikes AI shopping deal with Instinct, ending ban on outside agents",
-   "url": "https://www.cnbc.com/2026/12/21/amazon-instinct-ai-agent.html",
-   "source": "CNBC top news",
-   "published": "2026-12-21T15:53:48Z",
-   "category": "markets"
-  },
-  {
-   "id": "6faff7b8cf3badb5",
-   "title": "Is it fair to ask a family member for a loan right before Christmas?",
-   "url": "https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories",
-   "source": "MarketWatch top stories",
-   "published": "2026-12-21T15:27:00Z",
    "category": "markets"
   },
   {
@@ -1151,54 +1199,6 @@
    "url": "https://www.cnbc.com/2026/12/17/schwab-says-thinkorswim-outage-is-due-to-suspicious-activity-found-during-cybersecurity-review.html",
    "source": "CNBC top news",
    "published": "2026-12-18T05:00:52Z",
-   "category": "markets"
-  },
-  {
-   "id": "dcd6a6f306e60bd9",
-   "title": "Japan raises rates to fresh 31-year high as core inflation surges to highest in a year",
-   "url": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
-   "source": "CNBC top news",
-   "published": "2026-12-18T03:58:03Z",
-   "category": "markets"
-  },
-  {
-   "id": "28d937ba02b4ce49",
-   "title": "ExxonMobil invests $14.5 billion in Papua New Guinea as the country eyes Asian energy market",
-   "url": "https://www.cnbc.com/2026/12/17/exxonmobil-papua-new-guinea-lng-asia.html",
-   "source": "CNBC top news",
-   "published": "2026-12-18T02:24:58Z",
-   "category": "markets"
-  },
-  {
-   "id": "414fb1ab3e43bdbe",
-   "title": "Micron's beat-and-raise wasn't enough. What's hitting the stock and how we feel about it",
-   "url": "https://www.cnbc.com/investingclub/2026/12/17/micron-earnings-q1-2027-stock-reaction.html",
-   "source": "CNBC top news",
-   "published": "2026-12-18T01:48:52Z",
-   "category": "markets"
-  },
-  {
-   "id": "0aba589916581a5a",
-   "title": "Elon Musk, SpaceXSI sued over Maryland man’s gambling addiction, suicide",
-   "url": "https://www.cnbc.com/2026/12/17/musk-spacexsi-gambling-suicide-lawsuit.html",
-   "source": "CNBC top news",
-   "published": "2026-12-17T23:33:36Z",
-   "category": "markets"
-  },
-  {
-   "id": "3060722bed5664df",
-   "title": "Micron beats on earnings as revenue more than quadruples. Stock still drops",
-   "url": "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html",
-   "source": "CNBC top news",
-   "published": "2026-12-17T23:21:06Z",
-   "category": "markets"
-  },
-  {
-   "id": "4caf8132bf8a617c",
-   "title": "Jim Cramer says Wall Street’s worst fears didn’t materialize — and stocks soared",
-   "url": "https://www.cnbc.com/2026/12/17/cramer-wall-streets-worst-fears-didnt-appear-and-stocks-soared.html",
-   "source": "CNBC top news",
-   "published": "2026-12-17T23:15:50Z",
    "category": "markets"
   }
  ]
