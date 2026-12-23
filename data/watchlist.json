@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-22",
+ "as_of": "2026-12-23",
  "note": "Delayed end-of-day style prices from free sources, not live quotes. pct_from_52w_high is negative below the high. 5y/10y ranges from monthly or daily data. Rows marked stale could not be refreshed this run. Not investment advice.",
  "stocks": [
   {
@@ -548,7 +548,7 @@
    "price": 47.07,
    "currency": "USD",
    "price_date": "2026-12-22",
-   "week52_low": 44.31,
+   "week52_low": 44.38,
    "week52_high": 60.55,
    "pct_from_52w_high": -22.26,
    "high_5y": 60.55,
@@ -1323,7 +1323,7 @@
    "price": 155.15,
    "currency": "DKK",
    "price_date": "2026-12-22",
-   "week52_low": 113.0,
+   "week52_low": 114.65,
    "week52_high": 172.2,
    "pct_from_52w_high": -9.9,
    "high_5y": 918.4,
@@ -1739,7 +1739,7 @@
    "price": 69.175,
    "currency": "GBP",
    "price_date": "2026-12-22",
-   "week52_low": 60.275,
+   "week52_low": 60.33,
    "week52_high": 70.83,
    "pct_from_52w_high": -2.34,
    "high_5y": 70.83,
