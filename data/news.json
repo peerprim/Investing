@@ -1,12 +1,76 @@
 {
- "updated_at": "2026-12-24T00:25:20Z",
+ "updated_at": "2026-12-24T08:54:36Z",
  "items": [
   {
-   "id": "977df048ba1d2c71",
-   "title": "Inside India newsletter: One of the world’s biggest digital markets moves to curb social media, AI use by children",
-   "url": "https://www.cnbc.com/2026/12/24/inside-india-meta-openai-children-restriction.html",
+   "id": "a0be0a94dd94f508",
+   "title": "U.S. and China extend trade truce by six months as tensions mount over chip-export bill",
+   "url": "https://www.marketwatch.com/story/rare-earth-stocks-surge-as-china-weighs-banning-critical-mineral-exports-threatening-new-u-s-trade-war-fe6a5c3f?mod=mw_rss_topstories",
+   "source": "MarketWatch top stories",
+   "published": "2026-12-24T08:03:00Z",
+   "category": "markets"
+  },
+  {
+   "id": "a936c6afd8917d39",
+   "title": "Isabel Schnabel: Interview with Frankfurter Allgemeine Zeitung",
+   "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261224~e2c981aef6.en.html",
+   "source": "ECB press",
+   "published": "2026-12-24T07:00:00Z",
+   "category": "central bank"
+  },
+  {
+   "id": "8695fe737934976e",
+   "title": "From a KOSPI boom to K-pop AI: How the technology reshaped South Korea in 2026",
+   "url": "https://www.cnbc.com/2026/12/24/south-korea-ai-boom-2026.html",
    "source": "CNBC top news",
-   "published": "2026-12-23T23:58:09Z",
+   "published": "2026-12-24T06:41:17Z",
+   "category": "markets"
+  },
+  {
+   "id": "4713f1e209af9fcc",
+   "title": "The controversial Rosebank oil field in Britain highlights a global energy tension",
+   "url": "https://www.cnbc.com/2026/12/24/rosebank-oil-field-uk-approval-north-sea.html",
+   "source": "CNBC top news",
+   "published": "2026-12-24T06:07:43Z",
+   "category": "markets"
+  },
+  {
+   "id": "6e6d2ee5b50908a9",
+   "title": "AI is accelerating cyberattacks — experts warn of even more damage in 2027",
+   "url": "https://www.cnbc.com/2026/12/24/ai-cyberattacks-hackers-defense-2027-outlook.html",
+   "source": "CNBC top news",
+   "published": "2026-12-24T06:00:02Z",
+   "category": "markets"
+  },
+  {
+   "id": "56eddcc7f89b21de",
+   "title": "AI is getting smarter than people, Sam Altman warns — as he pitches new federal guardrails",
+   "url": "https://www.marketwatch.com/story/ai-is-getting-smarter-than-people-sam-altman-warns-as-he-pitches-new-federal-guardrails-7d327936?mod=mw_rss_topstories",
+   "source": "MarketWatch top stories",
+   "published": "2026-12-24T02:52:00Z",
+   "category": "markets"
+  },
+  {
+   "id": "eec545d8b845ed22",
+   "title": "My daughter, 39, earns $115,000, lives rent-free — and has $30,000 for retirement. Is it too late to catch up?",
+   "url": "https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories",
+   "source": "MarketWatch top stories",
+   "published": "2026-12-24T00:45:00Z",
+   "category": "markets"
+  },
+  {
+   "id": "9805718d0a2ad6cd",
+   "title": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
+   "url": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories",
+   "source": "MarketWatch top stories",
+   "published": "2026-12-24T00:45:00Z",
+   "category": "markets"
+  },
+  {
+   "id": "417c3848475bcac0",
+   "title": "Tom Lee defends $188 million Bitmine pay package as shares and ether suffer steep losses",
+   "url": "https://www.cnbc.com/2026/12/23/tom-lee-bitmine-pay-package.html",
+   "source": "CNBC top news",
+   "published": "2026-12-24T00:40:47Z",
    "category": "markets"
   },
   {
@@ -14,7 +78,15 @@
    "title": "Stake in Golden State Warriors parent company being sold at roughly $11 billion valuation",
    "url": "https://www.cnbc.com/2026/12/23/stake-in-golden-state-warriors-parent-company-being-sold-for-about-11-billion-valuation.html",
    "source": "CNBC top news",
-   "published": "2026-12-23T23:02:13Z",
+   "published": "2026-12-24T00:27:47Z",
+   "category": "markets"
+  },
+  {
+   "id": "977df048ba1d2c71",
+   "title": "Inside India newsletter: One of the world’s biggest digital markets moves to curb social media, AI use by children",
+   "url": "https://www.cnbc.com/2026/12/24/inside-india-meta-openai-children-restriction.html",
+   "source": "CNBC top news",
+   "published": "2026-12-23T23:58:09Z",
    "category": "markets"
   },
   {
@@ -39,14 +111,6 @@
    "url": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html",
    "source": "CNBC top news",
    "published": "2026-12-23T22:12:49Z",
-   "category": "markets"
-  },
-  {
-   "id": "a0be0a94dd94f508",
-   "title": "U.S. and China extend trade truce by six months as tensions mount over chip-export bill",
-   "url": "https://www.marketwatch.com/story/rare-earth-stocks-surge-as-china-weighs-banning-critical-mineral-exports-threatening-new-u-s-trade-war-fe6a5c3f?mod=mw_rss_topstories",
-   "source": "MarketWatch top stories",
-   "published": "2026-12-23T22:03:00Z",
    "category": "markets"
   },
   {
@@ -167,14 +231,6 @@
    "url": "https://www.marketwatch.com/story/my-friend-of-35-years-is-obsessed-with-other-peoples-mortgages-and-house-values-is-it-time-to-end-the-friendship-403157cf?mod=mw_rss_topstories",
    "source": "MarketWatch top stories",
    "published": "2026-12-23T18:45:00Z",
-   "category": "markets"
-  },
-  {
-   "id": "9805718d0a2ad6cd",
-   "title": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
-   "url": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories",
-   "source": "MarketWatch top stories",
-   "published": "2026-12-23T18:30:00Z",
    "category": "markets"
   },
   {
@@ -327,14 +383,6 @@
    "url": "https://www.marketwatch.com/story/the-s-p-500-would-be-trading-at-3-290-if-you-take-out-all-fed-decision-days-e3fc11cc?mod=mw_rss_topstories",
    "source": "MarketWatch top stories",
    "published": "2026-12-23T11:16:00Z",
-   "category": "markets"
-  },
-  {
-   "id": "eec545d8b845ed22",
-   "title": "My daughter, 39, earns $115,000, lives rent-free — and has $30,000 for retirement. Is it too late to catch up?",
-   "url": "https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories",
-   "source": "MarketWatch top stories",
-   "published": "2026-12-23T11:15:00Z",
    "category": "markets"
   },
   {
@@ -1151,54 +1199,6 @@
    "url": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
    "source": "CNBC top news",
    "published": "2026-12-20T20:06:14Z",
-   "category": "markets"
-  },
-  {
-   "id": "eeec5d9c85561149",
-   "title": "Anthropic to block Claude from being used to pretrain new AI models",
-   "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
-   "source": "CNBC top news",
-   "published": "2026-12-20T19:30:58Z",
-   "category": "markets"
-  },
-  {
-   "id": "2d9a1920e183d9aa",
-   "title": "3 big things we're watching in the holiday-shortened trading week ahead",
-   "url": "https://www.cnbc.com/investingclub/2026/12/20/3-big-things-were-watching-in-the-holiday-shortened-trading-week-ahead.html",
-   "source": "CNBC top news",
-   "published": "2026-12-20T18:18:35Z",
-   "category": "markets"
-  },
-  {
-   "id": "060f879c6ad7a91e",
-   "title": "'Dunesday' shattered domestic box office records but didn't live up to analysts' lofty expectations",
-   "url": "https://www.cnbc.com/2026/12/20/dunesday-shatters-box-office-records-best-weekend-ever.html",
-   "source": "CNBC top news",
-   "published": "2026-12-20T18:18:29Z",
-   "category": "markets"
-  },
-  {
-   "id": "42e8b23bae4eac33",
-   "title": "I retired at 40 and felt like I lost my identity—the cure was returning to what I loved at 16",
-   "url": "https://www.cnbc.com/make-it/2026/12/20/early-retirement-40-rediscovering-teenage-passions.html",
-   "source": "CNBC top news",
-   "published": "2026-12-20T16:30:02Z",
-   "category": "markets"
-  },
-  {
-   "id": "1fcec399f2bfcd2d",
-   "title": "Can stocks pull off the sort of Christmas miracle we haven’t seen in 18 years?",
-   "url": "https://www.marketwatch.com/story/can-stocks-pull-off-a-christmas-miracle-like-we-havent-seen-in-18-years-a3384e74?mod=mw_rss_topstories",
-   "source": "MarketWatch top stories",
-   "published": "2026-12-20T14:59:00Z",
-   "category": "markets"
-  },
-  {
-   "id": "75a0d446ac0cbccd",
-   "title": "Dec. 31 is the deadline to sign up for a bigger federal student loan autopay discount. Here’s how to get it",
-   "url": "https://www.cnbc.com/2026/12/20/federal-student-loan-autopay-interest-rate-discount.html",
-   "source": "CNBC top news",
-   "published": "2026-12-20T14:30:01Z",
    "category": "markets"
   }
  ]
