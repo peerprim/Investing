@@ -1,12 +1,20 @@
 {
- "updated_at": "2026-12-24T22:58:51Z",
+ "updated_at": "2026-12-25T06:08:27Z",
  "items": [
+  {
+   "id": "3db8d5d122aa006d",
+   "title": "Copper faces a $332 billion mining investment gap even as prices slide",
+   "url": "https://www.cnbc.com/2026/12/25/copper-prices-supply-mining.html",
+   "source": "CNBC top news",
+   "published": "2026-12-25T02:26:05Z",
+   "category": "markets"
+  },
   {
    "id": "29484bdb313bd8af",
    "title": "UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says",
    "url": "https://www.cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html",
    "source": "CNBC top news",
-   "published": "2026-12-24T22:37:03Z",
+   "published": "2026-12-25T00:22:25Z",
    "category": "markets"
   },
   {
@@ -1191,14 +1199,6 @@
    "url": "https://www.marketwatch.com/story/spacex-is-taking-another-shot-at-an-elusive-move-that-could-unlock-rocketrys-biggest-prize-8b077c8e?mod=mw_rss_topstories",
    "source": "MarketWatch top stories",
    "published": "2026-12-21T13:04:00Z",
-   "category": "markets"
-  },
-  {
-   "id": "8e1136a2b6489800",
-   "title": "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding",
-   "url": "https://www.cnbc.com/2026/12/21/openai-shuts-agents-daughter-wedding.html",
-   "source": "CNBC top news",
-   "published": "2026-12-21T12:26:24Z",
    "category": "markets"
   }
  ]
