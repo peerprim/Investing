@@ -1,6 +1,22 @@
 {
- "updated_at": "2026-12-25T19:52:36Z",
+ "updated_at": "2026-12-26T00:03:46Z",
  "items": [
+  {
+   "id": "b5613691af47b5a3",
+   "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+   "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+   "source": "MarketWatch top stories",
+   "published": "2026-12-25T20:30:00Z",
+   "category": "markets"
+  },
+  {
+   "id": "eec545d8b845ed22",
+   "title": "My daughter, 39, earns $115,000, lives rent-free — and has $30,000 for retirement. Is it too late to catch up?",
+   "url": "https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories",
+   "source": "MarketWatch top stories",
+   "published": "2026-12-25T20:12:00Z",
+   "category": "markets"
+  },
   {
    "id": "10655720cdb548a2",
    "title": "I’m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of ‘How to Win Friends and Influence People’?",
@@ -151,14 +167,6 @@
    "url": "https://www.cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html",
    "source": "CNBC top news",
    "published": "2026-12-24T16:34:28Z",
-   "category": "markets"
-  },
-  {
-   "id": "eec545d8b845ed22",
-   "title": "My daughter, 39, earns $115,000, lives rent-free — and has $30,000 for retirement. Is it too late to catch up?",
-   "url": "https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories",
-   "source": "MarketWatch top stories",
-   "published": "2026-12-24T16:15:00Z",
    "category": "markets"
   },
   {
@@ -335,14 +343,6 @@
    "url": "https://www.cnbc.com/2026/12/23/nvidia-and-coreweave-too-cheap-to-ignore-says-altimeters-gerstner.html",
    "source": "CNBC top news",
    "published": "2026-12-23T21:37:12Z",
-   "category": "markets"
-  },
-  {
-   "id": "b5613691af47b5a3",
-   "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
-   "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-   "source": "MarketWatch top stories",
-   "published": "2026-12-23T21:30:00Z",
    "category": "markets"
   },
   {
