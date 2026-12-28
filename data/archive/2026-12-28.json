@@ -21,8 +21,8 @@
    "date": "2026-11-01"
   },
   "vix": {
-   "value": 15.68,
-   "date": "2026-12-23"
+   "value": 14.82,
+   "date": "2026-12-24"
   },
   "curve_10y2y": {
    "value": 0.19,
@@ -36,6 +36,182 @@
  "news_count": 150,
  "news_top": [
   {
+   "id": "abcdc15b65a8f087",
+   "title": "My brother took in our father — now he’s evicting my sisters from our family home. What can I do?",
+   "url": "https://www.marketwatch.com/story/my-brother-took-in-our-father-now-hes-evicting-my-sisters-from-our-family-home-what-can-i-do-6a3a19cf?mod=mw_rss_topstories",
+   "source": "MarketWatch top stories",
+   "published": "2026-12-28T19:00:00Z",
+   "category": "markets"
+  },
+  {
+   "id": "d7b25c26784c17fa",
+   "title": "The housing market is still struggling, but prices keep rising. Here's why",
+   "url": "https://www.cnbc.com/2026/12/28/the-housing-market-is-still-struggling-but-prices-keep-rising-heres-why.html",
+   "source": "CNBC top news",
+   "published": "2026-12-28T18:35:11Z",
+   "category": "markets"
+  },
+  {
+   "id": "39a1b62b9a650e67",
+   "title": "It’s not just chips — how new controls on exports to China could hit the broader AI trade",
+   "url": "https://www.marketwatch.com/story/its-not-just-chips-how-new-controls-on-exports-to-china-could-hit-the-broader-ai-trade-7a982943?mod=mw_rss_topstories",
+   "source": "MarketWatch top stories",
+   "published": "2026-12-28T18:13:00Z",
+   "category": "markets"
+  },
+  {
+   "id": "978f6012d2be4b51",
+   "title": "Trump says Cuba posed ‘direct threat to our homeland’ after U.S. attacks island",
+   "url": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html",
+   "source": "CNBC top news",
+   "published": "2026-12-28T18:11:48Z",
+   "category": "markets"
+  },
+  {
+   "id": "6b7f8817b79a68f6",
+   "title": "Gifting $19,000 tax-free sounds simple — until family expectations and strings attached get in the way",
+   "url": "https://www.marketwatch.com/story/gifting-19-000-tax-free-sounds-simple-until-family-expectations-and-strings-attached-get-in-the-way-fc0ad235?mod=mw_rss_topstories",
+   "source": "MarketWatch top stories",
+   "published": "2026-12-28T17:45:00Z",
+   "category": "markets"
+  },
+  {
+   "id": "22fe071d1553dd03",
+   "title": "From AI bets to oil shocks: Turbulent 2026 in six charts",
+   "url": "https://www.cnbc.com/2026/12/28/2026-markets-in-six-charts-sp-500-nvidia-oil-and-the-fed.html",
+   "source": "CNBC top news",
+   "published": "2026-12-28T17:31:11Z",
+   "category": "markets"
+  },
+  {
+   "id": "254497205c6f1627",
+   "title": "Singapore charges former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds",
+   "url": "https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html",
+   "source": "CNBC top news",
+   "published": "2026-12-28T17:16:45Z",
+   "category": "markets"
+  },
+  {
+   "id": "f217052a06deba97",
+   "title": "Social Security’s new name for age 62 comes with a warning — a ‘minimum’ claim could now lock in a 45% cut for life",
+   "url": "https://www.marketwatch.com/story/social-securitys-new-name-for-age-62-comes-with-a-warning-a-minimum-claim-could-now-lock-in-a-45-cut-for-life-2e40860f?mod=mw_rss_topstories",
+   "source": "MarketWatch top stories",
+   "published": "2026-12-28T17:06:00Z",
+   "category": "markets"
+  },
+  {
+   "id": "74287a3a59ed6526",
+   "title": "Nvidia may be a coiled spring. Here's how Mike Khouw is trading it",
+   "url": "https://www.cnbc.com/2026/12/28/nvidia-may-be-a-coiled-spring-heres-how-mike-khouw-is-trading-it.html",
+   "source": "CNBC top news",
+   "published": "2026-12-28T16:59:21Z",
+   "category": "markets"
+  },
+  {
+   "id": "fd4422bae12abe30",
+   "title": "The retirement cost families aren’t talking about",
+   "url": "https://www.marketwatch.com/story/the-retirement-cost-families-arent-talking-about-c7625d53?mod=mw_rss_topstories",
+   "source": "MarketWatch top stories",
+   "published": "2026-12-28T16:55:00Z",
+   "category": "markets"
+  },
+  {
+   "id": "3a568913e7452ec6",
+   "title": "Cuba strike, chip stocks, and initiations — it's a busy Monday for investors",
+   "url": "https://www.cnbc.com/investingclub/2026/12/28/cuba-strike-chip-stocks-and-initiations-its-a-busy-monday-for-investors.html",
+   "source": "CNBC top news",
+   "published": "2026-12-28T16:54:21Z",
+   "category": "markets"
+  },
+  {
+   "id": "a3c8aaea9a04bd2e",
+   "title": "FAA bars U.S. commercial flights from Cuban airspace after attack, flights rerouted",
+   "url": "https://www.cnbc.com/2026/12/28/cuba-flights-halted-after-us-attack.html",
+   "source": "CNBC top news",
+   "published": "2026-12-28T16:52:31Z",
+   "category": "markets"
+  },
+  {
+   "id": "3a0a8f3f7a49f21c",
+   "title": "‘Should I retire to become a babysitting grandma?’ was our most popular retirement question this year",
+   "url": "https://www.marketwatch.com/story/should-i-retire-to-become-a-babysitting-grandma-was-our-most-popular-retirement-question-this-year-40f5587e?mod=mw_rss_topstories",
+   "source": "MarketWatch top stories",
+   "published": "2026-12-28T15:58:00Z",
+   "category": "markets"
+  },
+  {
+   "id": "7f3d04043b5d891f",
+   "title": "Markets face two new threats as a wild year draws to a close",
+   "url": "https://www.marketwatch.com/story/markets-face-two-new-threats-as-a-wild-year-draws-to-a-close-6f5c72ff?mod=mw_rss_topstories",
+   "source": "MarketWatch top stories",
+   "published": "2026-12-28T15:39:00Z",
+   "category": "markets"
+  },
+  {
+   "id": "a1d109da06b4755f",
+   "title": "This retirement tax move spiked 25% over the past year — but millions still risk missing the Dec. 31 deadline",
+   "url": "https://www.marketwatch.com/story/2-tax-moves-that-millions-of-retirees-still-need-to-make-before-the-dec-31-deadline-c30ed1da?mod=mw_rss_topstories",
+   "source": "MarketWatch top stories",
+   "published": "2026-12-28T15:23:00Z",
+   "category": "markets"
+  },
+  {
+   "id": "a2986c31341590c4",
+   "title": "Here's when it may make sense to reduce your 401(k) contributions",
+   "url": "https://www.cnbc.com/2026/12/28/when-to-reduce-401k-contributions.html",
+   "source": "CNBC top news",
+   "published": "2026-12-28T15:15:10Z",
+   "category": "markets"
+  },
+  {
+   "id": "5eb98f782d8a2dc6",
+   "title": "These are the surprising, affordable places with strong job markets that young families are moving to as living costs climb",
+   "url": "https://www.marketwatch.com/story/these-are-the-surprising-affordable-places-with-strong-job-markets-that-young-families-are-moving-to-as-living-costs-climb-7584188d?mod=mw_rss_topstories",
+   "source": "MarketWatch top stories",
+   "published": "2026-12-28T15:15:00Z",
+   "category": "markets"
+  },
+  {
+   "id": "e3cc5c5b2aa8d27c",
+   "title": "Two Fed hikes, then a surprise cut? Here’s Goldman Sachs’s new 2027 playbook.",
+   "url": "https://www.marketwatch.com/story/two-fed-hikes-then-a-surprise-cut-heres-goldman-sachss-new-2027-playbook-06ca0f1c?mod=mw_rss_topstories",
+   "source": "MarketWatch top stories",
+   "published": "2026-12-28T15:01:00Z",
+   "category": "markets"
+  },
+  {
+   "id": "3c7ecbbeb993096c",
+   "title": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
+   "url": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html",
+   "source": "CNBC top news",
+   "published": "2026-12-28T14:33:25Z",
+   "category": "markets"
+  },
+  {
+   "id": "10510f02a6187d99",
+   "title": "Trump says he will let export control bill become law without his signature",
+   "url": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html",
+   "source": "CNBC top news",
+   "published": "2026-12-28T14:21:13Z",
+   "category": "markets"
+  },
+  {
+   "id": "11c3f79a98c7b646",
+   "title": "Trump could hike tariffs on Canadian vehicles and auto parts to 50% on Jan. 1",
+   "url": "https://www.cnbc.com/2026/12/28/trump-canada-auto-tariffs-jan-1.html",
+   "source": "CNBC top news",
+   "published": "2026-12-28T13:00:41Z",
+   "category": "markets"
+  },
+  {
+   "id": "5e30fd6b8f0e9971",
+   "title": "Op-ed: The hidden economic cost of the U.S. measles resurgence",
+   "url": "https://www.cnbc.com/2026/12/28/the-hidden-economic-cost-of-the-us-measles-resurgence-op-ed.html",
+   "source": "CNBC top news",
+   "published": "2026-12-28T11:00:01Z",
+   "category": "markets"
+  },
+  {
    "id": "5abde78ceaa6ed7c",
    "title": "How the world’s super rich are investing in 2027 — and what they’re avoiding",
    "url": "https://www.cnbc.com/2026/12/28/billionaire-investing-2027.html",
@@ -44,27 +220,11 @@
    "category": "markets"
   },
   {
-   "id": "254497205c6f1627",
-   "title": "Singapore charges former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds",
-   "url": "https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html",
-   "source": "CNBC top news",
-   "published": "2026-12-28T04:04:59Z",
-   "category": "markets"
-  },
-  {
    "id": "8695fe737934976e",
    "title": "From a Kospi boom to K-pop AI: How the technology reshaped South Korea in 2026",
    "url": "https://www.cnbc.com/2026/12/24/south-korea-ai-boom-2026.html",
    "source": "CNBC top news",
    "published": "2026-12-28T03:51:54Z",
-   "category": "markets"
-  },
-  {
-   "id": "3c7ecbbeb993096c",
-   "title": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
-   "url": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html",
-   "source": "CNBC top news",
-   "published": "2026-12-28T02:29:02Z",
    "category": "markets"
   },
   {
@@ -108,399 +268,239 @@
    "category": "markets"
   },
   {
-   "id": "10510f02a6187d99",
-   "title": "Trump says he will let export-control bill become law without his signature",
-   "url": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html",
-   "source": "CNBC top news",
-   "published": "2026-12-27T22:58:31Z",
-   "category": "markets"
-  },
-  {
    "id": "cd576ba723ac5d67",
    "title": "Ready to retire? Answer these 5 questions to make sure your life after work is a happy one.",
    "url": "https://www.marketwatch.com/story/ready-to-retire-answer-these-5-questions-to-make-sure-your-life-after-work-is-a-happy-one-ad372f87?mod=mw_rss_topstories",
    "source": "MarketWatch top stories",
    "published": "2026-12-27T22:56:00Z",
    "category": "markets"
-  },
-  {
-   "id": "57d6a6e61e619a11",
-   "title": "Lawmakers recoil from potential war with Cuba, as Trump intensifies threats",
-   "url": "https://www.cnbc.com/2026/12/27/lawmakers-recoil-from-potential-war-with-cuba-as-trump-intensifies-threats.html",
-   "source": "CNBC top news",
-   "published": "2026-12-27T22:45:36Z",
-   "category": "markets"
-  },
-  {
-   "id": "7af0d8aceee6b2b9",
-   "title": "2 big things we're watching in the stock market in the week ahead",
-   "url": "https://www.cnbc.com/investingclub/2026/12/27/2-big-things-were-watching-in-the-stock-market-in-the-week-ahead.html",
-   "source": "CNBC top news",
-   "published": "2026-12-27T22:30:10Z",
-   "category": "markets"
-  },
-  {
-   "id": "d03fdc5c998cec2f",
-   "title": "‘The house feels hostile as we age’: We spent $35,000 making our ‘forever’ home safe for our retirement",
-   "url": "https://www.marketwatch.com/story/the-house-feels-hostile-as-we-age-we-spent-35-000-making-our-forever-home-safe-for-our-retirement-dc9fb13f?mod=mw_rss_topstories",
-   "source": "MarketWatch top stories",
-   "published": "2026-12-27T21:54:00Z",
-   "category": "markets"
-  },
-  {
-   "id": "8017b1d6586c80b8",
-   "title": "The stock market hasn’t bottomed yet. Here’s why I’m buying anyway.",
-   "url": "https://www.marketwatch.com/story/the-stock-market-hasnt-bottomed-yet-heres-why-im-buying-anyway-aa98ac39?mod=mw_rss_topstories",
-   "source": "MarketWatch top stories",
-   "published": "2026-12-27T18:29:00Z",
-   "category": "markets"
-  },
-  {
-   "id": "2395f1777a1d1bdf",
-   "title": "The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart",
-   "url": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
-   "source": "MarketWatch top stories",
-   "published": "2026-12-27T17:00:00Z",
-   "category": "markets"
-  },
-  {
-   "id": "9a8b624de1995f2a",
-   "title": "‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
-   "url": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories",
-   "source": "MarketWatch top stories",
-   "published": "2026-12-27T16:45:00Z",
-   "category": "markets"
-  },
-  {
-   "id": "6d8f48c8eb996dfc",
-   "title": "‘We’ll never run out of money’: My husband and I are retired with $3 million. Why do I feel guilty about our good fortune?",
-   "url": "https://www.marketwatch.com/story/well-never-run-out-of-money-my-husband-and-i-are-retired-with-3-million-why-do-i-feel-guilty-about-our-success-80faf790?mod=mw_rss_topstories",
-   "source": "MarketWatch top stories",
-   "published": "2026-12-27T16:25:00Z",
-   "category": "markets"
-  },
-  {
-   "id": "26e1249889ffaf92",
-   "title": "Why history gives the stock market a 74.1% chance of rising again in 2027",
-   "url": "https://www.marketwatch.com/story/why-history-gives-the-stock-market-a-74-1-chance-of-rising-again-in-2027-85f05ac2?mod=mw_rss_topstories",
-   "source": "MarketWatch top stories",
-   "published": "2026-12-27T15:25:00Z",
-   "category": "markets"
-  },
-  {
-   "id": "35981368a6ebf894",
-   "title": "Santa Claus rally hopes collide with chip export concerns. How we're positioning our portfolio",
-   "url": "https://www.cnbc.com/investingclub/2026/12/27/santa-claus-rally-hopes-collide-with-chip-export-concerns-how-were-positioning-our-portfolio.html",
-   "source": "CNBC top news",
-   "published": "2026-12-27T14:17:41Z",
-   "category": "markets"
-  },
-  {
-   "id": "682aa9c32bde7b14",
-   "title": "I’ve worked with over 1,000 kids. The best way to help when your child is nervous—at every age",
-   "url": "https://www.cnbc.com/make-it/2026/12/27/how-to-help-a-nervous-child-by-age.html",
-   "source": "CNBC top news",
-   "published": "2026-12-27T14:15:01Z",
-   "category": "markets"
-  },
-  {
-   "id": "437d1477ae41cd14",
-   "title": "I put $5,000 in a 529 plan for my nephew — his mother then adopted a $1,000 dog. Do I retaliate?",
-   "url": "https://www.marketwatch.com/story/i-almost-blew-a-gasket-i-put-5-000-in-a-529-for-my-nephew-his-mother-then-adopted-a-1-000-dog-do-i-retaliate-c0cb96fb?mod=mw_rss_topstories",
-   "source": "MarketWatch top stories",
-   "published": "2026-12-27T14:15:00Z",
-   "category": "markets"
-  },
-  {
-   "id": "658d7a55f4e20036",
-   "title": "Wall Street’s big year-end worry: Will Santa skip town for the 4th year in a row?",
-   "url": "https://www.marketwatch.com/story/wall-streets-big-year-end-worry-will-santa-skip-town-for-the-4th-year-in-a-row-341b81b7?mod=mw_rss_topstories",
-   "source": "MarketWatch top stories",
-   "published": "2026-12-27T14:00:00Z",
-   "category": "markets"
-  },
-  {
-   "id": "58f47530f3e08e65",
-   "title": "Iran's nuclear activities are 'stronger than before,' atomic energy chief says",
-   "url": "https://www.cnbc.com/2026/12/27/irans-nuclear-activities-stronger-than-before-atomic-energy-chief.html",
-   "source": "CNBC top news",
-   "published": "2026-12-27T13:42:06Z",
-   "category": "markets"
-  },
-  {
-   "id": "fa68fb9ec7a0b4f9",
-   "title": "Don’t worry too much about a broad stock-market crash. But these two hot sectors are another story.",
-   "url": "https://www.marketwatch.com/story/dont-worry-too-much-about-a-broad-stock-market-crash-but-these-two-hot-sectors-are-another-story-8d6a9507?mod=mw_rss_topstories",
-   "source": "MarketWatch top stories",
-   "published": "2026-12-27T13:15:00Z",
-   "category": "markets"
-  },
-  {
-   "id": "eec545d8b845ed22",
-   "title": "My daughter, 39, earns $115,000, lives rent-free — and has $30,000 for retirement. Is it too late to catch up?",
-   "url": "https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories",
-   "source": "MarketWatch top stories",
-   "published": "2026-12-27T13:15:00Z",
-   "category": "markets"
-  },
-  {
-   "id": "c1edbd998b7d2d7d",
-   "title": "China's lookalike cars are forcing Western automakers into a fight on two fronts",
-   "url": "https://www.cnbc.com/2026/12/27/autos-china-copycat-cars-byd-jlr-evs.html",
-   "source": "CNBC top news",
-   "published": "2026-12-27T06:00:01Z",
-   "category": "markets"
-  },
-  {
-   "id": "219f7678c64ed94d",
-   "title": "U.S. Navy warship spotted off Cuba as fears of a strike grow",
-   "url": "https://www.cnbc.com/2026/12/26/us-cuba-navy-warship.html",
-   "source": "CNBC top news",
-   "published": "2026-12-26T21:04:40Z",
-   "category": "markets"
-  },
-  {
-   "id": "2031527f4f63beb8",
-   "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
-   "url": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
-   "source": "MarketWatch top stories",
-   "published": "2026-12-26T19:15:00Z",
-   "category": "markets"
-  },
-  {
-   "id": "f3323d96a5e70dc2",
-   "title": "This new $2,000 charitable tax deduction is another great reason to donate before Dec. 31",
-   "url": "https://www.marketwatch.com/story/this-new-1-000-tax-break-is-another-great-reason-to-donate-on-giving-tuesday-and-beyond-b5491de2?mod=mw_rss_topstories",
-   "source": "MarketWatch top stories",
-   "published": "2026-12-26T15:42:00Z",
-   "category": "markets"
   }
  ],
  "watchlist": [
   {
    "ticker": "AAPL",
-   "price": 345.67,
-   "pct_from_52w_high": -4.2
+   "price": 344.35,
+   "pct_from_52w_high": -4.57
   },
   {
    "ticker": "ABBV",
-   "price": 292.62,
-   "pct_from_52w_high": -3.42
+   "price": 293.835,
+   "pct_from_52w_high": -3.02
   },
   {
    "ticker": "ABT",
-   "price": 108.03,
-   "pct_from_52w_high": -16.55
+   "price": 107.8,
+   "pct_from_52w_high": -16.73
   },
   {
    "ticker": "ADBE",
-   "price": 209.3,
-   "pct_from_52w_high": -41.32
+   "price": 207.915,
+   "pct_from_52w_high": -41.71
   },
   {
    "ticker": "AMAT",
-   "price": 297.52,
-   "pct_from_52w_high": -59.78
+   "price": 300.88,
+   "pct_from_52w_high": -59.32
   },
   {
    "ticker": "AMD",
-   "price": 481.1,
-   "pct_from_52w_high": -26.94
+   "price": 475.12,
+   "pct_from_52w_high": -27.85
   },
   {
    "ticker": "AMGN",
-   "price": 476.44,
-   "pct_from_52w_high": -2.47
+   "price": 475.71,
+   "pct_from_52w_high": -2.62
   },
   {
    "ticker": "AMZN",
-   "price": 274.21,
-   "pct_from_52w_high": -4.52
+   "price": 274.01,
+   "pct_from_52w_high": -4.59
   },
   {
    "ticker": "ATCO-A.ST",
-   "price": 195.65,
-   "pct_from_52w_high": -8.62
+   "price": 196.0,
+   "pct_from_52w_high": -8.45
   },
   {
    "ticker": "AVGO",
-   "price": 398.38,
-   "pct_from_52w_high": -19.52
+   "price": 400.151,
+   "pct_from_52w_high": -19.16
   },
   {
    "ticker": "AXP",
-   "price": 306.66,
-   "pct_from_52w_high": -20.61
+   "price": 306.55,
+   "pct_from_52w_high": -20.64
   },
   {
    "ticker": "BA",
-   "price": 162.22,
-   "pct_from_52w_high": -36.22
+   "price": 161.35,
+   "pct_from_52w_high": -36.56
   },
   {
    "ticker": "BAC",
-   "price": 47.45,
-   "pct_from_52w_high": -27.26
+   "price": 47.175,
+   "pct_from_52w_high": -27.68
   },
   {
    "ticker": "BLK",
-   "price": 1142.03,
-   "pct_from_52w_high": -8.06
+   "price": 1138.152,
+   "pct_from_52w_high": -8.37
   },
   {
    "ticker": "BRK-B",
-   "price": 587.84,
-   "pct_from_52w_high": -1.52
+   "price": 590.4,
+   "pct_from_52w_high": -1.09
   },
   {
    "ticker": "C",
-   "price": 112.22,
-   "pct_from_52w_high": -24.16
+   "price": 111.42,
+   "pct_from_52w_high": -24.7
   },
   {
    "ticker": "CARL-B.CO",
-   "price": 1034.5,
-   "pct_from_52w_high": -0.77
+   "price": 1028.5,
+   "pct_from_52w_high": -1.34
   },
   {
    "ticker": "CAT",
-   "price": 588.78,
-   "pct_from_52w_high": -45.15
+   "price": 586.805,
+   "pct_from_52w_high": -45.34
   },
   {
    "ticker": "CMCSA",
-   "price": 27.36,
-   "pct_from_52w_high": -16.74
+   "price": 27.565,
+   "pct_from_52w_high": -16.11
   },
   {
    "ticker": "COP",
-   "price": 136.24,
-   "pct_from_52w_high": -11.69
+   "price": 137.04,
+   "pct_from_52w_high": -11.17
   },
   {
    "ticker": "COST",
-   "price": 1051.81,
-   "pct_from_52w_high": -6.4
+   "price": 1055.65,
+   "pct_from_52w_high": -6.05
   },
   {
    "ticker": "CRM",
-   "price": 156.67,
-   "pct_from_52w_high": -41.78
+   "price": 154.72,
+   "pct_from_52w_high": -42.51
   },
   {
    "ticker": "CSCO",
-   "price": 133.23,
-   "pct_from_52w_high": -0.55
+   "price": 132.67,
+   "pct_from_52w_high": -0.97
   },
   {
    "ticker": "CSPX.L",
-   "price": 799.88,
-   "pct_from_52w_high": -10.0
+   "price": 801.352,
+   "pct_from_52w_high": -9.83
   },
   {
    "ticker": "CVX",
-   "price": 209.73,
-   "pct_from_52w_high": -11.31
+   "price": 212.52,
+   "pct_from_52w_high": -10.13
   },
   {
    "ticker": "DE",
-   "price": 641.24,
-   "pct_from_52w_high": -11.09
+   "price": 639.195,
+   "pct_from_52w_high": -11.37
   },
   {
    "ticker": "DIS",
-   "price": 136.27,
-   "pct_from_52w_high": -0.27
+   "price": 135.54,
+   "pct_from_52w_high": -0.81
   },
   {
    "ticker": "DNB.OL",
-   "price": 319.4,
-   "pct_from_52w_high": -3.8
+   "price": 318.9,
+   "pct_from_52w_high": -3.95
   },
   {
    "ticker": "DSV.CO",
-   "price": 1430.5,
-   "pct_from_52w_high": -25.24
+   "price": 1435.0,
+   "pct_from_52w_high": -25.01
   },
   {
    "ticker": "EEM",
-   "price": 57.11,
-   "pct_from_52w_high": -20.2
+   "price": 56.615,
+   "pct_from_52w_high": -20.9
   },
   {
    "ticker": "EIMI.L",
-   "price": 47.6,
-   "pct_from_52w_high": -21.39
+   "price": 47.373,
+   "pct_from_52w_high": -21.76
   },
   {
    "ticker": "EQNR.OL",
-   "price": 384.1,
-   "pct_from_52w_high": -15.51
+   "price": 389.5,
+   "pct_from_52w_high": -14.32
   },
   {
    "ticker": "ERIC-B.ST",
-   "price": 112.75,
-   "pct_from_52w_high": -12.22
+   "price": 112.4,
+   "pct_from_52w_high": -12.5
   },
   {
    "ticker": "EUNH.DE",
-   "price": 106.66,
-   "pct_from_52w_high": -4.36
+   "price": 106.615,
+   "pct_from_52w_high": -4.4
   },
   {
    "ticker": "EXS1.DE",
-   "price": 216.75,
-   "pct_from_52w_high": -2.56
+   "price": 218.0,
+   "pct_from_52w_high": -2.0
   },
   {
    "ticker": "EXSA.DE",
-   "price": 65.1,
-   "pct_from_52w_high": -1.71
+   "price": 65.67,
+   "pct_from_52w_high": -0.85
   },
   {
    "ticker": "GE",
-   "price": 360.12,
-   "pct_from_52w_high": -7.39
+   "price": 359.98,
+   "pct_from_52w_high": -7.42
   },
   {
    "ticker": "GILD",
-   "price": 163.33,
-   "pct_from_52w_high": -9.1
+   "price": 165.36,
+   "pct_from_52w_high": -7.97
   },
   {
    "ticker": "GLD",
-   "price": 332.44,
-   "pct_from_52w_high": -34.78
+   "price": 328.75,
+   "pct_from_52w_high": -35.5
   },
   {
    "ticker": "GOOGL",
-   "price": 292.91,
-   "pct_from_52w_high": -28.32
+   "price": 290.452,
+   "pct_from_52w_high": -28.92
   },
   {
    "ticker": "GS",
-   "price": 819.19,
-   "pct_from_52w_high": -29.01
+   "price": 816.78,
+   "pct_from_52w_high": -29.22
   },
   {
    "ticker": "HD",
-   "price": 332.4,
-   "pct_from_52w_high": -16.4
+   "price": 331.4,
+   "pct_from_52w_high": -16.66
   },
   {
    "ticker": "HM-B.ST",
-   "price": 174.2,
-   "pct_from_52w_high": -10.34
+   "price": 175.45,
+   "pct_from_52w_high": -9.7
   },
   {
    "ticker": "HON",
-   "price": 234.48,
-   "pct_from_52w_high": -9.91
+   "price": 235.507,
+   "pct_from_52w_high": -9.52
   },
   {
    "ticker": "IBM",
-   "price": 284.53,
-   "pct_from_52w_high": -14.42
+   "price": 282.34,
+   "pct_from_52w_high": -15.08
   },
   {
    "ticker": "IGLN.L",
@@ -509,253 +509,253 @@
   },
   {
    "ticker": "INTC",
-   "price": 57.07,
-   "pct_from_52w_high": -59.91
+   "price": 57.395,
+   "pct_from_52w_high": -59.68
   },
   {
    "ticker": "IUSN.DE",
-   "price": 9.293,
-   "pct_from_52w_high": -0.94
+   "price": 9.355,
+   "pct_from_52w_high": -2.58
   },
   {
    "ticker": "IWDA.AS",
-   "price": 132.06,
-   "pct_from_52w_high": -0.27
+   "price": 132.33,
+   "pct_from_52w_high": -0.16
   },
   {
    "ticker": "IWM",
-   "price": 268.07,
-   "pct_from_52w_high": -12.16
+   "price": 266.995,
+   "pct_from_52w_high": -12.51
   },
   {
    "ticker": "JNJ",
-   "price": 257.76,
-   "pct_from_52w_high": -11.19
+   "price": 260.05,
+   "pct_from_52w_high": -10.4
   },
   {
    "ticker": "JPM",
-   "price": 311.5,
-   "pct_from_52w_high": -15.01
+   "price": 311.225,
+   "pct_from_52w_high": -15.08
   },
   {
    "ticker": "KO",
-   "price": 94.07,
-   "pct_from_52w_high": -6.45
+   "price": 95.055,
+   "pct_from_52w_high": -5.47
   },
   {
    "ticker": "LIN",
-   "price": 508.25,
-   "pct_from_52w_high": -7.29
+   "price": 510.84,
+   "pct_from_52w_high": -6.82
   },
   {
    "ticker": "LLY",
-   "price": 1349.81,
-   "pct_from_52w_high": -8.5
+   "price": 1348.66,
+   "pct_from_52w_high": -8.58
   },
   {
    "ticker": "LMT",
-   "price": 624.79,
-   "pct_from_52w_high": -9.71
+   "price": 626.6,
+   "pct_from_52w_high": -9.45
   },
   {
    "ticker": "LOW",
-   "price": 219.4,
+   "price": 219.42,
    "pct_from_52w_high": -25.13
   },
   {
    "ticker": "MA",
-   "price": 685.49,
-   "pct_from_52w_high": 0.0
+   "price": 683.67,
+   "pct_from_52w_high": -0.34
   },
   {
    "ticker": "MAERSK-B.CO",
-   "price": 21780.0,
-   "pct_from_52w_high": -14.18
+   "price": 22100.0,
+   "pct_from_52w_high": -12.92
   },
   {
    "ticker": "MCD",
-   "price": 287.03,
-   "pct_from_52w_high": -16.01
+   "price": 289.28,
+   "pct_from_52w_high": -15.35
   },
   {
    "ticker": "META",
-   "price": 736.89,
-   "pct_from_52w_high": -5.51
+   "price": 730.63,
+   "pct_from_52w_high": -6.31
   },
   {
    "ticker": "MMM",
-   "price": 186.99,
-   "pct_from_52w_high": -5.03
+   "price": 188.735,
+   "pct_from_52w_high": -4.15
   },
   {
    "ticker": "MRK",
-   "price": 138.86,
-   "pct_from_52w_high": -11.51
+   "price": 138.32,
+   "pct_from_52w_high": -11.85
   },
   {
    "ticker": "MS",
-   "price": 168.66,
-   "pct_from_52w_high": -27.38
+   "price": 167.64,
+   "pct_from_52w_high": -27.82
   },
   {
    "ticker": "MSFT",
-   "price": 466.63,
-   "pct_from_52w_high": -16.55
+   "price": 464.875,
+   "pct_from_52w_high": -16.86
   },
   {
    "ticker": "MU",
-   "price": 760.19,
-   "pct_from_52w_high": -39.43
+   "price": 742.225,
+   "pct_from_52w_high": -40.86
   },
   {
    "ticker": "NDA-SE.ST",
-   "price": 179.6,
-   "pct_from_52w_high": -12.39
+   "price": 180.35,
+   "pct_from_52w_high": -12.02
   },
   {
    "ticker": "NEE",
-   "price": 83.95,
-   "pct_from_52w_high": -14.99
+   "price": 84.17,
+   "pct_from_52w_high": -14.76
   },
   {
    "ticker": "NFLX",
-   "price": 65.59,
-   "pct_from_52w_high": -39.8
+   "price": 64.785,
+   "pct_from_52w_high": -40.54
   },
   {
    "ticker": "NKE",
-   "price": 33.29,
-   "pct_from_52w_high": -51.39
+   "price": 33.675,
+   "pct_from_52w_high": -50.83
   },
   {
    "ticker": "NOVO-B.CO",
-   "price": 273.95,
-   "pct_from_52w_high": -33.17
+   "price": 283.25,
+   "pct_from_52w_high": -30.91
   },
   {
    "ticker": "NVDA",
-   "price": 141.83,
-   "pct_from_52w_high": -41.72
+   "price": 140.54,
+   "pct_from_52w_high": -42.25
   },
   {
    "ticker": "ORCL",
-   "price": 120.04,
-   "pct_from_52w_high": -52.03
+   "price": 116.99,
+   "pct_from_52w_high": -53.25
   },
   {
    "ticker": "ORSTED.CO",
-   "price": 156.85,
-   "pct_from_52w_high": -8.91
+   "price": 157.95,
+   "pct_from_52w_high": -8.28
   },
   {
    "ticker": "PEP",
-   "price": 141.93,
-   "pct_from_52w_high": -17.23
+   "price": 142.14,
+   "pct_from_52w_high": -17.11
   },
   {
    "ticker": "PFE",
-   "price": 26.71,
-   "pct_from_52w_high": -15.04
+   "price": 26.77,
+   "pct_from_52w_high": -14.85
   },
   {
    "ticker": "PG",
-   "price": 176.49,
-   "pct_from_52w_high": -0.98
+   "price": 175.8,
+   "pct_from_52w_high": -1.37
   },
   {
    "ticker": "PLTR",
-   "price": 208.16,
-   "pct_from_52w_high": -2.24
+   "price": 206.92,
+   "pct_from_52w_high": -2.83
   },
   {
    "ticker": "PYPL",
-   "price": 57.17,
-   "pct_from_52w_high": -8.86
+   "price": 56.85,
+   "pct_from_52w_high": -9.37
   },
   {
    "ticker": "QCOM",
-   "price": 164.86,
-   "pct_from_52w_high": -36.57
+   "price": 162.82,
+   "pct_from_52w_high": -37.36
   },
   {
    "ticker": "QQQ",
-   "price": 680.84,
-   "pct_from_52w_high": -10.75
+   "price": 676.96,
+   "pct_from_52w_high": -11.26
   },
   {
    "ticker": "RTX",
-   "price": 211.38,
-   "pct_from_52w_high": -6.83
+   "price": 211.1,
+   "pct_from_52w_high": -6.96
   },
   {
    "ticker": "SBUX",
-   "price": 106.66,
-   "pct_from_52w_high": -4.87
+   "price": 107.915,
+   "pct_from_52w_high": -3.75
   },
   {
    "ticker": "SLV",
-   "price": 38.3,
-   "pct_from_52w_high": -65.13
+   "price": 37.695,
+   "pct_from_52w_high": -65.68
   },
   {
    "ticker": "SPY",
-   "price": 740.23,
-   "pct_from_52w_high": -5.3
+   "price": 737.87,
+   "pct_from_52w_high": -5.6
   },
   {
    "ticker": "SXRV.DE",
-   "price": 1490.0,
-   "pct_from_52w_high": -7.03
+   "price": 1496.6,
+   "pct_from_52w_high": -6.61
   },
   {
    "ticker": "TLT",
-   "price": 79.67,
-   "pct_from_52w_high": -12.32
+   "price": 79.675,
+   "pct_from_52w_high": -12.31
   },
   {
    "ticker": "TMO",
-   "price": 728.27,
-   "pct_from_52w_high": -0.0
+   "price": 726.088,
+   "pct_from_52w_high": -0.49
   },
   {
    "ticker": "TSLA",
-   "price": 393.52,
-   "pct_from_52w_high": -16.17
+   "price": 384.28,
+   "pct_from_52w_high": -18.13
   },
   {
    "ticker": "TXN",
-   "price": 293.69,
-   "pct_from_52w_high": -12.08
+   "price": 293.765,
+   "pct_from_52w_high": -12.05
   },
   {
    "ticker": "UBER",
-   "price": 61.67,
-   "pct_from_52w_high": -30.11
+   "price": 60.73,
+   "pct_from_52w_high": -31.18
   },
   {
    "ticker": "UNH",
-   "price": 350.35,
-   "pct_from_52w_high": -24.1
+   "price": 353.81,
+   "pct_from_52w_high": -23.35
   },
   {
    "ticker": "UNP",
-   "price": 290.1,
-   "pct_from_52w_high": -8.19
+   "price": 292.55,
+   "pct_from_52w_high": -7.42
   },
   {
    "ticker": "UPS",
-   "price": 115.13,
-   "pct_from_52w_high": -5.95
+   "price": 114.91,
+   "pct_from_52w_high": -6.13
   },
   {
    "ticker": "V",
-   "price": 447.41,
-   "pct_from_52w_high": -0.03
+   "price": 447.195,
+   "pct_from_52w_high": -0.32
   },
   {
    "ticker": "VEA",
-   "price": 66.49,
-   "pct_from_52w_high": -10.2
+   "price": 66.025,
+   "pct_from_52w_high": -10.83
   },
   {
    "ticker": "VHYL.L",
@@ -764,18 +764,18 @@
   },
   {
    "ticker": "VOLV-B.ST",
-   "price": 353.2,
-   "pct_from_52w_high": -5.69
+   "price": 352.7,
+   "pct_from_52w_high": -5.82
   },
   {
    "ticker": "VT",
-   "price": 150.92,
-   "pct_from_52w_high": -7.25
+   "price": 150.275,
+   "pct_from_52w_high": -7.64
   },
   {
    "ticker": "VTI",
-   "price": 364.72,
-   "pct_from_52w_high": -5.3
+   "price": 363.61,
+   "pct_from_52w_high": -5.59
   },
   {
    "ticker": "VUSA.L",
@@ -784,8 +784,8 @@
   },
   {
    "ticker": "VWO",
-   "price": 52.53,
-   "pct_from_52w_high": -14.64
+   "price": 52.205,
+   "pct_from_52w_high": -15.17
   },
   {
    "ticker": "VWRL.L",
@@ -794,49 +794,49 @@
   },
   {
    "ticker": "VWS.CO",
-   "price": 168.7,
-   "pct_from_52w_high": -23.39
+   "price": 172.45,
+   "pct_from_52w_high": -21.68
   },
   {
    "ticker": "VZ",
-   "price": 51.29,
-   "pct_from_52w_high": -0.75
+   "price": 51.475,
+   "pct_from_52w_high": -0.4
   },
   {
    "ticker": "WFC",
-   "price": 79.84,
-   "pct_from_52w_high": -18.33
+   "price": 79.475,
+   "pct_from_52w_high": -18.7
   },
   {
    "ticker": "WMT",
-   "price": 124.71,
-   "pct_from_52w_high": -7.73
+   "price": 124.595,
+   "pct_from_52w_high": -7.82
   },
   {
    "ticker": "XLE",
-   "price": 62.08,
-   "pct_from_52w_high": -11.5
+   "price": 62.22,
+   "pct_from_52w_high": -11.3
   },
   {
    "ticker": "XLF",
-   "price": 56.1,
-   "pct_from_52w_high": -6.56
+   "price": 56.005,
+   "pct_from_52w_high": -6.72
   },
   {
    "ticker": "XLK",
-   "price": 167.56,
-   "pct_from_52w_high": -17.56
+   "price": 166.58,
+   "pct_from_52w_high": -18.04
   },
   {
    "ticker": "XLV",
-   "price": 181.48,
-   "pct_from_52w_high": -5.64
+   "price": 181.523,
+   "pct_from_52w_high": -5.61
   },
   {
    "ticker": "XOM",
-   "price": 160.16,
-   "pct_from_52w_high": -15.03
+   "price": 161.085,
+   "pct_from_52w_high": -14.54
   }
  ],
- "run_id": "52241753800"
+ "run_id": "52364952979"
 }
