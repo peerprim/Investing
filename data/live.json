@@ -1,12 +1,12 @@
 {
- "updated_at": "2026-12-29T02:59:31Z",
+ "updated_at": "2026-12-29T21:15:18Z",
  "kpis": {
   "sp500": {
-   "value": 7430.93,
-   "date": "2026-12-24",
-   "ytd_pct": 8.55,
+   "value": 7418.97,
+   "date": "2026-12-28",
+   "ytd_pct": 8.38,
    "ytd_label": "price return since last year-end close",
-   "prev_close": 7378.44
+   "prev_close": 7430.93
   },
   "dgs10": {
    "value": 5.04,
@@ -21,8 +21,8 @@
    "date": "2026-11-01"
   },
   "vix": {
-   "value": 14.82,
-   "date": "2026-12-24"
+   "value": 15.43,
+   "date": "2026-12-28"
   },
   "curve_10y2y": {
    "value": 0.19,
@@ -35,10 +35,6 @@
  },
  "series": {
   "sp500": [
-   [
-    "2025-12-12",
-    6827.41
-   ],
    [
     "2025-12-15",
     6816.51
@@ -1074,6 +1070,10 @@
    [
     "2026-12-24",
     7430.93
+   ],
+   [
+    "2026-12-28",
+    7418.97
    ]
   ],
   "dgs10": [
@@ -2120,10 +2120,6 @@
   ],
   "vix": [
    [
-    "2025-12-23",
-    14.0
-   ],
-   [
     "2025-12-24",
     13.47
    ],
@@ -3158,6 +3154,10 @@
    [
     "2026-12-24",
     14.82
+   ],
+   [
+    "2026-12-28",
+    15.43
    ]
   ],
   "curve_10y2y": [
@@ -4242,6 +4242,8 @@
   }
  ],
  "errors": [
-  "news:Yahoo Finance news: HTTPError: HTTP Error 404: Not Found"
+  "news:Yahoo Finance news: HTTPError: HTTP Error 404: Not Found",
+  "stooq:AAPL: URLError: <urlopen error timed out>",
+  "yahoo:AAPL: HTTPError: HTTP Error 429: Too Many Requests"
  ]
 }

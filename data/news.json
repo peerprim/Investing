@@ -1,6 +1,190 @@
 {
- "updated_at": "2026-12-29T12:38:09Z",
+ "updated_at": "2026-12-29T21:15:18Z",
  "items": [
+  {
+   "id": "39663d5b101b6f03",
+   "title": "Dow and S&P 500 see their first ‘death crosses’ since April 2025",
+   "url": "https://www.marketwatch.com/story/dow-and-s-p-500-are-on-track-for-their-first-death-crosses-since-april-2025-6021fc3f?mod=mw_rss_topstories",
+   "source": "MarketWatch top stories",
+   "published": "2026-12-29T21:12:00Z",
+   "category": "markets"
+  },
+  {
+   "id": "e39d2f6c83ca6a6e",
+   "title": "Google says attacker stole code of Gemini AI models in cyber breach",
+   "url": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html",
+   "source": "CNBC top news",
+   "published": "2026-12-29T21:08:46Z",
+   "category": "markets"
+  },
+  {
+   "id": "6b7f8817b79a68f6",
+   "title": "Gifting $19,000 tax-free sounds simple — until family expectations and strings attached get in the way",
+   "url": "https://www.marketwatch.com/story/gifting-19-000-tax-free-sounds-simple-until-family-expectations-and-strings-attached-get-in-the-way-fc0ad235?mod=mw_rss_topstories",
+   "source": "MarketWatch top stories",
+   "published": "2026-12-29T19:33:00Z",
+   "category": "markets"
+  },
+  {
+   "id": "cd910aad8b31d318",
+   "title": "What new memory price forecasts mean for Micron — plus, Starbucks experiments",
+   "url": "https://www.cnbc.com/investingclub/2026/12/29/what-new-memory-price-forecasts-mean-for-micron-plus-starbucks-experiments.html",
+   "source": "CNBC top news",
+   "published": "2026-12-29T19:27:36Z",
+   "category": "markets"
+  },
+  {
+   "id": "dc7033dcabc9dc5a",
+   "title": "House Democrats call Musk, Amodei, Altman, Zuckerberg to testify in February",
+   "url": "https://www.cnbc.com/2026/12/29/house-democrats-ai-hearing-musk-altman-zuckerberg.html",
+   "source": "CNBC top news",
+   "published": "2026-12-29T19:01:43Z",
+   "category": "markets"
+  },
+  {
+   "id": "e94e2af9cdba73f0",
+   "title": "Agencies release annual asset-size thresholds under Community Reinvestment Act regulations",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261229a.htm",
+   "source": "Federal Reserve press releases",
+   "published": "2026-12-29T19:00:00Z",
+   "category": "central bank"
+  },
+  {
+   "id": "c897bc79aad0e9f4",
+   "title": "Net-zero economy? GDP could show no growth at the end of 2026 — but don’t be fooled.",
+   "url": "https://www.marketwatch.com/story/net-zero-economy-gdp-could-show-no-growth-at-the-end-of-2026-but-dont-be-fooled-19fd449b?mod=mw_rss_topstories",
+   "source": "MarketWatch top stories",
+   "published": "2026-12-29T18:43:00Z",
+   "category": "markets"
+  },
+  {
+   "id": "ab17fde7e1eba69a",
+   "title": "The Saver’s Match starts in 2027. Here's who can get up to $1,000 for retirement",
+   "url": "https://www.cnbc.com/2026/12/29/savers-match-2027-eligibility.html",
+   "source": "CNBC top news",
+   "published": "2026-12-29T18:28:32Z",
+   "category": "markets"
+  },
+  {
+   "id": "bf2cd7d08246cda1",
+   "title": "What if there’s no ‘Santa Claus rally’ again this year? Why investors shouldn’t panic about 2027.",
+   "url": "https://www.marketwatch.com/story/what-if-theres-no-santa-claus-rally-again-this-year-why-investors-shouldnt-panic-about-2027-1f10b623?mod=mw_rss_topstories",
+   "source": "MarketWatch top stories",
+   "published": "2026-12-29T18:05:00Z",
+   "category": "markets"
+  },
+  {
+   "id": "90c565280f4a279d",
+   "title": "Blackstone’s new real estate co-chief explains how to make data centers a safe bet",
+   "url": "https://www.cnbc.com/2026/12/29/blackstones-global-co-head-of-real-estate-on-what-hes-buying-now.html",
+   "source": "CNBC top news",
+   "published": "2026-12-29T17:56:37Z",
+   "category": "markets"
+  },
+  {
+   "id": "28d25b5b29201cdc",
+   "title": "Want to work less but not ready to retire? Here’s how to make the shift.",
+   "url": "https://www.marketwatch.com/story/want-to-work-less-but-not-ready-to-retire-heres-how-to-make-the-shift-0001cdf7?mod=mw_rss_topstories",
+   "source": "MarketWatch top stories",
+   "published": "2026-12-29T17:52:00Z",
+   "category": "markets"
+  },
+  {
+   "id": "b53704957f5cb295",
+   "title": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?",
+   "url": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
+   "source": "MarketWatch top stories",
+   "published": "2026-12-29T17:30:00Z",
+   "category": "markets"
+  },
+  {
+   "id": "8ee65c6c458452ce",
+   "title": "Aptiv investors get more bad news. Wall Street still thinks the stock can take off.",
+   "url": "https://www.marketwatch.com/story/aptiv-investors-get-more-bad-news-wall-street-still-thinks-the-stock-can-take-off-99089c4d?mod=mw_rss_topstories",
+   "source": "MarketWatch top stories",
+   "published": "2026-12-29T17:26:00Z",
+   "category": "markets"
+  },
+  {
+   "id": "d03fdc5c998cec2f",
+   "title": "‘The house feels hostile as we age’: We spent $35,000 making our ‘forever’ home safe for our retirement",
+   "url": "https://www.marketwatch.com/story/the-house-feels-hostile-as-we-age-we-spent-35-000-making-our-forever-home-safe-for-our-retirement-dc9fb13f?mod=mw_rss_topstories",
+   "source": "MarketWatch top stories",
+   "published": "2026-12-29T17:04:00Z",
+   "category": "markets"
+  },
+  {
+   "id": "779eb66ea6d594e9",
+   "title": "If you trade on prediction markets, avoid these 4 types of wagers, experts say",
+   "url": "https://www.cnbc.com/make-it/2026/12/29/prediction-market-contracts-to-avoid.html",
+   "source": "CNBC top news",
+   "published": "2026-12-29T16:56:12Z",
+   "category": "markets"
+  },
+  {
+   "id": "81c653593d117861",
+   "title": "Amazon shares are doing something unusual",
+   "url": "https://www.cnbc.com/2026/12/29/amazon-shares-are-doing-something-unusual.html",
+   "source": "CNBC top news",
+   "published": "2026-12-29T16:55:33Z",
+   "category": "markets"
+  },
+  {
+   "id": "8a7e9ccbbf3ad016",
+   "title": "Should I start tax-loss harvesting and sell my mutual funds by Dec. 31? My financial adviser says yes.",
+   "url": "https://www.marketwatch.com/story/i-have-a-700-000-investment-account-my-adviser-wants-me-to-sell-my-mutual-funds-and-start-tax-loss-harvesting-is-that-wise-16ee8191?mod=mw_rss_topstories",
+   "source": "MarketWatch top stories",
+   "published": "2026-12-29T16:35:00Z",
+   "category": "markets"
+  },
+  {
+   "id": "08a02b8bd985b4a8",
+   "title": "Medicare Advantage to cut back on drugstore freebies, from bandages to vitamins — what’s next?",
+   "url": "https://www.marketwatch.com/story/medicare-advantage-to-cut-back-on-drugstore-freebies-from-bandages-to-vitamins-whats-next-3e0ce678?mod=mw_rss_topstories",
+   "source": "MarketWatch top stories",
+   "published": "2026-12-29T16:12:00Z",
+   "category": "markets"
+  },
+  {
+   "id": "2d106459eafc9b02",
+   "title": "2026 was a pivotal year for prediction markets. What awaits them in 2027",
+   "url": "https://www.cnbc.com/2026/12/29/what-2027-has-in-store-for-prediction-markets.html",
+   "source": "CNBC top news",
+   "published": "2026-12-29T14:51:07Z",
+   "category": "markets"
+  },
+  {
+   "id": "029e4a9283a5f433",
+   "title": "Corporate insiders used trusts to avoid gift tax and pass at least $178 billion to heirs, study finds",
+   "url": "https://www.cnbc.com/2026/12/29/executives-passed-178-billion-to-heirs-tax-free-using-trusts-new-study.html",
+   "source": "CNBC top news",
+   "published": "2026-12-29T14:12:06Z",
+   "category": "markets"
+  },
+  {
+   "id": "868ea78186af521b",
+   "title": "Starbucks to test new food items in 2027 as turnaround gains steam",
+   "url": "https://www.cnbc.com/2026/12/29/starbucks-2027-food-menu-tests.html",
+   "source": "CNBC top news",
+   "published": "2026-12-29T14:03:05Z",
+   "category": "markets"
+  },
+  {
+   "id": "978f6012d2be4b51",
+   "title": "Cuba posed ‘direct threat to our homeland’, says Trump after U.S. attacks island",
+   "url": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html",
+   "source": "CNBC top news",
+   "published": "2026-12-29T13:11:50Z",
+   "category": "markets"
+  },
+  {
+   "id": "c1a840c46f27f695",
+   "title": "Trump says U.S. has 'total control' of Hormuz as Iran questions Washington's commitment to talks",
+   "url": "https://www.cnbc.com/2026/12/29/us-trump-iran-war-oil.html",
+   "source": "CNBC top news",
+   "published": "2026-12-29T13:00:11Z",
+   "category": "markets"
+  },
   {
    "id": "6dd1e58c491add7b",
    "title": "OpenAI may lead the next big wave of IPOs after a historic 2026 on Wall Street",
@@ -58,14 +242,6 @@
    "category": "markets"
   },
   {
-   "id": "b53704957f5cb295",
-   "title": "We fear our 401(k)s will run out. So why do we treat our paychecks as infinite?",
-   "url": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
-   "source": "MarketWatch top stories",
-   "published": "2026-12-29T11:15:00Z",
-   "category": "markets"
-  },
-  {
    "id": "6b169c4b1250895b",
    "title": "My brother left 70% of his estate to charities. Can I challenge these beneficiary designations?",
    "url": "https://www.marketwatch.com/story/my-brother-left-70-of-his-estate-to-charities-can-i-challenge-these-beneficiary-designations-3130aff3?mod=mw_rss_topstories",
@@ -98,27 +274,11 @@
    "category": "markets"
   },
   {
-   "id": "978f6012d2be4b51",
-   "title": "Trump says Cuba posed ‘direct threat to our homeland’ after U.S. attacks island",
-   "url": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html",
-   "source": "CNBC top news",
-   "published": "2026-12-29T09:55:34Z",
-   "category": "markets"
-  },
-  {
    "id": "e1119790caace016",
    "title": "Treasury yields rise as investors await Fed Minutes",
    "url": "https://www.cnbc.com/2026/12/29/treasury-yields-holiday-week.html",
    "source": "CNBC top news",
    "published": "2026-12-29T09:23:15Z",
-   "category": "markets"
-  },
-  {
-   "id": "c1a840c46f27f695",
-   "title": "Trump says U.S. has 'total control' of Hormuz as Iran questions Washington's commitment to talks",
-   "url": "https://www.cnbc.com/2026/12/29/us-trump-iran-war-oil.html",
-   "source": "CNBC top news",
-   "published": "2026-12-29T05:17:31Z",
    "category": "markets"
   },
   {
@@ -138,6 +298,14 @@
    "category": "markets"
   },
   {
+   "id": "e628589146d045a0",
+   "title": "The Iran war tested crypto. Here's how Dubai and bitcoin fared",
+   "url": "https://www.cnbc.com/2026/12/29/dubai-crypto-iran-war-bitcoin.html",
+   "source": "CNBC top news",
+   "published": "2026-12-29T03:44:43Z",
+   "category": "markets"
+  },
+  {
    "id": "2395f1777a1d1bdf",
    "title": "The year’s most popular Moneyist letter came from a Walmart worker in his 70s",
    "url": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
@@ -151,14 +319,6 @@
    "url": "https://www.marketwatch.com/story/sound-smart-at-your-holiday-table-with-these-conversation-starters-around-ai-wealth-and-more-0300d163?mod=mw_rss_topstories",
    "source": "MarketWatch top stories",
    "published": "2026-12-29T00:50:00Z",
-   "category": "markets"
-  },
-  {
-   "id": "e628589146d045a0",
-   "title": "The Iran war tested crypto. Here's how Dubai and bitcoin fared",
-   "url": "https://www.cnbc.com/2026/12/29/dubai-crypto-iran-war-bitcoin.html",
-   "source": "CNBC top news",
-   "published": "2026-12-29T00:21:14Z",
    "category": "markets"
   },
   {
@@ -210,14 +370,6 @@
    "category": "markets"
   },
   {
-   "id": "08a02b8bd985b4a8",
-   "title": "Medicare Advantage to cut back on drugstore freebies, from bandages to vitamins — what’s next?",
-   "url": "https://www.marketwatch.com/story/medicare-advantage-to-cut-back-on-drugstore-freebies-from-bandages-to-vitamins-whats-next-3e0ce678?mod=mw_rss_topstories",
-   "source": "MarketWatch top stories",
-   "published": "2026-12-28T19:15:00Z",
-   "category": "markets"
-  },
-  {
    "id": "a0e11766ee6f48f1",
    "title": "Trump says U.S. launched a ‘precision strike’ against Cuba",
    "url": "https://www.cnbc.com/2026/12/28/cuba-precision-strike-trump-missile.html",
@@ -231,14 +383,6 @@
    "url": "https://www.marketwatch.com/story/its-not-just-chips-how-new-controls-on-exports-to-china-could-hit-the-broader-ai-trade-7a982943?mod=mw_rss_topstories",
    "source": "MarketWatch top stories",
    "published": "2026-12-28T18:13:00Z",
-   "category": "markets"
-  },
-  {
-   "id": "6b7f8817b79a68f6",
-   "title": "Gifting $19,000 tax-free sounds simple — until family expectations and strings attached get in the way",
-   "url": "https://www.marketwatch.com/story/gifting-19-000-tax-free-sounds-simple-until-family-expectations-and-strings-attached-get-in-the-way-fc0ad235?mod=mw_rss_topstories",
-   "source": "MarketWatch top stories",
-   "published": "2026-12-28T17:45:00Z",
    "category": "markets"
   },
   {
@@ -439,14 +583,6 @@
    "url": "https://www.cnbc.com/investingclub/2026/12/27/2-big-things-were-watching-in-the-stock-market-in-the-week-ahead.html",
    "source": "CNBC top news",
    "published": "2026-12-27T22:30:10Z",
-   "category": "markets"
-  },
-  {
-   "id": "d03fdc5c998cec2f",
-   "title": "‘The house feels hostile as we age’: We spent $35,000 making our ‘forever’ home safe for our retirement",
-   "url": "https://www.marketwatch.com/story/the-house-feels-hostile-as-we-age-we-spent-35-000-making-our-forever-home-safe-for-our-retirement-dc9fb13f?mod=mw_rss_topstories",
-   "source": "MarketWatch top stories",
-   "published": "2026-12-27T21:54:00Z",
    "category": "markets"
   },
   {
@@ -1063,142 +1199,6 @@
    "url": "https://www.marketwatch.com/story/trump-warns-a-unanimous-chip-export-bill-could-spark-a-large-scale-trade-war-heres-how-he-could-still-derail-it-a6cd43d8?mod=mw_rss_topstories",
    "source": "MarketWatch top stories",
    "published": "2026-12-23T11:19:00Z",
-   "category": "markets"
-  },
-  {
-   "id": "14f3707b7b2adb4b",
-   "title": "Without Fed decision days, the S&P 500 would be 55% lower — and that’s just one of Goldman Sachs’s wildest market stats",
-   "url": "https://www.marketwatch.com/story/the-s-p-500-would-be-trading-at-3-290-if-you-take-out-all-fed-decision-days-e3fc11cc?mod=mw_rss_topstories",
-   "source": "MarketWatch top stories",
-   "published": "2026-12-23T11:16:00Z",
-   "category": "markets"
-  },
-  {
-   "id": "f31e30000357ef49",
-   "title": "The S&P 500's biggest winner this year isn't an AI name. How to trade it from here",
-   "url": "https://www.cnbc.com/2026/12/22/the-sp-500s-biggest-winner-this-year-isnt-an-ai-name-how-to-trade-it-from-here.html",
-   "source": "CNBC top news",
-   "published": "2026-12-23T11:08:41Z",
-   "category": "markets"
-  },
-  {
-   "id": "dc80f5973bc193f2",
-   "title": "SoftBank’s $200 billion OpenAI bet: Why Masayoshi Son isn’t worried about a dot-com repeat",
-   "url": "https://www.marketwatch.com/story/softbanks-200-billion-openai-bet-why-masayoshi-son-isnt-worried-about-a-dot-com-repeat-21b2e73a?mod=mw_rss_topstories",
-   "source": "MarketWatch top stories",
-   "published": "2026-12-23T10:58:00Z",
-   "category": "markets"
-  },
-  {
-   "id": "437ad485942d086f",
-   "title": "Retired MLB star Clay Buchholz relists his Texas megamansion for a reduced $10.5 million",
-   "url": "https://www.marketwatch.com/story/retired-mlb-star-clay-buchholz-relists-his-texas-megamansion-for-a-reduced-10-5-million-8941c2d7?mod=mw_rss_topstories",
-   "source": "MarketWatch top stories",
-   "published": "2026-12-23T09:59:00Z",
-   "category": "markets"
-  },
-  {
-   "id": "d8a8995b11ce6f09",
-   "title": "Ukrainian debt ‘unsustainable,’ IMF warns, ahead of holiday ceasefire with Russia",
-   "url": "https://www.cnbc.com/2026/12/23/imf-ukraine-debt-ceasfire-russia.html",
-   "source": "CNBC top news",
-   "published": "2026-12-23T09:44:20Z",
-   "category": "markets"
-  },
-  {
-   "id": "7b2dcbb0e885b5d3",
-   "title": "Nvidia’s $70 billion investment spree in 2026 deepens AI companies’ reliance on chipmaker",
-   "url": "https://www.cnbc.com/2026/12/23/nvidia-investment-spree-2026.html",
-   "source": "CNBC top news",
-   "published": "2026-12-23T08:46:15Z",
-   "category": "markets"
-  },
-  {
-   "id": "d8eb7911707ffa9e",
-   "title": "America's relationships and global order will be tested in 2027's electoral supercycle",
-   "url": "https://www.cnbc.com/2026/12/23/2027-elections-france-nato-ukraine.html",
-   "source": "CNBC top news",
-   "published": "2026-12-23T07:17:30Z",
-   "category": "markets"
-  },
-  {
-   "id": "b456025ce591a397",
-   "title": "OpenAI’s ‘wedding’ report shows the risks of humanizing AI, experts say",
-   "url": "https://www.cnbc.com/2026/12/23/openai-wedding-ai-language-trust.html",
-   "source": "CNBC top news",
-   "published": "2026-12-23T04:45:19Z",
-   "category": "markets"
-  },
-  {
-   "id": "38dec13b46d52773",
-   "title": "Trump says 'no immediate plan' for new military action against Iran",
-   "url": "https://www.cnbc.com/2026/12/23/us-israel-iran-war-trump-eisenkot.html",
-   "source": "CNBC top news",
-   "published": "2026-12-23T03:11:07Z",
-   "category": "markets"
-  },
-  {
-   "id": "fc3b1c05e76daa82",
-   "title": "Bitcoin rallies after Anthropic research appears to temper quantum jitters",
-   "url": "https://www.cnbc.com/2026/12/22/bitcoin-rallies-after-as-anthropic-research-tempers-quantum-jitters.html",
-   "source": "CNBC top news",
-   "published": "2026-12-23T00:08:53Z",
-   "category": "markets"
-  },
-  {
-   "id": "23d317913418af9f",
-   "title": "Cramer's lightning round: Buy IBM",
-   "url": "https://www.cnbc.com/2026/12/22/cramers-lightning-round-buy-ibm.html",
-   "source": "CNBC top news",
-   "published": "2026-12-22T23:55:01Z",
-   "category": "markets"
-  },
-  {
-   "id": "fe81308bc0ab3311",
-   "title": "Why wealthy Asian buyers are spending millions on homes in the Swiss Alps",
-   "url": "https://www.cnbc.com/2026/12/23/swiss-alps-property-asian-buyers.html",
-   "source": "CNBC top news",
-   "published": "2026-12-22T23:45:21Z",
-   "category": "markets"
-  },
-  {
-   "id": "d532919df87334ef",
-   "title": "This Nvidia ETF is up about 40% in the quarter. Think twice before you hop in",
-   "url": "https://www.cnbc.com/2026/12/22/nvidia-inverse-etf-performance-and-risks.html",
-   "source": "CNBC top news",
-   "published": "2026-12-22T23:24:32Z",
-   "category": "markets"
-  },
-  {
-   "id": "a863451347d40010",
-   "title": "Jim Cramer identifies 5 stock market ‘no-fly zones’ for investors to avoid",
-   "url": "https://www.cnbc.com/2026/12/22/jim-cramer-5-stock-market-no-fly-zones-for-investors-to-avoid.html",
-   "source": "CNBC top news",
-   "published": "2026-12-22T23:12:44Z",
-   "category": "markets"
-  },
-  {
-   "id": "389c9d3140bb653f",
-   "title": "Nvidia and other chip stocks slide after the Match Act passes. China’s next move is the big question.",
-   "url": "https://www.marketwatch.com/story/nvidia-and-asml-stock-fall-after-congress-passes-the-match-act-why-beijing-may-hold-its-fire-e17ea024?mod=mw_rss_topstories",
-   "source": "MarketWatch top stories",
-   "published": "2026-12-22T22:45:00Z",
-   "category": "markets"
-  },
-  {
-   "id": "b7762d739a0ed4b1",
-   "title": "Israel's Eisenkot lands in Florida for first meeting with Trump",
-   "url": "https://www.cnbc.com/2026/12/22/israel-eisenkot-trump.html",
-   "source": "CNBC top news",
-   "published": "2026-12-22T21:22:48Z",
-   "category": "markets"
-  },
-  {
-   "id": "bb3d20785a0c08f8",
-   "title": "Comcast co-CEO Brian Roberts to sell Versant stake to investor Len Blavatnik",
-   "url": "https://www.cnbc.com/2026/12/22/comcast-brian-roberts-versant-stake-len-blavatnik.html",
-   "source": "CNBC top news",
-   "published": "2026-12-22T21:19:22Z",
    "category": "markets"
   }
  ]
