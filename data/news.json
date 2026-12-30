@@ -1,12 +1,20 @@
 {
- "updated_at": "2026-12-30T02:43:40Z",
+ "updated_at": "2026-12-30T11:55:45Z",
  "items": [
   {
-   "id": "b8c9694ad563818f",
-   "title": "Asian bank cyberattacks led to $20 million in unauthorized transfers. What could change in 2027",
-   "url": "https://www.cnbc.com/2026/12/30/asia-bank-cyberattacks-transfer-delays.html",
-   "source": "CNBC top news",
-   "published": "2026-12-30T01:46:12Z",
+   "id": "95d7c0dba1f595aa",
+   "title": "The Fed may be finished hiking sooner than markets think. Why this strategist sees a dovish pivot coming.",
+   "url": "https://www.marketwatch.com/story/the-fed-may-be-finished-hiking-sooner-than-markets-think-why-this-strategist-sees-a-dovish-pivot-coming-ef6173a3?mod=mw_rss_topstories",
+   "source": "MarketWatch top stories",
+   "published": "2026-12-30T11:47:00Z",
+   "category": "markets"
+  },
+  {
+   "id": "349674d7857b6ff9",
+   "title": "AI’s top CEOs to face off with new Democratic-led Congress. Why more safety rules could benefit Big Tech.",
+   "url": "https://www.marketwatch.com/story/ais-top-ceos-to-face-off-with-new-democratic-led-congress-why-more-safety-rules-could-benefit-big-tech-4a8c995d?mod=mw_rss_topstories",
+   "source": "MarketWatch top stories",
+   "published": "2026-12-30T11:27:00Z",
    "category": "markets"
   },
   {
@@ -14,7 +22,87 @@
    "title": "My late brother left 70% of his estate to his favorite charities. How can I undo this?",
    "url": "https://www.marketwatch.com/story/my-brother-left-70-of-his-estate-to-charities-can-i-challenge-these-beneficiary-designations-3130aff3?mod=mw_rss_topstories",
    "source": "MarketWatch top stories",
-   "published": "2026-12-30T01:45:00Z",
+   "published": "2026-12-30T11:15:00Z",
+   "category": "markets"
+  },
+  {
+   "id": "e3fba8dc62d41fd5",
+   "title": "Claude Desktop privacy backlash tests Anthropic’s safety pitch",
+   "url": "https://www.cnbc.com/2026/12/30/anthropic-claude-privacy-backlash.html",
+   "source": "CNBC top news",
+   "published": "2026-12-30T10:31:09Z",
+   "category": "markets"
+  },
+  {
+   "id": "135a92db900dc005",
+   "title": "Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike",
+   "url": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
+   "source": "CNBC top news",
+   "published": "2026-12-30T10:15:02Z",
+   "category": "markets"
+  },
+  {
+   "id": "7c32bc89567443aa",
+   "title": "‘I found him researching a trip to Japan’: My husband, 62, wants to retire. Is it selfish to ask him to wait?",
+   "url": "https://www.marketwatch.com/story/i-found-him-researching-a-trip-to-japan-my-husband-62-wants-to-retire-is-it-selfish-to-ask-him-to-wait-b707e43a?mod=mw_rss_topstories",
+   "source": "MarketWatch top stories",
+   "published": "2026-12-30T10:15:00Z",
+   "category": "markets"
+  },
+  {
+   "id": "84717588a8853019",
+   "title": "From diamonds to wine, luxury investments are in a downturn — but 'emotional dividends' are paying out",
+   "url": "https://www.cnbc.com/2026/12/30/luxury-collectibles-investment-emotional-yield.html",
+   "source": "CNBC top news",
+   "published": "2026-12-30T10:13:40Z",
+   "category": "markets"
+  },
+  {
+   "id": "65bbc4581ef6a0e3",
+   "title": "How NFL star Rob Gronkowski built this $13 million real estate portfolio after frugal lifestyle in his rookie years",
+   "url": "https://www.marketwatch.com/story/how-nfl-star-rob-gronkowski-built-this-13-million-real-estate-portfolio-after-frugal-lifestyle-in-his-rookie-years-8c405eff?mod=mw_rss_topstories",
+   "source": "MarketWatch top stories",
+   "published": "2026-12-30T10:03:00Z",
+   "category": "markets"
+  },
+  {
+   "id": "7fe35834fc6cba03",
+   "title": "Trump says patience with 'Cuban dictatorship is not unlimited' as UN chief condemns American strikes",
+   "url": "https://www.cnbc.com/2026/12/30/us-cuba-attack-trump-un.html",
+   "source": "CNBC top news",
+   "published": "2026-12-30T09:57:05Z",
+   "category": "markets"
+  },
+  {
+   "id": "b8c9694ad563818f",
+   "title": "Asian bank cyberattacks led to $20 million in unauthorized transfers. Customers could face longer waits",
+   "url": "https://www.cnbc.com/2026/12/30/asia-bank-cyberattacks-transfer-delays.html",
+   "source": "CNBC top news",
+   "published": "2026-12-30T07:50:23Z",
+   "category": "markets"
+  },
+  {
+   "id": "007c0b3a811e3299",
+   "title": "The boldest bitcoin predictions for 2027 are in — from $25,000 to $150,000",
+   "url": "https://www.cnbc.com/2026/12/30/bitcoin-price-predictions-2027.html",
+   "source": "CNBC top news",
+   "published": "2026-12-30T06:44:35Z",
+   "category": "markets"
+  },
+  {
+   "id": "6caf9a25f2a884c8",
+   "title": "Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says",
+   "url": "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html",
+   "source": "CNBC top news",
+   "published": "2026-12-30T06:23:11Z",
+   "category": "markets"
+  },
+  {
+   "id": "0be12005835f18db",
+   "title": "China's stock market is headed for its worst year since 2022. Here’s what to expect in 2027",
+   "url": "https://www.cnbc.com/2026/12/30/china-stock-slump-ai-2027.html",
+   "source": "CNBC top news",
+   "published": "2026-12-30T04:51:27Z",
    "category": "markets"
   },
   {
@@ -34,14 +122,6 @@
    "category": "markets"
   },
   {
-   "id": "0be12005835f18db",
-   "title": "China's stock market is headed for its worst year since 2022. Here’s what to expect in 2027",
-   "url": "https://www.cnbc.com/2026/12/30/china-stock-slump-ai-2027.html",
-   "source": "CNBC top news",
-   "published": "2026-12-29T23:59:49Z",
-   "category": "markets"
-  },
-  {
    "id": "b53704957f5cb295",
    "title": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?",
    "url": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
@@ -50,11 +130,11 @@
    "category": "markets"
   },
   {
-   "id": "349674d7857b6ff9",
-   "title": "AI’s top CEOs to face off with new Democratic-led Congress. Why more safety rules could benefit Big Tech.",
-   "url": "https://www.marketwatch.com/story/ais-top-ceos-to-face-off-with-new-democratic-led-congress-why-more-safety-rules-could-benefit-big-tech-4a8c995d?mod=mw_rss_topstories",
-   "source": "MarketWatch top stories",
-   "published": "2026-12-29T23:11:00Z",
+   "id": "40f93eed04982b42",
+   "title": "Anthropic ends Claude data collection test from desktops after privacy backlash",
+   "url": "https://www.cnbc.com/2026/12/29/anthropic-claude-desktop-fraud-test-privacy-backlash.html",
+   "source": "CNBC top news",
+   "published": "2026-12-29T22:24:58Z",
    "category": "markets"
   },
   {
@@ -1119,86 +1199,6 @@
    "url": "https://www.marketwatch.com/story/social-security-could-run-out-of-money-sooner-than-expected-heres-how-much-your-monthly-check-could-get-cut-75aefee5?mod=mw_rss_topstories",
    "source": "MarketWatch top stories",
    "published": "2026-12-23T17:17:00Z",
-   "category": "markets"
-  },
-  {
-   "id": "a30c76d420c729de",
-   "title": "Software engineers are having an identity crisis: ‘No one here is writing code anymore’",
-   "url": "https://www.marketwatch.com/story/software-engineers-are-having-an-identity-crisis-no-one-here-is-writing-code-anymore-023ed473?mod=mw_rss_topstories",
-   "source": "MarketWatch top stories",
-   "published": "2026-12-23T17:12:00Z",
-   "category": "markets"
-  },
-  {
-   "id": "73954d67249156ae",
-   "title": "ASML plans lobbying push against U.S. AI chip bill that targeted Nvidia",
-   "url": "https://www.cnbc.com/2026/12/23/asml-ai-chip-export-bill-china.html",
-   "source": "CNBC top news",
-   "published": "2026-12-23T17:10:38Z",
-   "category": "markets"
-  },
-  {
-   "id": "a19878df73cfb218",
-   "title": "UAE ‘Spy Sheikh’ gives up 49% Trump crypto stake weeks before Democrats gain power",
-   "url": "https://www.cnbc.com/2026/12/23/trump-crypto-world-liberty-financial-uae-spy-sheikh.html",
-   "source": "CNBC top news",
-   "published": "2026-12-23T16:40:33Z",
-   "category": "markets"
-  },
-  {
-   "id": "bc463605430249ea",
-   "title": "Looking to 'cash-maxx' in the new year? Here's when financial planners say a higher rate is worth switching banks",
-   "url": "https://www.cnbc.com/make-it/2026/12/23/when-to-switch-savings-accounts.html",
-   "source": "CNBC top news",
-   "published": "2026-12-23T16:30:04Z",
-   "category": "markets"
-  },
-  {
-   "id": "9ad24719dddea6ea",
-   "title": "This consumer stock just went through a dramatic momentum shift. How to trade it from here",
-   "url": "https://www.cnbc.com/2026/12/23/this-consumer-stocks-just-went-through-a-dramatic-momentum-shift-how-to-trade-it-from-here.html",
-   "source": "CNBC top news",
-   "published": "2026-12-23T16:22:33Z",
-   "category": "markets"
-  },
-  {
-   "id": "92c60d0fb3d7ff05",
-   "title": "Trump leaves open whether he’ll sign AI chip export control bill",
-   "url": "https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html",
-   "source": "CNBC top news",
-   "published": "2026-12-23T16:04:16Z",
-   "category": "markets"
-  },
-  {
-   "id": "3271ebba9712b976",
-   "title": "Core inflation accelerated to a three-year high, Fed’s preferred measure shows",
-   "url": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html",
-   "source": "CNBC top news",
-   "published": "2026-12-23T15:16:06Z",
-   "category": "markets"
-  },
-  {
-   "id": "f5d3e396184a01f1",
-   "title": "Republicans are losing faith in the economy under Trump, surveys show",
-   "url": "https://www.cnbc.com/2026/12/23/republicans-economy-confidence-trump.html",
-   "source": "CNBC top news",
-   "published": "2026-12-23T15:03:18Z",
-   "category": "markets"
-  },
-  {
-   "id": "36c08f364efe97d8",
-   "title": "OpenAI’s poetry-writing agents just proved that bots aren’t superior to us in this small way",
-   "url": "https://www.cnbc.com/make-it/2026/12/23/openai-ai-agents-virtual-wedding-procrastination.html",
-   "source": "CNBC top news",
-   "published": "2026-12-23T14:34:02Z",
-   "category": "markets"
-  },
-  {
-   "id": "a6417903912763fe",
-   "title": "A new class of drugs could reshape treatment for a common blood cancer. J&J is leading the race",
-   "url": "https://www.cnbc.com/2026/12/23/jj-ramantamig-multiple-myeloma.html",
-   "source": "CNBC top news",
-   "published": "2026-12-23T13:51:38Z",
    "category": "markets"
   }
  ]
