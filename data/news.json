@@ -1,6 +1,86 @@
 {
- "updated_at": "2026-12-31T01:04:50Z",
+ "updated_at": "2026-12-31T09:29:27Z",
  "items": [
+  {
+   "id": "eb6790015a1dfaa6",
+   "title": "10-year Treasury yield jumps above 5.1% as oil rallies on Iran report",
+   "url": "https://www.cnbc.com/2026/12/31/treasury-yields-iran-war.html",
+   "source": "CNBC top news",
+   "published": "2026-12-31T08:59:05Z",
+   "category": "markets"
+  },
+  {
+   "id": "3bb5155a866f62ed",
+   "title": "Oil prices jump on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years",
+   "url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
+   "source": "CNBC top news",
+   "published": "2026-12-31T08:40:01Z",
+   "category": "markets"
+  },
+  {
+   "id": "660aa0ff6fef82b3",
+   "title": "Booming pharma stocks face a testing year of cheaper GLP-1s, cancer trials, and patent cliffs",
+   "url": "https://www.cnbc.com/2026/12/31/pharma-2027-obesity-drugs-cancer.html",
+   "source": "CNBC top news",
+   "published": "2026-12-31T06:00:01Z",
+   "category": "markets"
+  },
+  {
+   "id": "1dd87d29f052265c",
+   "title": "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says",
+   "url": "https://www.cnbc.com/2026/12/31/china-taiwan-military-us-pentagon-report.html",
+   "source": "CNBC top news",
+   "published": "2026-12-31T05:39:43Z",
+   "category": "markets"
+  },
+  {
+   "id": "30a53bd1ad057f10",
+   "title": "Is the stock market open on New Year’s Eve and New Year’s Day?",
+   "url": "https://www.marketwatch.com/story/is-the-stock-market-open-on-new-years-eve-and-new-years-day-8e83285c?mod=mw_rss_topstories",
+   "source": "MarketWatch top stories",
+   "published": "2026-12-31T05:01:00Z",
+   "category": "markets"
+  },
+  {
+   "id": "83f217604e80d155",
+   "title": "Crypto hack losses more than tripled to a record high in 2026 with overall theft at $10 billion",
+   "url": "https://www.cnbc.com/2026/12/31/crypto-hack-losses-2026.html",
+   "source": "CNBC top news",
+   "published": "2026-12-31T03:26:20Z",
+   "category": "markets"
+  },
+  {
+   "id": "0cff8456d2b94ce4",
+   "title": "China's factory activity contracts for a third straight month",
+   "url": "https://www.cnbc.com/2026/12/31/chinas-factory-activity-contracts-for-a-third-straight-month.html",
+   "source": "CNBC top news",
+   "published": "2026-12-31T02:42:53Z",
+   "category": "markets"
+  },
+  {
+   "id": "6b169c4b1250895b",
+   "title": "My late brother left 70% of his estate to his favorite charities. How can I undo this?",
+   "url": "https://www.marketwatch.com/story/my-brother-left-70-of-his-estate-to-charities-can-i-challenge-these-beneficiary-designations-3130aff3?mod=mw_rss_topstories",
+   "source": "MarketWatch top stories",
+   "published": "2026-12-31T02:15:00Z",
+   "category": "markets"
+  },
+  {
+   "id": "abcdc15b65a8f087",
+   "title": "My brother took in our father — but now he’s evicting my two sisters from our family home. What can I do?",
+   "url": "https://www.marketwatch.com/story/my-brother-took-in-our-father-now-hes-evicting-my-sisters-from-our-family-home-what-can-i-do-6a3a19cf?mod=mw_rss_topstories",
+   "source": "MarketWatch top stories",
+   "published": "2026-12-31T02:00:00Z",
+   "category": "markets"
+  },
+  {
+   "id": "7c32bc89567443aa",
+   "title": "My husband, 62, wants to retire and visit Japan. Is it selfish to ask him to wait?",
+   "url": "https://www.marketwatch.com/story/i-found-him-researching-a-trip-to-japan-my-husband-62-wants-to-retire-is-it-selfish-to-ask-him-to-wait-b707e43a?mod=mw_rss_topstories",
+   "source": "MarketWatch top stories",
+   "published": "2026-12-31T01:45:00Z",
+   "category": "markets"
+  },
   {
    "id": "668d999a3a9da1a3",
    "title": "Inside India newsletter: Gold’s worst drop since 2013 puts India’s booming loan industry at risk",
@@ -82,14 +162,6 @@
    "category": "markets"
   },
   {
-   "id": "7c32bc89567443aa",
-   "title": "‘I found him researching a trip to Japan’: My husband, 62, wants to retire. Is it selfish to ask him to wait?",
-   "url": "https://www.marketwatch.com/story/i-found-him-researching-a-trip-to-japan-my-husband-62-wants-to-retire-is-it-selfish-to-ask-him-to-wait-b707e43a?mod=mw_rss_topstories",
-   "source": "MarketWatch top stories",
-   "published": "2026-12-30T20:00:00Z",
-   "category": "markets"
-  },
-  {
    "id": "ba768e69fb8119ac",
    "title": "Prediction market traders are split on rate outlook for 2027",
    "url": "https://www.cnbc.com/2026/12/30/prediction-market-traders-are-split-on-rate-outlook-for-2027.html",
@@ -154,14 +226,6 @@
    "category": "markets"
   },
   {
-   "id": "abcdc15b65a8f087",
-   "title": "My brother kindly took in our father — but now he’s evicting my sisters from our family home. What can I do?",
-   "url": "https://www.marketwatch.com/story/my-brother-took-in-our-father-now-hes-evicting-my-sisters-from-our-family-home-what-can-i-do-6a3a19cf?mod=mw_rss_topstories",
-   "source": "MarketWatch top stories",
-   "published": "2026-12-30T19:00:00Z",
-   "category": "markets"
-  },
-  {
    "id": "8655541140e0dc0e",
    "title": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
    "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm",
@@ -207,14 +271,6 @@
    "url": "https://www.cnbc.com/2026/12/30/restaurant-bankruptcies-2026.html",
    "source": "CNBC top news",
    "published": "2026-12-30T17:39:28Z",
-   "category": "markets"
-  },
-  {
-   "id": "6b169c4b1250895b",
-   "title": "My late brother left 70% of his estate to his favorite charities. How can I undo this?",
-   "url": "https://www.marketwatch.com/story/my-brother-left-70-of-his-estate-to-charities-can-i-challenge-these-beneficiary-designations-3130aff3?mod=mw_rss_topstories",
-   "source": "MarketWatch top stories",
-   "published": "2026-12-30T17:15:00Z",
    "category": "markets"
   },
   {
@@ -1143,62 +1199,6 @@
    "url": "https://www.marketwatch.com/story/does-the-stock-market-close-early-tomorrow-for-christmas-eve-whats-open-on-christmas-day-cb31faa4?mod=mw_rss_topstories",
    "source": "MarketWatch top stories",
    "published": "2026-12-24T21:00:00Z",
-   "category": "markets"
-  },
-  {
-   "id": "a4706cb61ccea443",
-   "title": "SpaceX stands to be the biggest contributor to the AI buildout — and these stocks could benefit",
-   "url": "https://www.marketwatch.com/story/spacex-stands-to-be-the-biggest-contributor-to-the-ai-buildout-and-these-stocks-could-benefit-1d919c16?mod=mw_rss_topstories",
-   "source": "MarketWatch top stories",
-   "published": "2026-12-24T19:08:00Z",
-   "category": "markets"
-  },
-  {
-   "id": "c5400f589b490ab8",
-   "title": "Cyberattacks are driving the next big AI trade",
-   "url": "https://www.marketwatch.com/story/cyberattacks-are-driving-the-next-big-ai-trade-c839e3c0?mod=mw_rss_topstories",
-   "source": "MarketWatch top stories",
-   "published": "2026-12-24T16:45:00Z",
-   "category": "markets"
-  },
-  {
-   "id": "f9f132ae2a8d1944",
-   "title": "Christmas Eve rally lifts our stocks — and why we’re not sweating Meta’s glasses setback",
-   "url": "https://www.cnbc.com/investingclub/2026/12/24/christmas-eve-rally-lifts-our-stocks-and-why-were-not-sweating-metas-glasses-setback.html",
-   "source": "CNBC top news",
-   "published": "2026-12-24T16:44:04Z",
-   "category": "markets"
-  },
-  {
-   "id": "649b25d295bd1ba7",
-   "title": "Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann",
-   "url": "https://www.cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html",
-   "source": "CNBC top news",
-   "published": "2026-12-24T16:34:28Z",
-   "category": "markets"
-  },
-  {
-   "id": "2208231b491bf19e",
-   "title": "Jim Cramer says these 5 stocks would make great Christmas gifts for your kids",
-   "url": "https://www.cnbc.com/2026/12/22/jim-cramer-these-5-stocks-could-be-the-best-christmas-gifts-for-kids.html",
-   "source": "CNBC top news",
-   "published": "2026-12-24T16:11:59Z",
-   "category": "markets"
-  },
-  {
-   "id": "fa1f5772f5d0b139",
-   "title": "12 anonymous executives predict the events that will shake up sports and media in 2027",
-   "url": "https://www.cnbc.com/2026/12/24/12-executives-predict-events-that-will-shake-up-sports-media-in-2027.html",
-   "source": "CNBC top news",
-   "published": "2026-12-24T14:18:35Z",
-   "category": "markets"
-  },
-  {
-   "id": "417c3848475bcac0",
-   "title": "Tom Lee defends $188 million Bitmine pay package as shares and ether suffer steep losses",
-   "url": "https://www.cnbc.com/2026/12/23/tom-lee-bitmine-pay-package.html",
-   "source": "CNBC top news",
-   "published": "2026-12-24T13:43:10Z",
    "category": "markets"
   }
  ]
