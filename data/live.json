@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-31T23:39:22Z",
+ "updated_at": "2027-01-01T06:59:53Z",
  "kpis": {
   "sp500": {
    "value": 7331.44,
@@ -4242,7 +4242,6 @@
   }
  ],
  "errors": [
-  "news:Federal Reserve press releases: HTTPError: HTTP Error 404: Not Found",
   "news:Yahoo Finance news: HTTPError: HTTP Error 404: Not Found"
  ]
 }
