@@ -1,12 +1,12 @@
 {
- "updated_at": "2027-01-01T23:43:20Z",
+ "updated_at": "2027-01-02T16:37:20Z",
  "items": [
   {
-   "id": "50c82499cf712ffd",
-   "title": "UK withdraws embassy staff from Iran as Trump weighs major military strikes",
-   "url": "https://www.cnbc.com/2027/01/01/iran-war-uk-embassy-trump-strait-hormuz-oil.html",
-   "source": "CNBC top news",
-   "published": "2027-01-01T21:01:48Z",
+   "id": "5178acfc957b8cb1",
+   "title": "Oil briefly touches $100 in weekend trading as Iran threatens Gulf oil terminals",
+   "url": "https://www.marketwatch.com/story/oil-prices-climb-bitcoin-slides-as-u-s-and-israel-launch-new-strikes-on-iran-21184e67?mod=mw_rss_topstories",
+   "source": "MarketWatch top stories",
+   "published": "2027-01-02T16:33:00Z",
    "category": "markets"
   },
   {
@@ -14,7 +14,127 @@
    "title": "My husband has two kids. Should they get a share of his $650,000 401(k)?",
    "url": "https://www.marketwatch.com/story/my-husband-has-two-kids-should-they-get-a-share-of-his-650-000-401-k-faaa31fd?mod=mw_rss_topstories",
    "source": "MarketWatch top stories",
-   "published": "2027-01-01T20:30:00Z",
+   "published": "2027-01-02T16:30:00Z",
+   "category": "markets"
+  },
+  {
+   "id": "647efdaf0569dd4f",
+   "title": "Berkshire beats S&P 500 in 2026 by biggest margin in four years",
+   "url": "https://www.cnbc.com/2027/01/02/berkshire-beats-sp-500-in-2026-by-biggest-margin-in-four-years.html",
+   "source": "CNBC top news",
+   "published": "2027-01-02T16:18:39Z",
+   "category": "markets"
+  },
+  {
+   "id": "d03fdc5c998cec2f",
+   "title": "‘The house feels hostile as we age’: We spent $35,000 making our ‘forever’ home safe for our retirement",
+   "url": "https://www.marketwatch.com/story/the-house-feels-hostile-as-we-age-we-spent-35-000-making-our-forever-home-safe-for-our-retirement-dc9fb13f?mod=mw_rss_topstories",
+   "source": "MarketWatch top stories",
+   "published": "2027-01-02T16:16:00Z",
+   "category": "markets"
+  },
+  {
+   "id": "e47d427e34035d9b",
+   "title": "Iran war will continue until U.S. has ‘total victory,’ Trump says",
+   "url": "https://www.cnbc.com/2027/01/02/trump-iran-war-strikes.html",
+   "source": "CNBC top news",
+   "published": "2027-01-02T15:51:44Z",
+   "category": "markets"
+  },
+  {
+   "id": "22860d0d32d440d2",
+   "title": "Flights across the Middle East disrupted after U.S. and Israel resume Iran strikes",
+   "url": "https://www.cnbc.com/2027/01/02/middle-east-flights-disrupted-as-us-and-israel-resume-iran-strikes-.html",
+   "source": "CNBC top news",
+   "published": "2027-01-02T15:22:08Z",
+   "category": "markets"
+  },
+  {
+   "id": "d6f7c320febe77b2",
+   "title": "Internet access is an ‘essential tool for life’ — but the cost is keeping older people offline and putting them at risk",
+   "url": "https://www.marketwatch.com/story/internet-access-is-an-essential-tool-for-life-but-the-cost-is-keeping-older-people-offline-and-putting-them-at-risk-a2c3bf86?mod=mw_rss_topstories",
+   "source": "MarketWatch top stories",
+   "published": "2027-01-02T15:15:00Z",
+   "category": "markets"
+  },
+  {
+   "id": "4aec915a3e03b8b8",
+   "title": "Stocks got cheaper in 2026 without falling. But don’t get too excited yet.",
+   "url": "https://www.marketwatch.com/story/stocks-got-cheaper-in-2026-without-falling-but-dont-get-too-excited-yet-40709084?mod=mw_rss_topstories",
+   "source": "MarketWatch top stories",
+   "published": "2027-01-02T15:15:00Z",
+   "category": "markets"
+  },
+  {
+   "id": "267eadad673632c1",
+   "title": "Highly successful people achieve more by ‘doing less,’ says Harvard-trained psychologist",
+   "url": "https://www.cnbc.com/make-it/2027/01/02/new-years-resolutions-how-to-stick-with-them.html",
+   "source": "CNBC top news",
+   "published": "2027-01-02T15:00:01Z",
+   "category": "markets"
+  },
+  {
+   "id": "fbc065766893755d",
+   "title": "Tesla reports deliveries of 511,000 for fourth quarter and 1.84 million for 2026",
+   "url": "https://www.cnbc.com/2027/01/02/tesla-tsla-q4-2026-vehicle-deliveries.html",
+   "source": "CNBC top news",
+   "published": "2027-01-02T14:44:45Z",
+   "category": "markets"
+  },
+  {
+   "id": "25b09a2bd3acdb1b",
+   "title": "Social Security’s future, Dolly Parton’s estate and college kids moving into retirement communities: These were the most popular retirement stories of 2026",
+   "url": "https://www.marketwatch.com/story/social-securitys-future-dolly-partons-estate-and-college-kids-moving-into-retirement-communities-here-are-the-most-popular-retirement-stories-of-2026-f25492fd?mod=mw_rss_topstories",
+   "source": "MarketWatch top stories",
+   "published": "2027-01-02T14:32:00Z",
+   "category": "markets"
+  },
+  {
+   "id": "6b169c4b1250895b",
+   "title": "My late brother left 70% of his estate to his favorite charities. How can I undo this?",
+   "url": "https://www.marketwatch.com/story/my-brother-left-70-of-his-estate-to-charities-can-i-challenge-these-beneficiary-designations-3130aff3?mod=mw_rss_topstories",
+   "source": "MarketWatch top stories",
+   "published": "2027-01-02T14:15:00Z",
+   "category": "markets"
+  },
+  {
+   "id": "7c32bc89567443aa",
+   "title": "My husband, 62, wants to retire and take a trip to Japan. Is it wrong to ask him to wait?",
+   "url": "https://www.marketwatch.com/story/i-found-him-researching-a-trip-to-japan-my-husband-62-wants-to-retire-is-it-selfish-to-ask-him-to-wait-b707e43a?mod=mw_rss_topstories",
+   "source": "MarketWatch top stories",
+   "published": "2027-01-02T13:15:00Z",
+   "category": "markets"
+  },
+  {
+   "id": "e47527fadf8e31c1",
+   "title": "AI-driven layoffs jumped 160% in 2026 — but there’s a bigger worry for job seekers in 2027",
+   "url": "https://www.marketwatch.com/story/ai-driven-layoffs-jumped-160-in-2026-but-theres-a-bigger-worry-for-job-seekers-in-2027-4d6d904e?mod=mw_rss_topstories",
+   "source": "MarketWatch top stories",
+   "published": "2027-01-02T13:00:00Z",
+   "category": "markets"
+  },
+  {
+   "id": "983fd24e68070ec0",
+   "title": "My financial adviser is targeting a double-digit return in my 60s. Should I be suspicious?",
+   "url": "https://www.marketwatch.com/story/my-financial-planner-is-targeting-a-12-return-in-my-60s-is-that-realistic-5b88fb27?mod=mw_rss_topstories",
+   "source": "MarketWatch top stories",
+   "published": "2027-01-02T12:15:00Z",
+   "category": "markets"
+  },
+  {
+   "id": "2e216d134c62ab1c",
+   "title": "Domain experts: How industry experience can help you land your dream AI job",
+   "url": "https://www.cnbc.com/2027/01/02/ai-jobs-industry-experience-domain-experts.html",
+   "source": "CNBC top news",
+   "published": "2027-01-02T05:01:01Z",
+   "category": "markets"
+  },
+  {
+   "id": "50c82499cf712ffd",
+   "title": "UK withdraws embassy staff from Iran as Trump weighs major military strikes",
+   "url": "https://www.cnbc.com/2027/01/01/iran-war-uk-embassy-trump-strait-hormuz-oil.html",
+   "source": "CNBC top news",
+   "published": "2027-01-01T21:01:48Z",
    "category": "markets"
   },
   {
@@ -98,14 +218,6 @@
    "category": "markets"
   },
   {
-   "id": "983fd24e68070ec0",
-   "title": "My financial adviser is targeting a double-digit return in my 60s. Should I be suspicious?",
-   "url": "https://www.marketwatch.com/story/my-financial-planner-is-targeting-a-12-return-in-my-60s-is-that-realistic-5b88fb27?mod=mw_rss_topstories",
-   "source": "MarketWatch top stories",
-   "published": "2027-01-01T15:35:00Z",
-   "category": "markets"
-  },
-  {
    "id": "abcdc15b65a8f087",
    "title": "My brother took in our father — but now he’s evicting my two sisters from our family home. What can I do?",
    "url": "https://www.marketwatch.com/story/my-brother-took-in-our-father-now-hes-evicting-my-sisters-from-our-family-home-what-can-i-do-6a3a19cf?mod=mw_rss_topstories",
@@ -127,14 +239,6 @@
    "url": "https://www.marketwatch.com/story/mortgage-rates-stuck-above-7-cap-a-tough-year-for-home-buyers-2027-might-not-be-much-better-a3e0258a?mod=mw_rss_topstories",
    "source": "MarketWatch top stories",
    "published": "2027-01-01T14:48:00Z",
-   "category": "markets"
-  },
-  {
-   "id": "7c32bc89567443aa",
-   "title": "My husband, 62, wants to retire and take a trip to Japan. Is it wrong to ask him to wait?",
-   "url": "https://www.marketwatch.com/story/i-found-him-researching-a-trip-to-japan-my-husband-62-wants-to-retire-is-it-selfish-to-ask-him-to-wait-b707e43a?mod=mw_rss_topstories",
-   "source": "MarketWatch top stories",
-   "published": "2027-01-01T13:15:00Z",
    "category": "markets"
   },
   {
@@ -167,14 +271,6 @@
    "url": "https://www.cnbc.com/2026/12/31/faa-air-space-intelligence-deal-equity-stake.html",
    "source": "CNBC top news",
    "published": "2026-12-31T21:18:13Z",
-   "category": "markets"
-  },
-  {
-   "id": "25b09a2bd3acdb1b",
-   "title": "Social Security’s future, Dolly Parton’s estate and college kids moving into retirement communities: Here are the most popular retirement stories of 2026",
-   "url": "https://www.marketwatch.com/story/social-securitys-future-dolly-partons-estate-and-college-kids-moving-into-retirement-communities-here-are-the-most-popular-retirement-stories-of-2026-f25492fd?mod=mw_rss_topstories",
-   "source": "MarketWatch top stories",
-   "published": "2026-12-31T20:59:00Z",
    "category": "markets"
   },
   {
@@ -234,14 +330,6 @@
    "category": "markets"
   },
   {
-   "id": "d6f7c320febe77b2",
-   "title": "Internet access is an ‘essential tool for life’ — but the cost is keeping older people offline and putting them at risk",
-   "url": "https://www.marketwatch.com/story/internet-access-is-an-essential-tool-for-life-but-the-cost-is-keeping-older-people-offline-and-putting-them-at-risk-a2c3bf86?mod=mw_rss_topstories",
-   "source": "MarketWatch top stories",
-   "published": "2026-12-31T18:01:00Z",
-   "category": "markets"
-  },
-  {
    "id": "8fbbe720eeffed05",
    "title": "Houthis deploy mines at oil chokepoint in southern Red Sea, Saudi military says",
    "url": "https://www.cnbc.com/2026/12/31/houthi-mine-red-sea-saudi-arabia-iran-war.html",
@@ -255,14 +343,6 @@
    "url": "https://www.cnbc.com/2026/12/31/-us-ai-post-quantum-cryptography-upgrade-guidance.html",
    "source": "CNBC top news",
    "published": "2026-12-31T17:37:44Z",
-   "category": "markets"
-  },
-  {
-   "id": "6b169c4b1250895b",
-   "title": "My late brother left 70% of his estate to his favorite charities. How can I undo this?",
-   "url": "https://www.marketwatch.com/story/my-brother-left-70-of-his-estate-to-charities-can-i-challenge-these-beneficiary-designations-3130aff3?mod=mw_rss_topstories",
-   "source": "MarketWatch top stories",
-   "published": "2026-12-31T17:30:00Z",
    "category": "markets"
   },
   {
@@ -455,14 +535,6 @@
    "url": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
    "source": "CNBC top news",
    "published": "2026-12-30T21:17:47Z",
-   "category": "markets"
-  },
-  {
-   "id": "4aec915a3e03b8b8",
-   "title": "Stocks got cheaper in 2026 without falling. But don’t get too excited yet.",
-   "url": "https://www.marketwatch.com/story/stocks-got-cheaper-in-2026-without-falling-but-dont-get-too-excited-yet-40709084?mod=mw_rss_topstories",
-   "source": "MarketWatch top stories",
-   "published": "2026-12-30T20:21:00Z",
    "category": "markets"
   },
   {
@@ -818,14 +890,6 @@
    "category": "markets"
   },
   {
-   "id": "d03fdc5c998cec2f",
-   "title": "‘The house feels hostile as we age’: We spent $35,000 making our ‘forever’ home safe for our retirement",
-   "url": "https://www.marketwatch.com/story/the-house-feels-hostile-as-we-age-we-spent-35-000-making-our-forever-home-safe-for-our-retirement-dc9fb13f?mod=mw_rss_topstories",
-   "source": "MarketWatch top stories",
-   "published": "2026-12-29T17:04:00Z",
-   "category": "markets"
-  },
-  {
    "id": "779eb66ea6d594e9",
    "title": "If you trade on prediction markets, avoid these 4 types of wagers, experts say",
    "url": "https://www.cnbc.com/make-it/2026/12/29/prediction-market-contracts-to-avoid.html",
@@ -1135,70 +1199,6 @@
    "url": "https://www.cnbc.com/2026/12/28/when-to-reduce-401k-contributions.html",
    "source": "CNBC top news",
    "published": "2026-12-28T15:15:10Z",
-   "category": "markets"
-  },
-  {
-   "id": "5eb98f782d8a2dc6",
-   "title": "These are the surprising, affordable places with strong job markets that young families are moving to as living costs climb",
-   "url": "https://www.marketwatch.com/story/these-are-the-surprising-affordable-places-with-strong-job-markets-that-young-families-are-moving-to-as-living-costs-climb-7584188d?mod=mw_rss_topstories",
-   "source": "MarketWatch top stories",
-   "published": "2026-12-28T15:15:00Z",
-   "category": "markets"
-  },
-  {
-   "id": "e3cc5c5b2aa8d27c",
-   "title": "Two Fed hikes, then a surprise cut? Here’s Goldman Sachs’s new 2027 playbook.",
-   "url": "https://www.marketwatch.com/story/two-fed-hikes-then-a-surprise-cut-heres-goldman-sachss-new-2027-playbook-06ca0f1c?mod=mw_rss_topstories",
-   "source": "MarketWatch top stories",
-   "published": "2026-12-28T15:01:00Z",
-   "category": "markets"
-  },
-  {
-   "id": "3c7ecbbeb993096c",
-   "title": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
-   "url": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html",
-   "source": "CNBC top news",
-   "published": "2026-12-28T14:33:25Z",
-   "category": "markets"
-  },
-  {
-   "id": "10510f02a6187d99",
-   "title": "Trump says he will let export control bill become law without his signature",
-   "url": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html",
-   "source": "CNBC top news",
-   "published": "2026-12-28T14:21:13Z",
-   "category": "markets"
-  },
-  {
-   "id": "11c3f79a98c7b646",
-   "title": "Trump could hike tariffs on Canadian vehicles and auto parts to 50% on Jan. 1",
-   "url": "https://www.cnbc.com/2026/12/28/trump-canada-auto-tariffs-jan-1.html",
-   "source": "CNBC top news",
-   "published": "2026-12-28T13:00:41Z",
-   "category": "markets"
-  },
-  {
-   "id": "5e30fd6b8f0e9971",
-   "title": "Op-ed: The hidden economic cost of the U.S. measles resurgence",
-   "url": "https://www.cnbc.com/2026/12/28/the-hidden-economic-cost-of-the-us-measles-resurgence-op-ed.html",
-   "source": "CNBC top news",
-   "published": "2026-12-28T11:00:01Z",
-   "category": "markets"
-  },
-  {
-   "id": "5abde78ceaa6ed7c",
-   "title": "How the world’s super rich are investing in 2027 — and what they’re avoiding",
-   "url": "https://www.cnbc.com/2026/12/28/billionaire-investing-2027.html",
-   "source": "CNBC top news",
-   "published": "2026-12-28T06:00:01Z",
-   "category": "markets"
-  },
-  {
-   "id": "8695fe737934976e",
-   "title": "From a Kospi boom to K-pop AI: How the technology reshaped South Korea in 2026",
-   "url": "https://www.cnbc.com/2026/12/24/south-korea-ai-boom-2026.html",
-   "source": "CNBC top news",
-   "published": "2026-12-28T03:51:54Z",
    "category": "markets"
   }
  ]
